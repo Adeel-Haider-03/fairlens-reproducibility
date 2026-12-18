@@ -1,0 +1,72 @@
+{
+  "binding_reference": {
+    "path": "docs/phase2/eg_probability_regression_2026-11-20.json",
+    "sha256": "0ce194f6175a87ebea69c687d23816cefcbce17a28ca4584fc057ca13053af28"
+  },
+  "digest_recipe": "Map each regular file by repository-relative POSIX path to the lowercase SHA-256 of its bytes. Hash json.dumps(mapping,sort_keys=True,separators=(',',':')).encode('utf-8') with SHA-256. Compare counts and digests to the inventory collected before Taiwan stage execution.",
+  "gate_ledger": {
+    "freeze_status": "not_frozen",
+    "path": "docs/phase2/campaign-gates-eg-contract.json",
+    "sha256": "0431942aaff4fc2f2935f942bfd6264988a5bc1777dfe5c5b2737ce70eaa51d8",
+    "verified_evidence": {
+      "full_recipes": {
+        "path": "docs/phase1/full-recipes-61453c34ec464939.json",
+        "sha256": "040aab58f313a4b64838a193af1a531470ebfd170a833d7d064c3ccec06bd397"
+      },
+      "reference_environment": {
+        "path": "docs/phase1/environment-e73d630ffcd54022.json",
+        "sha256": "8aeeef8bf610fc48ef70c2288278f4e474537c961b7dfb14cbcfeb6932c653f6"
+      }
+    }
+  },
+  "inventory_checks": {
+    "combined": {
+      "file_count": 1911,
+      "matched_pre_worker_inventory": true,
+      "sha256": "e75b7d71da0a98b2b924bb363aee030e3514a6b0d9900daf9996b95409fb1eae"
+    },
+    "measurement": {
+      "file_count": 12,
+      "matched_pre_worker_inventory": true,
+      "sha256": "9f85aed2a40936771c96e2d094e372b988b5a18119b877d20a44ab2aa0f091d2"
+    },
+    "reports": {
+      "file_count": 4,
+      "matched_pre_worker_inventory": true,
+      "sha256": "73f06bec345ea73f84e6132116b4402d88929d9dbeae8082a9c97dd1f67cb76f"
+    },
+    "scientific": {
+      "file_count": 1895,
+      "matched_pre_worker_inventory": true,
+      "sha256": "06a13f516abae36413f9b6715bd66dac8a6328d15092ac740168fed4f6ee2686"
+    }
+  },
+  "kind": "taiwan_checkpoint_preservation",
+  "manifest": {
+    "manifest_id": "0b2a403dd197c243037a95715e35d2b2cd671bdc254fca455be4f06636b2f750",
+    "path": "data/prepared/campaign/manifest-0b2a403dd197c243.json",
+    "sha256": "c26db2024a4925ed2780a890931f6f5b1c61987a094d00657744d8ad956be293"
+  },
+  "measurement_directory_paths": [
+    "artifacts/phase2-measurements-eg-contract/compas-r0-27a11a8a5123",
+    "artifacts/phase2-measurements-eg-contract/compas-r1-6ab59213a574",
+    "artifacts/phase2-measurements-eg-contract/compas-r2-e01449b4a187"
+  ],
+  "report_paths": [
+    "docs/phase2/compas_pilot_eg_contract_2026-11-20.json",
+    "docs/phase2/compas_pilot_tests_2026-11-20.json",
+    "docs/phase2/compas_preservation_2026-11-20.json",
+    "docs/phase2/compas_repeatability_eg_contract_2026-11-20.json"
+  ],
+  "schema_version": 1,
+  "scientific_selection": "The four summaries and all regular files recursively under their unique runs[].run_id directories in the same store.",
+  "scientific_summary_paths": [
+    "artifacts/phase2-eg-contract/summary-589971439590a18f.json",
+    "artifacts/phase2-eg-contract/summary-b3ba1e596557d0d2.json",
+    "artifacts/phase2-eg-contract/summary-298f9e14656aac30.json",
+    "artifacts/phase2-eg-contract/summary-998f382b7536db04.json"
+  ],
+  "scope": "Prior COMPAS scientific artifacts, measurement sidecars, four evidence reports and the corrected binding after the three Taiwan workers.",
+  "status": "passed",
+  "unique_scientific_stage_directories": 223
+}

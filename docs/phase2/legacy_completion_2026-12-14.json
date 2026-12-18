@@ -1,0 +1,140 @@
+{
+  "attempt_history": {
+    "initial_predictor_attempts": 1760,
+    "initial_stage_statuses": {
+      "blocked": 4,
+      "failed": 1,
+      "success": 4075
+    },
+    "recovery_predictor_attempts": 1,
+    "total_predictor_attempts": 1761
+  },
+  "binding_report_id": "5d2b12695018d432ff59b4ea5414e4c76cc6206eeef861d7d9fd13eb848c525a",
+  "bindings": {
+    "path": "legacy_bindings_2026-12-13.json",
+    "sha256": "80df99661d19b26265f9dddb9198157d1996fce9b206578ea96d0ec40bf89f39"
+  },
+  "datasets": {
+    "adult": {
+      "aliased_memberships": 20,
+      "below_support_raw_ceo": 0,
+      "d18_pairs": 20,
+      "guard_decisions": 140,
+      "guard_fallbacks": 0,
+      "out_of_range_mix_rates": 0,
+      "raw_ceo_success": 420,
+      "selected_out_of_range": 0,
+      "successful_predictor_requests": 440,
+      "successful_stages": 1000,
+      "tasks": 160
+    },
+    "compas": {
+      "aliased_memberships": 20,
+      "below_support_raw_ceo": 0,
+      "d18_pairs": 0,
+      "guard_decisions": 140,
+      "guard_fallbacks": 4,
+      "out_of_range_mix_rates": 100,
+      "raw_ceo_success": 420,
+      "selected_out_of_range": 0,
+      "successful_predictor_requests": 420,
+      "successful_stages": 980,
+      "tasks": 140
+    },
+    "german": {
+      "aliased_memberships": 0,
+      "below_support_raw_ceo": 480,
+      "d18_pairs": 0,
+      "guard_decisions": 160,
+      "guard_fallbacks": 160,
+      "out_of_range_mix_rates": 232,
+      "raw_ceo_success": 480,
+      "selected_out_of_range": 0,
+      "successful_predictor_requests": 480,
+      "successful_stages": 1120,
+      "tasks": 160
+    },
+    "taiwan": {
+      "aliased_memberships": 20,
+      "below_support_raw_ceo": 0,
+      "d18_pairs": 0,
+      "guard_decisions": 140,
+      "guard_fallbacks": 0,
+      "out_of_range_mix_rates": 28,
+      "raw_ceo_success": 420,
+      "selected_out_of_range": 0,
+      "successful_predictor_requests": 420,
+      "successful_stages": 980,
+      "tasks": 140
+    }
+  },
+  "date": "2026-12-14",
+  "initial_execution": {
+    "attempt_directory": "artifacts/track-l-v1",
+    "path": "legacy_execution_2026-12-14.json",
+    "sha256": "3d7131b2a75e763939615068fc93c8683ca8a87920e8991fdfb217fe3d0d8ac5",
+    "status_inventory_sha256": "9cb5ab4163b7112ccbad22ef7ac58110f6ba8fab9c41a4e7659e8b4c437b5624"
+  },
+  "interruption": {
+    "path": "legacy_interruption_2026-12-14.json",
+    "sha256": "83a9fc314387269db23dea721c860883aa363123ac85ec2eca0a77afe1ae4e86"
+  },
+  "kind": "track_l_d18_execution_completion",
+  "overall": {
+    "aliased_memberships": 60,
+    "below_support_raw_ceo": 480,
+    "d18_pairs": 20,
+    "guard_decisions": 580,
+    "guard_fallbacks": 164,
+    "out_of_range_mix_rates": 360,
+    "outstanding_predictor_requests": 0,
+    "raw_ceo_success": 1740,
+    "selected_out_of_range": 0,
+    "successful_predictor_requests": 1760,
+    "successful_stages": 4080,
+    "tasks": 600,
+    "unresolved_stages": 0
+  },
+  "recovery": {
+    "additional_predictor_attempts": 1,
+    "attempt_directory": "artifacts/track-l-recovery-v1",
+    "binding_id": "ba8ed55125c60759678ba61126e1bb9fa9025bb902ff60e5605583cc3631afc2",
+    "guard_selection": "ceo_fpr",
+    "lineage_sha256": "636dfcacdabf1d7758a38881bdc878803aa4885ef5f25898e93b4d8876dbbf5f",
+    "original_attempt_id": "dd20b7bfa8fc11df132198e1ce6f2274bc5b02fa4d62dbb31d172971368f4fbe",
+    "recovered_stage_statuses": {
+      "adb": "success",
+      "ceo_fnr": "success",
+      "ceo_fpr": "success",
+      "ceo_weighted": "success",
+      "historical_guard": "success"
+    },
+    "recovery_attempt_id": "aae761984b4bba8d9fa674110f5b457e30897504b7f9d4d56bc6c332d0997e7d",
+    "stage_attempt_ids": {
+      "adb": "aae761984b4bba8d9fa674110f5b457e30897504b7f9d4d56bc6c332d0997e7d",
+      "baseline": "dd20b7bfa8fc11df132198e1ce6f2274bc5b02fa4d62dbb31d172971368f4fbe",
+      "ceo_fnr": "aae761984b4bba8d9fa674110f5b457e30897504b7f9d4d56bc6c332d0997e7d",
+      "ceo_fpr": "aae761984b4bba8d9fa674110f5b457e30897504b7f9d4d56bc6c332d0997e7d",
+      "ceo_weighted": "aae761984b4bba8d9fa674110f5b457e30897504b7f9d4d56bc6c332d0997e7d",
+      "historical_guard": "aae761984b4bba8d9fa674110f5b457e30897504b7f9d4d56bc6c332d0997e7d",
+      "reweighing": "dd20b7bfa8fc11df132198e1ce6f2274bc5b02fa4d62dbb31d172971368f4fbe"
+    },
+    "status_sha256": "f36e8d428af16d8be90183e48c5621ca4def0f64e50f3ed0eab25afbe601da6a",
+    "task": {
+      "dataset": "taiwan",
+      "family": "LightGBM",
+      "legacy_seed": 45,
+      "rung": "joint_60_20_20_split"
+    }
+  },
+  "schema_version": 1,
+  "scope": "One result per bound task and stage after the Taiwan recovery. Count the two reused LightGBM predictors once. Count each ADB worker launch in the attempt history, including the interrupted launch.",
+  "verification": {
+    "command_from_repository_root": ".\\.venvs\\fairlens-reference\\Scripts\\python.exe -B -m scripts.retry_legacy_adb --verify",
+    "exit_code": 0,
+    "new_predictor_attempts": 0,
+    "original_payloads_rechecked": 600,
+    "recovery_complete": true,
+    "recovery_payloads_rechecked": 1
+  }
+}

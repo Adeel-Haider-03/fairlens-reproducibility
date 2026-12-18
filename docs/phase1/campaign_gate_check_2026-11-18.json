@@ -1,0 +1,9 @@
+{
+  "artifact_store_created": false,
+  "blocked_message": "Execution blocked: same_configuration_repeatability: 'same_configuration_repeatability'; cross_machine: 'cross_machine'; runtime_memory_storage_pilot: 'runtime_memory_storage_pilot'; statistics_fixtures: 'statistics_fixtures'; independent_data_review: 'independent_data_review'; legacy_accounting: 'legacy_accounting'; analysis_plan: 'analysis_plan'; Protocol freeze is absent or not bound to this manifest and evidence",
+  "gates_sha256": "49b68cb5e1009240a0e18dabf375ba1f680429cd26942c8b66caf7d7c08f3c69",
+  "manifest_id": "61dbdf39bc035559e76018f4a3f7c8f6fa5376e5265a3c0793a793624ebca50d",
+  "model_fits": 0,
+  "schema_version": 1,
+  "status": "passed"
+}

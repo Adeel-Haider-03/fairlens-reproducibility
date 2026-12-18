@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "dataset_id": "taiwan",
+  "protocol_status": "supervisor recommendations approved; protocol not frozen",
+  "raw_file": "default of credit card clients.csv",
+  "raw_sha256": "42b525962ffabf98e8b3298cc6d6652766dd7db26ad5221963284629979ddd57",
+  "expected_rows": 30000,
+  "expected_columns": [
+    "ID",
+    "LIMIT_BAL",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6",
+    "default payment next month"
+  ],
+  "cache_evidence": "backend/cache/ed463cdb-437f-4376-8572-1b563c33eb48/results.json",
+  "feature_columns": [
+    "LIMIT_BAL",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "numeric_features": [
+    "LIMIT_BAL",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "categorical_features": [
+    "EDUCATION",
+    "MARRIAGE"
+  ],
+  "target": {
+    "column": "default payment next month",
+    "allowed_values": [
+      "0",
+      "1"
+    ],
+    "favorable_values": [
+      "0"
+    ],
+    "favorable_meaning": "no default next month"
+  },
+  "protected": {
+    "column": "SEX",
+    "allowed_values": [
+      "1",
+      "2"
+    ],
+    "reference_values": [
+      "1"
+    ],
+    "reference_meaning": "SEX=1 (male in UCI source coding)"
+  },
+  "protected_source_columns": [
+    "SEX"
+  ],
+  "missing_tokens": [
+    "",
+    "?"
+  ],
+  "missing_label_or_group_policy": "drop with recorded sample IDs; never impute",
+  "unknown_label_or_group_policy": "fail explicitly",
+  "excluded_columns": [
+    "ID"
+  ],
+  "source_page": "https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients",
+  "source_licence": "CC BY 4.0 (UCI dataset page, checked 2026-11-16)",
+  "source_files": [
+    {
+      "file": "taiwan-uci.csv",
+      "url": "https://archive.ics.uci.edu/static/public/350/data.csv",
+      "sha256": "45bcf4df62ff2e237a74eb155cabfb4bbbc171219a0637daef44fdad07503dd0"
+    }
+  ],
+  "entity_policy": "source ID; do not merge distinct IDs with coinciding features",
+  "representation_notes": [
+    "EDUCATION and MARRIAGE are categorical codes; observed undocumented codes retained as categories.",
+    "PAY_* repayment-status codes remain ordinal numeric predictors; amounts and AGE are numeric."
+  ],
+  "source_header_mapping": {
+    "ID": "ID",
+    "X1": "LIMIT_BAL",
+    "X2": "SEX",
+    "X3": "EDUCATION",
+    "X4": "MARRIAGE",
+    "X5": "AGE",
+    "X6": "PAY_0",
+    "X7": "PAY_2",
+    "X8": "PAY_3",
+    "X9": "PAY_4",
+    "X10": "PAY_5",
+    "X11": "PAY_6",
+    "X12": "BILL_AMT1",
+    "X13": "BILL_AMT2",
+    "X14": "BILL_AMT3",
+    "X15": "BILL_AMT4",
+    "X16": "BILL_AMT5",
+    "X17": "BILL_AMT6",
+    "X18": "PAY_AMT1",
+    "X19": "PAY_AMT2",
+    "X20": "PAY_AMT3",
+    "X21": "PAY_AMT4",
+    "X22": "PAY_AMT5",
+    "X23": "PAY_AMT6",
+    "Y": "default payment next month"
+  }
+}

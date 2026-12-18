@@ -1,0 +1,25 @@
+{
+  "evidence": {
+    "full_recipes": {
+      "path": "../phase1/full-recipes-61453c34ec464939.json",
+      "sha256": "040aab58f313a4b64838a193af1a531470ebfd170a833d7d064c3ccec06bd397"
+    },
+    "reference_environment": {
+      "path": "../phase1/environment-e73d630ffcd54022.json",
+      "sha256": "8aeeef8bf610fc48ef70c2288278f4e474537c961b7dfb14cbcfeb6932c653f6"
+    },
+    "same_configuration_repeatability": {
+      "path": "four_dataset_repeatability_eg_contract_2026-11-20.json",
+      "sha256": "942e7720a1d846a9368aab6baf02c145a1038a201906e82a2a0fd6e0705e4acf"
+    }
+  },
+  "freeze": {
+    "status": "not_frozen"
+  },
+  "note": "The four-dataset same-configuration repeatability audit passed on the reference machine. The campaign requires further evidence and protocol freeze.",
+  "previous_ledger": {
+    "path": "campaign-gates-eg-contract.json",
+    "sha256": "0431942aaff4fc2f2935f942bfd6264988a5bc1777dfe5c5b2737ce70eaa51d8"
+  },
+  "schema_version": 1
+}

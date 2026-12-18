@@ -1,0 +1,185 @@
+{
+  "binding": {
+    "accounting_sha256": "62e4776796906bcd862d380f84edd90898302f80eb5212e2fd335f94a6ab6862",
+    "adapter_sources_sha256": {
+      "legacy_accounting": "9c74c543d1898b3a874a884d7bd8473ca4edd763cc1b1b6df8188dc539d45796",
+      "legacy_balancing": "de21488e5d1a1f7c272f7c98a99d19ea26faccdef49328cec6a75112e3673a59",
+      "legacy_compatibility": "0deb76530fa09afd13daaa5090f1ac0c4ef09bd696366dfcbbfcef34dc15c516",
+      "legacy_partition_accounting": "4134389d12856a825e235f22826fa8ed3dd9ceb724a9acb2decee738dcb0691f",
+      "legacy_pilot_audit": "744fb6acf70aad6cb1a4495ac2f3afcfba23371d81d7769bc3ad7163eb79b937",
+      "legacy_rung_protocol": "52312b314692b5f4939a25ed03fca958be5d7a49104c2d661b3d040ee83ace0f",
+      "resource_monitor": "17c705e156cab2b260800e4850a014ae66b9e86673b6c968201f83b08bdfe5fd",
+      "run_legacy_pilot": "dd19ce404901d6fe1c44df4412c5c07a8fae01e2290bd61ada484f2b625beaf3",
+      "run_measured_pilot": "617ad0e7d2ab5753ce84324f7313d6b49cc4d68e41cd7b3dd2193d084e6414ed"
+    },
+    "archive_sha256": "9e50ffc5674db7b8a3a891026e80fb72f089809fa51a8e5e6e1ea36e568a6b72",
+    "dataset": "adult",
+    "environment_id": "fa7fe2a6ed71f2d9873130128810a4dec63a5e073a79ecca2496b8faa6b23c51",
+    "family": "RF",
+    "ledger_sha256": "0f4b8763d9406ca2538c29db8c68e776eedd52d610043355cc1a7517c77d6fe3",
+    "legacy_seed": 42,
+    "manifest_id": "0b2a403dd197c243037a95715e35d2b2cd671bdc254fca455be4f06636b2f750",
+    "manifest_sha256": "c26db2024a4925ed2780a890931f6f5b1c61987a094d00657744d8ad956be293",
+    "node_ids": {
+      "d18": "848af5048ba3e1d93ee242be2dda902d163eecdb68c8251307293e38f9683b05",
+      "historical": "fd9f7b12be683375f90c1bdf622726a81bbd9ce88f692254adbcf8e27a605bbc"
+    },
+    "provenance_id": "ad86ad3675c4e2de06c2a9c9afa62a7b79cdc6289d9c5c58cccf519545d77e25",
+    "purpose": "representative_pre_freeze_legacy_timing",
+    "sampler_seed": 6000,
+    "threads": 6
+  },
+  "branches": {
+    "d18": {
+      "adapter_elapsed_seconds": 2.0120791000081226,
+      "audit": {
+        "d18_fit_rows": 44584,
+        "elapsed_seconds_by_stage": {
+          "d18_baseline": 1.5144048999936786
+        },
+        "partition_rows": {
+          "test": 14653,
+          "train": 29304,
+          "validation": 4885
+        },
+        "predictor_fit_attempts": 1,
+        "source_vectors_checked": true,
+        "stage_statuses": {
+          "d18_baseline": "success"
+        },
+        "stages": 1,
+        "status_counts": {
+          "success": 1
+        }
+      },
+      "checksums": {
+        "metrics.json": "c58df9cd4c1bcf94183477e0dc252d8400e56e6490d181e73466a53c4d68d25f",
+        "predictions.npz": "60ecdc1dcb1aacac310ce98585f82682534546acb0bae93ba168d61b0ff683c4",
+        "run.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stages.json": "fca182edc352a0815ad8ab929ac097c6d73a5276cb0888d729291ca97c581acd"
+      },
+      "majority_fallbacks": [],
+      "node_id": "848af5048ba3e1d93ee242be2dda902d163eecdb68c8251307293e38f9683b05",
+      "payload_storage": {
+        "file_count": 4,
+        "logical_bytes": 2670804
+      }
+    },
+    "historical": {
+      "adapter_elapsed_seconds": 40.115168899996206,
+      "audit": {
+        "elapsed_seconds_by_stage": {
+          "adb": 34.1158560999902,
+          "baseline": 2.1216335999779403,
+          "ceo_fnr": 0.07232289999956265,
+          "ceo_fpr": 0.038470500003313646,
+          "ceo_weighted": 0.038481099996715784,
+          "historical_guard": 0.07361990000936203,
+          "reweighing": 0.8853053000057116
+        },
+        "partition_rows": {
+          "test": 14653,
+          "train": 29304,
+          "validation": 4885
+        },
+        "predictor_fit_attempts": 3,
+        "source_vectors_checked": true,
+        "stage_statuses": {
+          "adb": "success",
+          "baseline": "success",
+          "ceo_fnr": "success",
+          "ceo_fpr": "success",
+          "ceo_weighted": "success",
+          "historical_guard": "success",
+          "reweighing": "success"
+        },
+        "stages": 7,
+        "status_counts": {
+          "success": 7
+        },
+        "weight_transform_seconds": 0.02988859999459237
+      },
+      "checksums": {
+        "metrics.json": "6ae81587472a723d56aea0046f29edd18022cba59cdec856bb2e6ac449820ddd",
+        "predictions.npz": "123342d15903c720474083bb62f84196c349d4746405417debd84be0c674a7dc",
+        "run.log": "fcf6d7bcfefa78019d5475da438f1a1eb69893c8440888129a79917cdd63e0a7",
+        "stages.json": "ca7367c0b036e244d6082b20d55d2131cd911056c66ac693df3fb6dd9970cfa8"
+      },
+      "majority_fallbacks": [],
+      "node_id": "fd9f7b12be683375f90c1bdf622726a81bbd9ce88f692254adbcf8e27a605bbc",
+      "payload_storage": {
+        "file_count": 4,
+        "logical_bytes": 806865
+      }
+    }
+  },
+  "effective_rf_jobs": 6,
+  "finished_at": "2026-11-23T10:25:32.245632+00:00",
+  "kind": "representative_legacy_timing",
+  "measured_workload_seconds": 442.7302765000204,
+  "memory_scope": "Current reference process. ADB subprocess memory is excluded from the worker peak.",
+  "outcome": {
+    "predictor_fit_attempts": 4,
+    "stage_status_counts": {
+      "d18": {
+        "success": 1
+      },
+      "historical": {
+        "success": 7
+      }
+    },
+    "status": "complete"
+  },
+  "protocol_frozen": false,
+  "report_id": "3a859cd4a8fb1f3015e22b05091b7434ba0a49f7003af7f163d42b032102fcdb",
+  "resources": {
+    "baseline": {
+      "cpu_seconds": 2.53125,
+      "creation_filetime_100ns": "134399026859649320",
+      "native_lifetime_peak_private_commit_bytes": 441229312,
+      "native_lifetime_peak_resident_bytes": 130924544,
+      "page_fault_count": 38874,
+      "pid": 2088,
+      "private_commit_bytes": 441229312,
+      "resident_bytes": 130924544
+    },
+    "cpu_seconds": 107.390625,
+    "elapsed_seconds": 442.7279668000119,
+    "errors": [],
+    "final": {
+      "cpu_seconds": 109.921875,
+      "creation_filetime_100ns": "134399026859649320",
+      "native_lifetime_peak_private_commit_bytes": 1052041216,
+      "native_lifetime_peak_resident_bytes": 730349568,
+      "page_fault_count": 18810323,
+      "pid": 2088,
+      "private_commit_bytes": 897540096,
+      "resident_bytes": 495587328
+    },
+    "host_after": {
+      "available_physical_bytes": 1843576832,
+      "memory_load_percent": 76,
+      "total_physical_bytes": 7951118336
+    },
+    "host_before": {
+      "available_physical_bytes": 1618706432,
+      "memory_load_percent": 79,
+      "total_physical_bytes": 7951118336
+    },
+    "max_sample_gap_seconds": 0.7916411000187509,
+    "native_lifetime_peak_private_commit_bytes": 1052041216,
+    "native_lifetime_peak_resident_bytes": 730349568,
+    "native_peak_scope": "process lifetime through final self-snapshot, including imports/gates/retained allocations",
+    "requested_sample_interval_seconds": 0.2,
+    "sample_count": 2129,
+    "sampled_interval_peak_resident_bytes": 729309184,
+    "sampled_peak_scope": "interval maximum process RSS; sampled lower bound, not stage-exclusive memory",
+    "schema_version": 1,
+    "scope": "current worker process; child processes excluded",
+    "status": "passed"
+  },
+  "schema_version": 1,
+  "started_at": "2026-11-23T10:18:09.520067+00:00",
+  "storage_scope": "Branch payload files, including numeric predictions, stage diagnostics, metrics and log. Request, checksums and timing sidecars are additional.",
+  "timing_scope": "Adapter times include model, candidate and prediction work. Worker time also includes live gates, shared data preparation, artifact writing and masked checks."
+}

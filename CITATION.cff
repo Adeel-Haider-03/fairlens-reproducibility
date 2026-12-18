@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Please cite this software version when using FairLens. The code is licensed under MIT and the results in paper/ are licensed under CC BY 4.0."
+title: "FairLens reproducibility study: a controlled replication and reliability audit of a Reweighing, Adversarial Debiasing and Calibrated Equalized Odds fairness pipeline"
+type: software
+authors:
+  - family-names: Haider
+    given-names: Adeel
+    affiliation: "University of Engineering and Technology Peshawar"
+  - family-names: Farid
+    given-names: Abu Zar
+    affiliation: "University of Engineering and Technology Peshawar"
+repository-code: "https://github.com/Adeel-Haider-03/fairlens-reproducibility"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-18"
+keywords:
+  - algorithmic fairness
+  - reproducibility
+  - replication
+  - adversarial debiasing
+  - calibrated equalized odds
+  - reweighing
+references:
+  - type: conference-paper
+    title: "Towards Improving Fairness in AI Systems: A Framework for Bias Mitigation"
+    authors:
+      - family-names: Loganathan
+        given-names: Manochitra
+      - family-names: Sharifzadeh
+        given-names: Hamid
+      - family-names: Keivanmarz
+        given-names: Ali
+    collection-title: "2025 IEEE Region 10 Symposium (TENSYMP)"
+    year: 2025
+    start: 1
+    end: 7
+    doi: "10.1109/TENSYMP63728.2025.11145004"

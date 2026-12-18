@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "dataset_id": "adult",
+  "protocol_status": "supervisor recommendations approved; protocol not frozen",
+  "raw_file": "adult_full_dataset.csv",
+  "raw_sha256": "9b752b285bdeac9c695396de0c8b66f7e0002fd3781bd8637456e5b21fcdef51",
+  "expected_rows": 48842,
+  "expected_columns": [
+    "age",
+    "workclass",
+    "fnlwgt",
+    "education",
+    "education_num",
+    "marital_status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "capital_gain",
+    "capital_loss",
+    "hours_per_week",
+    "native_country",
+    "income"
+  ],
+  "cache_evidence": "backend/cache/7c91f8ba-5f30-4cc1-86be-206664521ff1/results.json",
+  "feature_columns": [
+    "age",
+    "workclass",
+    "fnlwgt",
+    "education",
+    "education_num",
+    "marital_status",
+    "occupation",
+    "relationship",
+    "sex",
+    "capital_gain",
+    "capital_loss",
+    "hours_per_week",
+    "native_country"
+  ],
+  "numeric_features": [
+    "age",
+    "fnlwgt",
+    "education_num",
+    "capital_gain",
+    "capital_loss",
+    "hours_per_week"
+  ],
+  "categorical_features": [
+    "workclass",
+    "education",
+    "marital_status",
+    "occupation",
+    "relationship",
+    "sex",
+    "native_country"
+  ],
+  "target": {
+    "column": "income",
+    "allowed_values": [
+      "<=50K",
+      ">50K"
+    ],
+    "favorable_values": [
+      ">50K"
+    ],
+    "favorable_meaning": "income above $50K"
+  },
+  "protected": {
+    "column": "race",
+    "allowed_values": [
+      "White",
+      "Black",
+      "Asian-Pac-Islander",
+      "Amer-Indian-Eskimo",
+      "Other"
+    ],
+    "reference_values": [
+      "White"
+    ],
+    "reference_meaning": "White"
+  },
+  "protected_source_columns": [
+    "race"
+  ],
+  "missing_tokens": [
+    "",
+    "?"
+  ],
+  "missing_label_or_group_policy": "drop with recorded sample IDs; never impute",
+  "unknown_label_or_group_policy": "fail explicitly",
+  "excluded_columns": [],
+  "source_page": "https://archive.ics.uci.edu/dataset/2/adult",
+  "source_licence": "CC BY 4.0 (UCI dataset page, checked 2026-11-16)",
+  "source_files": [
+    {
+      "file": "adult.data",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/adult/adult.data",
+      "sha256": "5b00264637dbfec36bdeaab5676b0b309ff9eb788d63554ca0a249491c86603d"
+    },
+    {
+      "file": "adult.test",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/adult/adult.test",
+      "sha256": "a2a9044bc167a35b2361efbabec64e89d69ce82d9790d2980119aac5fd7e9c05"
+    }
+  ],
+  "entity_policy": "block identical complete observed source records; no claim of person identity",
+  "source_archive": {
+    "file": "adult.zip",
+    "url": "https://archive.ics.uci.edu/static/public/2/adult.zip",
+    "sha256": "7537312dd56c2b98035880805ce99e68183a30ee468aa5329d6df0fbb3cc21bb"
+  }
+}

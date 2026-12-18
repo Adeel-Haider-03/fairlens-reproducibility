@@ -1,0 +1,4514 @@
+{
+  "cells": [
+    {
+      "controller_elapsed_seconds": 390.73596110002836,
+      "counts": {
+        "fit": 16,
+        "policy": 10,
+        "postprocess_fit": 15,
+        "prediction": 31
+      },
+      "dataset": "german",
+      "directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "execution_counts": {
+        "new": 72
+      },
+      "file_sha256": {
+        "exit.json": "315ab5d9c7b0a7b6568a2e5b96ac15c18d6e3d579070567fcf880e7365bb0ad9",
+        "measurement.json": "6b708cf69cf9303c34e898567302ced00685d5986fb343b1f8d927e50e7309aa",
+        "request.json": "492f7280d52da93dc74074cd0a6867d6ad97e324de918392278aab961cfcbbf0",
+        "worker.log": "ecb8023a5a999254300ae412093db6219dc165c3cf90d8b2d8d301ad6be3906f"
+      },
+      "gates_sha256": "49b68cb5e1009240a0e18dabf375ba1f680429cd26942c8b66caf7d7c08f3c69",
+      "host_after": {
+        "available_physical_bytes": 902799360,
+        "memory_load_percent": 88,
+        "total_physical_bytes": 7951118336
+      },
+      "host_before": {
+        "available_physical_bytes": 1589501952,
+        "memory_load_percent": 80,
+        "total_physical_bytes": 7951118336
+      },
+      "max_sample_gap_seconds": 1.4198132999590598,
+      "measurement_file_storage": {
+        "file_count": 4,
+        "logical_bytes": 70405
+      },
+      "measurement_sources_sha256": {
+        "scripts/resource_monitor.py": "17c705e156cab2b260800e4850a014ae66b9e86673b6c968201f83b08bdfe5fd",
+        "scripts/run_measured_pilot.py": "778af254af94baf374f65a5998b437e38557da5c948be2077de3e5c82d562b78"
+      },
+      "native_lifetime_peak_private_commit_bytes": 1158275072,
+      "native_lifetime_peak_resident_bytes": 730771456,
+      "new_stage_elapsed_seconds": 69.47234829969238,
+      "repeat_id": 0,
+      "reused_saved_stage_elapsed_seconds": 0,
+      "sample_count": 1694,
+      "sampled_interval_peak_resident_bytes": 730169344,
+      "scientific_outcomes": {
+        "failed": 2,
+        "success": 70
+      },
+      "scope": "reference",
+      "summary": {
+        "path": "D:\\FairLearn\\artifacts\\phase2-pilot\\summary-7506bb6eb92d9b56.json",
+        "sha256": "59a4b338035e41dc26b963847d11babd6648123f2a4d8903f98e5d09808d811b"
+      },
+      "worker_cpu_seconds": 199.859375,
+      "worker_elapsed_seconds": 388.8664731999743
+    },
+    {
+      "controller_elapsed_seconds": 413.076973200019,
+      "counts": {
+        "fit": 16,
+        "policy": 5,
+        "postprocess_fit": 12,
+        "prediction": 28
+      },
+      "dataset": "german",
+      "directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "execution_counts": {
+        "new": 61
+      },
+      "file_sha256": {
+        "exit.json": "a99b0794643b18ce8898abee0f5354794139dde8521dbb3a9619083a8100dce5",
+        "measurement.json": "dde1e6991e6cf5548f79209f4661016098c16f0e429c2d1c11577417231d118c",
+        "request.json": "f63923663fdc60e37affdfb092447718f956f045c0c3a400cb7987e39f4bf776",
+        "worker.log": "907dd0c2a17be519a2bbda36b1055570588fcb3390d163ff9a101e5f9aa2b1f6"
+      },
+      "gates_sha256": "49b68cb5e1009240a0e18dabf375ba1f680429cd26942c8b66caf7d7c08f3c69",
+      "host_after": {
+        "available_physical_bytes": 993742848,
+        "memory_load_percent": 87,
+        "total_physical_bytes": 7951118336
+      },
+      "host_before": {
+        "available_physical_bytes": 673542144,
+        "memory_load_percent": 91,
+        "total_physical_bytes": 7951118336
+      },
+      "max_sample_gap_seconds": 1.581750400015153,
+      "measurement_file_storage": {
+        "file_count": 4,
+        "logical_bytes": 62507
+      },
+      "measurement_sources_sha256": {
+        "scripts/resource_monitor.py": "17c705e156cab2b260800e4850a014ae66b9e86673b6c968201f83b08bdfe5fd",
+        "scripts/run_measured_pilot.py": "778af254af94baf374f65a5998b437e38557da5c948be2077de3e5c82d562b78"
+      },
+      "native_lifetime_peak_private_commit_bytes": 1159241728,
+      "native_lifetime_peak_resident_bytes": 693657600,
+      "new_stage_elapsed_seconds": 67.93206740019377,
+      "repeat_id": 1,
+      "reused_saved_stage_elapsed_seconds": 0,
+      "sample_count": 1826,
+      "sampled_interval_peak_resident_bytes": 691867648,
+      "scientific_outcomes": {
+        "failed": 2,
+        "success": 59
+      },
+      "scope": "g",
+      "summary": {
+        "path": "D:\\FairLearn\\artifacts\\phase2-pilot\\summary-f2cc4eed2bfe8690.json",
+        "sha256": "6aa25f96dc290f77ea53d35fcf8fd9c4f67b23e3bf1a8fde733ba2db52e8f22e"
+      },
+      "worker_cpu_seconds": 188.40625,
+      "worker_elapsed_seconds": 411.0616435999982
+    },
+    {
+      "controller_elapsed_seconds": 400.68567089998396,
+      "counts": {
+        "fit": 16,
+        "policy": 5,
+        "postprocess_fit": 12,
+        "prediction": 28
+      },
+      "dataset": "german",
+      "directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "execution_counts": {
+        "new": 61
+      },
+      "file_sha256": {
+        "exit.json": "29220b16af828f8821e2f0fdaecc1ac9d787eabd9cd097a24839e766f71638e7",
+        "measurement.json": "06d477ac20196b5c0c034102b375ada4815bb81de5d02ee111081d194b91d559",
+        "request.json": "944da8cedcd3fdc418ab5daa4a3f9e86185a6340f63dabd7c408065c1e01fe50",
+        "worker.log": "3939d7ba985cb885ebf0b1159adbd918e5bdc367e2f181a302b16b4d7ed1ea01"
+      },
+      "gates_sha256": "49b68cb5e1009240a0e18dabf375ba1f680429cd26942c8b66caf7d7c08f3c69",
+      "host_after": {
+        "available_physical_bytes": 969637888,
+        "memory_load_percent": 87,
+        "total_physical_bytes": 7951118336
+      },
+      "host_before": {
+        "available_physical_bytes": 1544318976,
+        "memory_load_percent": 80,
+        "total_physical_bytes": 7951118336
+      },
+      "max_sample_gap_seconds": 1.4669104000204243,
+      "measurement_file_storage": {
+        "file_count": 4,
+        "logical_bytes": 61676
+      },
+      "measurement_sources_sha256": {
+        "scripts/resource_monitor.py": "17c705e156cab2b260800e4850a014ae66b9e86673b6c968201f83b08bdfe5fd",
+        "scripts/run_measured_pilot.py": "778af254af94baf374f65a5998b437e38557da5c948be2077de3e5c82d562b78"
+      },
+      "native_lifetime_peak_private_commit_bytes": 1168547840,
+      "native_lifetime_peak_resident_bytes": 715141120,
+      "new_stage_elapsed_seconds": 71.98507240018807,
+      "repeat_id": 2,
+      "reused_saved_stage_elapsed_seconds": 0,
+      "sample_count": 1763,
+      "sampled_interval_peak_resident_bytes": 714092544,
+      "scientific_outcomes": {
+        "failed": 2,
+        "success": 59
+      },
+      "scope": "g",
+      "summary": {
+        "path": "D:\\FairLearn\\artifacts\\phase2-pilot\\summary-fb30b550ce7a4425.json",
+        "sha256": "5f567a90675ac28a2e61eb7672e821ffc30bddfe4510cf7c1951deffe3d67279"
+      },
+      "worker_cpu_seconds": 198.09375,
+      "worker_elapsed_seconds": 398.6417146999738
+    }
+  ],
+  "code_and_config_sha256": {
+    "research/__init__.py": "c1209671e8bc474ddf0ddd6bdba29e6db581a42986c13aaaef1480e74fa9b1ff",
+    "research/apply_policies.py": "6b6350261b3389f6dd1d85bebb29cfe8f0634a3c6455e9677afdd868694dd19e",
+    "research/artifacts.py": "43bb2f7803629d8cc60ec6be2d9857ef9249a1429476dd3c7cb7606116161f83",
+    "research/campaign.py": "6afcf7a998c560c17c54c4f2cdc6ed7e5e04c12746345415e6023da5c800cc8f",
+    "research/campaign_stages.py": "54e2119c749b80aea0baad18cdab9b162586aa20faa88bbe19edeab8feb32b76",
+    "research/configs/datasets/adult.yaml": "02e423efc0226b855017170515c6d522314dc1cc10e5006a6d9b6fba538b1060",
+    "research/configs/datasets/compas.yaml": "a9713aee3a47aecfd85c8a0451c908eaea738182c4adbf7557b768e12c9a9161",
+    "research/configs/datasets/german.yaml": "c0d19868ea7f9b45b3864601901bb046835a296e3185ce7659a881e87846d751",
+    "research/configs/datasets/taiwan.yaml": "32e04e3134039512d2cb8d8eb8e11882b94f3a9bb2089c9365e3a3a88a887bc1",
+    "research/configs/experiments/paper.yaml": "923aa19252e8d8d44f00c59a7f901fbe4ad5a329d83ca8215cfca7a98d29d930",
+    "research/configs/experiments/smoke.yaml": "f3f78429566de34dddad4279ed94889d7a724715ff6bf98c50210f34394da388",
+    "research/data.py": "0ee8a9440617705b691a8871d0e6271bb2f94edbb02be30f6d3364732813a2de",
+    "research/environment.py": "622e961afdbd7ed19a8784450f773402ec01315d014661d48037311d48ec149f",
+    "research/evaluation.py": "c04d3a585114fbe3b808fb6e9a3a33fd05dfd01721021878cc2fa9371a3db421",
+    "research/frozen.py": "4134642a19538ec351fc02e1da5d09f45bb3d811721a65424282b4095b178789",
+    "research/methods/__init__.py": "66c9ab9681f507db49685614eba7b0b786be5d84b3f34b6771bb8cd9ba3aba79",
+    "research/methods/aif_bridge.py": "5ac914f6644397e67d2cad950f194b9909f5626d008a9241f821ef05f5d661e5",
+    "research/methods/base.py": "a4ff0b9555f278aff8c07ae2a62949999f1a59f6861e2c30e8d77cc7cc7dbed6",
+    "research/methods/classical.py": "979f16b27498b1485387428793a026a1660924ac40f58abce08a86c9ec01b5ac",
+    "research/methods/neural.py": "585f62403f6dfb9a011d60d9772abbeeaab9b37363f59e3c795503242c67133a",
+    "research/methods/postprocessing.py": "614869ede4f3102c37e5cce8a2d28942218082b284f04bc811a8e0fded2adbe3",
+    "research/methods/resampling.py": "5a817c275fc8b768a722c13dfa54bb58d33d04c71ce24bd96ec51c6e73d56aa8",
+    "research/policies.py": "4d4d8caffbea1e6a7c7a35252802c9a7d7346a9cad6acca7fc429b3db2d57f2e",
+    "research/prepare_data.py": "239ff1047c68c619dc4f4172b9ca40f073892910995b912ea1449c522a844c2c",
+    "research/preprocessing.py": "cd26b085ed90b6f5f103c47515554d4ebeaf4e37b046dc518a6f02244dd0a9c5",
+    "research/registry.py": "7d7c0d698eab45048e7a2bcfb330216b9dc0c5d77159aa9bbb354f44985ff2f7",
+    "research/run.py": "9b621fd2490d2131c129e1324a155266b4100c5a6a6a2b35ed6833bb80bee0d2",
+    "research/smoke.py": "13330652ea7f1a47f31c0d944c79ae54754ce58f6bff314d9779921f9144d6d0",
+    "research/splits.py": "721bc5dc06f2ed8bc0cd03bcd9fb13cb9a5b19c586417632ad07e79c9833cef8"
+  },
+  "coverage": {
+    "complete_new_reference_datasets": [
+      "german"
+    ],
+    "missing_complete_new_reference_datasets": [
+      "adult",
+      "compas",
+      "taiwan"
+    ]
+  },
+  "current_binding_verified": true,
+  "environment_id": "fa7fe2a6ed71f2d9873130128810a4dec63a5e073a79ecca2496b8faa6b23c51",
+  "fit_calls": 0,
+  "gate_ledger_modified": false,
+  "kind": "runtime_memory_storage_pilot",
+  "manifest_id": "61dbdf39bc035559e76018f4a3f7c8f6fa5376e5265a3c0793a793624ebca50d",
+  "manifest_path": "D:\\FairLearn\\data\\prepared\\campaign\\manifest-61dbdf39bc035559.json",
+  "manifest_sha256": "bb1576251e2b1433ac6f67c1d13875128df6b41c2f3f00d2b458d54c26131e2d",
+  "measurement_scope": {
+    "cpu": "process CPU seconds summed across threads; child processes excluded",
+    "eg_counts": "sum recorded successful-fit oracle counts; failed EG attempts with unavailable counts remain explicitly unknown",
+    "forecast": "no full-campaign runtime or storage extrapolation",
+    "memory": "maximum observed worker lifetime RSS/commit; never sum peaks or call them stage-exclusive",
+    "null_samples": "stage not observed; no zero-memory inference",
+    "reuse": "reused saved durations are historical and never added to fresh stage time",
+    "stage_samples": "process RSS while stage status was running; retained allocations included; sampled lower bound with uncertain boundaries",
+    "storage": "logical file payload bytes; unique scientific runs counted once; not allocated disk bytes",
+    "time": "controller/worker wall time includes imports, gates and verification; saved stage time excludes some artifact finalization"
+  },
+  "registry_sha256": "04522601a1f438ab1d3db2c5acf0b8bb1511c3d66cf31ef7c17e604c45cb118d",
+  "remaining_gate_evidence": [
+    "representative ADB/EG/TabNet timing variation is not assessed by this reference/G summarizer",
+    "final-analysis bootstrap timing and its verified statistics implementation"
+  ],
+  "report_id": "10d261d218d5a695ad61c73273140d47fa36112f09ff5412f40782f1ad36203d",
+  "schema_version": 1,
+  "stages": [
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "958dceb2df33dd927a61f4980c01a031c0dc6828203bf18df077f1503f6771bd",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 313.81960579997394,
+        "last_observed_offset_seconds": 314.4778064999846,
+        "sample_count": 4,
+        "sampled_peak_process_resident_bytes": 368971776
+      },
+      "run_id": "d249d43081781fa4048bef5a10e0a820dedb4601ed8f3d11d6cf5d7cbde8069c",
+      "saved_stage_elapsed_seconds": 0.7209849000209942,
+      "status": "success",
+      "status_sha256": "4759260a28a2ee1942df0490d27e55d9da9d9c70e404ee1b6990c4e48c2b905f",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 42275
+      },
+      "system": "B-LR"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "78853435ac7b273d5c5f1752b5396fb1370fb3e0e7415a1728ecdc6404c8df5a",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "4251c8f2bae9741365c03e53c8f92432a7dae330ca51efd4fa87508a93eaff53",
+      "saved_stage_elapsed_seconds": 0.03164110000943765,
+      "status": "success",
+      "status_sha256": "4a88b128d4a2c05373da5dd61d656661539c9ed7c0c76bec6277e3c169e788d5",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28166
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "cab6cf96582627c933e20ec876dd2339568f713cfd194476193372a99c7e8439",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 314.6953326999792,
+        "last_observed_offset_seconds": 314.6953326999792,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 370270208
+      },
+      "run_id": "54c272727dedce4e1065c676dd55298c4575e30bd70ab25f01e7a8af97a389b1",
+      "saved_stage_elapsed_seconds": 0.23575039999559522,
+      "status": "success",
+      "status_sha256": "c6220df0697e3e64ea124e73fef672a9787090869035b391ffffaa01d0ec918f",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 42841
+      },
+      "system": "RW-LR"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "04654f4477380aee64ae9a74055d26e97218ccf7fa1f2f27007abe716e9b4986",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 314.97647880000295,
+        "last_observed_offset_seconds": 314.97647880000295,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 370753536
+      },
+      "run_id": "3e1d970be1be778abe950194d9e63ea553676b57347e9d27c8d74b197400e5c1",
+      "saved_stage_elapsed_seconds": 0.028640199976507574,
+      "status": "success",
+      "status_sha256": "8571d92059c64fdfe1993574263fb36d9aeb0c859548c8b304f4b705ea841de3",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28183
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "16b167a75baf0d0d1d53e40fd1982b6e3e72a3ab283cf602d7786237e7688cb1",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 315.19674619997386,
+        "last_observed_offset_seconds": 315.46286460000556,
+        "sample_count": 2,
+        "sampled_peak_process_resident_bytes": 375820288
+      },
+      "run_id": "b4b9cabe7aba3f65f29fd31b8dc1816e7af7b0ac439b85a426fded0cbfccd3b3",
+      "saved_stage_elapsed_seconds": 0.41047289996640757,
+      "status": "success",
+      "status_sha256": "f5fcf2a346980cc0e79b405d982bf7088092f7aa194ce133bac6e9c4fa7ad76c",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 39864
+      },
+      "system": "B-RF"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "c8053f990c3eabcd28177acc01fad4c1ba0b1d9661b3cec558a812f9292f36d6",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "8d4f7c4a28b70d33ac047c93dd4ca75eb6a40c38c3cde39780110a6c10b4ddf1",
+      "saved_stage_elapsed_seconds": 0.02853409998351708,
+      "status": "success",
+      "status_sha256": "632d991dd583441335208bdfc4d8e05521707f806fc878e0d73533ca832c6c72",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26091
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "8da582e137b801a25f2c6699cbb4fd2ca991ed28dea01b35db0dd0c69f1885ba",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 315.68142109998735,
+        "last_observed_offset_seconds": 316.138321299979,
+        "sample_count": 3,
+        "sampled_peak_process_resident_bytes": 377442304
+      },
+      "run_id": "dd73ac9d4b4a0de6d55aa13d6a9e8d3441072bf6f34e16631f9a47317b3c0b40",
+      "saved_stage_elapsed_seconds": 0.5052645999821834,
+      "status": "success",
+      "status_sha256": "ec695db2010a93d4d28eb784c202884395709ca8ce8d9c8b28c3ef692d582d7b",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 40453
+      },
+      "system": "RW-RF"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "c710e8aa9bd7b31b5bca4a8b18b7e4dd61294bdcfec365d271ae2b07c650205c",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "917b0b7b7525b8d5be7beed925eb2cd42302de9a5275dd04a33d7efa5c28ad61",
+      "saved_stage_elapsed_seconds": 0.04032200004439801,
+      "status": "success",
+      "status_sha256": "2f9d2f7600b4772e8a77798682850f86ffc5920d3a424d6fff0ae60c9b1dc76d",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26132
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "4c92a165a647bf81bca70835ee613a426b8f71254133c225f29f6d8b54f753ea",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 316.3585342000006,
+        "last_observed_offset_seconds": 316.5791469999822,
+        "sample_count": 2,
+        "sampled_peak_process_resident_bytes": 383418368
+      },
+      "run_id": "9ef8e2526bae804428858affb86f0953b5018d7cd5c0316262b1ff248e606a82",
+      "saved_stage_elapsed_seconds": 0.3010579000110738,
+      "status": "success",
+      "status_sha256": "cce36768551eb4420f624acf91f55836fbfc3cc1f428f454d64423d12f357fad",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 44135
+      },
+      "system": "B-XGBoost"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "3f2a1d7bbf7165ddd1b26aa72917da6a279ff82ee2e8f3748c06a9524046bbbc",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "c1bc90f3436d52748d0be2b0823513a963ade66ddce6f3a3605558db060395b8",
+      "saved_stage_elapsed_seconds": 0.035766499990131706,
+      "status": "success",
+      "status_sha256": "23e478929ba06f30a47bda50fe4d5cd412c57745d44cd1a1b796f0fb54e060b9",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26942
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "a54016cbc1b23d48db88b802060fb104925d801ac6736aa0a664d3a0c0554bee",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 316.80023190000793,
+        "last_observed_offset_seconds": 317.03721169999335,
+        "sample_count": 2,
+        "sampled_peak_process_resident_bytes": 384434176
+      },
+      "run_id": "9372670aa554317c0679d559679f5cff419e58bd0c50ce30ae38b91139983865",
+      "saved_stage_elapsed_seconds": 0.28434139996534213,
+      "status": "success",
+      "status_sha256": "cd1b87b086207569f5c6fdaca6af8929f68addc409842961f171cbc0209372b6",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 44652
+      },
+      "system": "RW-XGBoost"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "7f3d03858f32c08cf30b9da84b2c74a2dd9c777da4de4a947f5f7f26577d3807",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "2a4c109afecf874db7d21a558cdadb856d11ce8e3fd2956b37e733f8a6cb76a0",
+      "saved_stage_elapsed_seconds": 0.037643699964974076,
+      "status": "success",
+      "status_sha256": "11ddcfb4f1315a62bec90ec82ffb8a6a3a2b2e9f65242734d5d071b633c97aea",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26909
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "93acdfb6aa3f96330e35efe93773e49a3ba39c9cd514028533db58e7c09737c9",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 317.24210510001285,
+        "last_observed_offset_seconds": 317.46129700000165,
+        "sample_count": 2,
+        "sampled_peak_process_resident_bytes": 387596288
+      },
+      "run_id": "e1f94f6404d886a8de66525a6cd746281fb6e9eb5c32cce234e70a7ab1d5788f",
+      "saved_stage_elapsed_seconds": 0.34908910002559423,
+      "status": "success",
+      "status_sha256": "7535203c04bad9b78fc3021f3f46c70e49040e9b75eadb79fe139f6580499004",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 52025
+      },
+      "system": "B-LightGBM"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "20a1787d05dbf7f0af0da852e8aea0af405741b4eb566b5261ed5048ee25358d",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 317.67853969999123,
+        "last_observed_offset_seconds": 317.67853969999123,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 387600384
+      },
+      "run_id": "ca8ad534e0943946ad0ff5874d83715876865ca7224ed8ac411a7241aa4e397d",
+      "saved_stage_elapsed_seconds": 0.04284639999968931,
+      "status": "success",
+      "status_sha256": "74a3f7d8824c541ede6f2a38ecce1fbb8372973de155378ba952d5549cb3ac49",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28254
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "e79eb58fff14e33ec408b73e04c5ed9d7cff900dd0bbfe9c9548c2c226047656",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 317.88505909999367,
+        "last_observed_offset_seconds": 318.10667529999046,
+        "sample_count": 2,
+        "sampled_peak_process_resident_bytes": 387702784
+      },
+      "run_id": "065f9329a798926604adfde7d680e0003383182a1a0aa68dc2cb2bc5b6d7305d",
+      "saved_stage_elapsed_seconds": 0.3316148999729194,
+      "status": "success",
+      "status_sha256": "1fd278c5bc59d1286e808bf54e15e3b3f7dc511de930b13f5c38e9cf8ec2757a",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 52557
+      },
+      "system": "RW-LightGBM"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "f8acbd09e508eeac376d5a36d57b7d96d68f7ebbfe35a7570453e7d050749270",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "a0e97d77d8552b28c5243852508c4d5444b7a71b31b65dab160b4be2ca17287a",
+      "saved_stage_elapsed_seconds": 0.03971539996564388,
+      "status": "success",
+      "status_sha256": "352955f1ae2eb456e55d5743ee689adc0d1cdac55da177c1afd4dffb7b910077",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28238
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "eaa58de9d72b2c4dfa3332420fd5d44e30b196d2b86200210ff8add17d233e44",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 318.3283570999629,
+        "last_observed_offset_seconds": 322.8567531000008,
+        "sample_count": 20,
+        "sampled_peak_process_resident_bytes": 663773184
+      },
+      "run_id": "bb4f3e91c02714b783740bdb8f22b7e0c594b07d0cbfd4eb037202c55a18697a",
+      "saved_stage_elapsed_seconds": 4.57934060000116,
+      "status": "success",
+      "status_sha256": "c95e07cecfa6a69ae406b9f60515295ff9ad4c7e1b94dd3015fed30e16f13dea",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 42828
+      },
+      "system": "B-TabNet"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "029783d33a0dc5c69bb478d83edb36d3a02a2d7a7b0a6ad4471f463aefd40c4f",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "7dfa508fb17eef12cb9939cfde61cac83205109d7b3c6e98a1d732185264733a",
+      "saved_stage_elapsed_seconds": 0.03911409998545423,
+      "status": "success",
+      "status_sha256": "6c73625adbf9fe9d992b0be93570429a03eaf807fc48d68db055ed241c9cc947",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26794
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "bd8af669e46f2e6a74e2e94dcced899e140dea0ac7242c47d5eaee24d01bd90d",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 323.06554019998293,
+        "last_observed_offset_seconds": 325.0178624999826,
+        "sample_count": 10,
+        "sampled_peak_process_resident_bytes": 666628096
+      },
+      "run_id": "efa8428db61c50772a3d902ba42be84d3850ea14edca0e6d758f62d233f1dceb",
+      "saved_stage_elapsed_seconds": 2.13432799995644,
+      "status": "success",
+      "status_sha256": "913962c388eb6de3835df8b54512740e2b662536e73689889ae6c3d76a133ef0",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 43567
+      },
+      "system": "RW-TabNet"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "62dee63412dfc4c6efc199414be03ee27fe2871905502b1372c6025f8b7442de",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 325.2258509999956,
+        "last_observed_offset_seconds": 325.2258509999956,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 666673152
+      },
+      "run_id": "4c3d742aa146bbdcf07cb2638ebe91c909bbd85c76731eaca70b295363f026ff",
+      "saved_stage_elapsed_seconds": 0.03926960000535473,
+      "status": "success",
+      "status_sha256": "5120bc6b1c38044dec1e68181a69490eea4f24a901ac334b5fddd5a7eb3f79d7",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26951
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "b0e612066d1f534f7637813b4999b5200b8911b66a16beb3e2f5be777b718d90",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 325.4480520999641,
+        "last_observed_offset_seconds": 326.9350775000057,
+        "sample_count": 8,
+        "sampled_peak_process_resident_bytes": 701591552
+      },
+      "run_id": "fbae723bee9040a3056ca484d49427d78eb661240cb17e31e2ef14bd14caa556",
+      "saved_stage_elapsed_seconds": 1.6555115000228398,
+      "status": "success",
+      "status_sha256": "0261edd2cd46efcc239ccdba9a6ad152ce1d7ab3a968f7fdd24cbaa089b94636",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 45321
+      },
+      "system": "NN"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "755daf8ccc74ad6ea6758d2fed08ab9ad5a6618409b864b896b316ae79a026ee",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "9a15a9460637225c00597b49c86cc2546012b691663e8320cb282672663899ec",
+      "saved_stage_elapsed_seconds": 0.028008699999190867,
+      "status": "success",
+      "status_sha256": "55c0bb06fdb47d8b8cf5c26ce87a9c993ac8cad07e2ed8d534047a5d1ac18ba2",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27598
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "66918aadd248a9f0d7121d6c84b77650ad54d25ee970f7ac723383d73d30403e",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 327.15053689997876,
+        "last_observed_offset_seconds": 327.8489355999627,
+        "sample_count": 4,
+        "sampled_peak_process_resident_bytes": 711114752
+      },
+      "run_id": "22471740383dc0c0ce38311b1564138bdc5de8819ef10e5ba6a7bf0e5c6522a3",
+      "saved_stage_elapsed_seconds": 0.857496100012213,
+      "status": "success",
+      "status_sha256": "c9b6674bdf521e96a9bf189a4fd0e30389331d503f8c0b1d15621fa88af49a6d",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 45816
+      },
+      "system": "ADB"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "f5806b8ddc71128775758e72baa37fb45c55ce6127c28d473511cba883ec3e89",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "ea7e64a0d14e8be1f54adfcefd0e03c9fe918df4ed5afcc7e469e483ad9d323f",
+      "saved_stage_elapsed_seconds": 0.027791400032583624,
+      "status": "success",
+      "status_sha256": "d99c9a8f528e5ba8673178cc16ac4fcfb47febdbd86cdfc71b3ae39834a07876",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27298
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "d86db702883046955a9ca87c9843e8dcbbb654c91ec332b652c005fd6bd3edb4",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 328.2890389999957,
+        "last_observed_offset_seconds": 328.73127479996765,
+        "sample_count": 3,
+        "sampled_peak_process_resident_bytes": 714698752
+      },
+      "run_id": "739e8ee39c596e68e2ca231818975699f69279591c5ce2ebbd4ce52b283a40d4",
+      "saved_stage_elapsed_seconds": 0.7135520000010729,
+      "status": "success",
+      "status_sha256": "d413765adb74e3105a3d509467f66088da2ea761bae00aa23aa26c26c6108ce1",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 132534
+      },
+      "system": "URS-ADB"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "27d0ec20ea0dfc70683198b24b4b5a462781c3188bfad0f10f3ec6acbdba97e0",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "1fafe133ebc16605e79cc32fe8a5d7d529464980455f3ac816e690f3fb04fa76",
+      "saved_stage_elapsed_seconds": 0.028634099988266826,
+      "status": "success",
+      "status_sha256": "c064f3e89e4022f61d79261f8633fc6f30def08bade68ea2ef67190a862c987a",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27306
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "562dfcc93dc408c296cc46a6465206430a0389be113e65828bfd130f880ce11c",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 328.9490024999832,
+        "last_observed_offset_seconds": 329.47398680000333,
+        "sample_count": 3,
+        "sampled_peak_process_resident_bytes": 717897728
+      },
+      "run_id": "6023017828111b5c2a82693512ef6b4df74b08b1f9d97171673d6e2f7b51979f",
+      "saved_stage_elapsed_seconds": 0.7146372999995947,
+      "status": "success",
+      "status_sha256": "aa50bf72098ad7f9b540f7299c4396dbb55132f44231dd83c93f778247c04f2e",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 131839
+      },
+      "system": "RRS-ADB"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "71fb469adab7a83dd0cfb24ff000ea7cdf899df9e3ee5d240d15d41ebbc9e931",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "3c04833b1fe833bd7e6021f470e2785871d491e1f68dd96f89c52e608df98d09",
+      "saved_stage_elapsed_seconds": 0.02949559997068718,
+      "status": "success",
+      "status_sha256": "8ccee3ced2e1575241d08b8ba2ffcb940dbfabd6fdba83fe92efc677de41fd95",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27168
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "eg_internal_dummy_fit_count": 0,
+      "eg_internal_fit_count": 23,
+      "eg_iterations": 6,
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "aa33007689d43d56561fdcac8246e7bc625cf48f5cd1eae0f060d666c90bfbc8",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 329.9158435999998,
+        "last_observed_offset_seconds": 330.59118489996763,
+        "sample_count": 4,
+        "sampled_peak_process_resident_bytes": 722046976
+      },
+      "run_id": "11275e499b9a4f3d6c14a3418abd03740c5242af34bf9a01b9273c3b34dd756a",
+      "saved_stage_elapsed_seconds": 0.8949270999873988,
+      "status": "success",
+      "status_sha256": "dc914039311407cc1fe7e671767ffaa1a6c10fd9239977c49622e58210aee294",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 45744
+      },
+      "system": "EG-LR"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "e4dbe05fb12b95d4c734e8c262a4d23f1b3e63a0b35c0862405c03cb63e077d4",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 330.7953561999602,
+        "last_observed_offset_seconds": 330.7953561999602,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 722051072
+      },
+      "run_id": "5875b29f0f4d2c32bf008b3f1ba713da2cc0df13706c2839747bbddc57cdcb08",
+      "saved_stage_elapsed_seconds": 0.028379599971231073,
+      "status": "success",
+      "status_sha256": "c09d4e4c43372b4b251404630562ae693019a451f6d64e24d464efa843133b90",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 25876
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "eg_internal_dummy_fit_count": 0,
+      "eg_internal_fit_count": 254,
+      "eg_iterations": 50,
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "ce1e084043aaa5938ded7ad6f18b2fffa909de72e9b0acf9ce085ab7a99cd7ef",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 331.0013670999906,
+        "last_observed_offset_seconds": 383.3137104999623,
+        "sample_count": 228,
+        "sampled_peak_process_resident_bytes": 726040576
+      },
+      "run_id": "cd3681feb198485ea3c5ff6e9605e62747b4c1df2212876d6fb63be2ea202aa8",
+      "saved_stage_elapsed_seconds": 52.52736070001265,
+      "status": "success",
+      "status_sha256": "765dc9e2d5232fbcce437c6786920fc931f29fcfbb66ed4908d2aa6ae5896286",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 46993
+      },
+      "system": "EG-RF"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "d315bb3bd76b796dc3ebb989030cfa912d84c7594d48256d0bea2e3f6f73f647",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "fd7ff0a25433f45789b22489d6cda3bc66851b2f5e096d5183a16d9eac7659be",
+      "saved_stage_elapsed_seconds": 0.02901110000675544,
+      "status": "success",
+      "status_sha256": "bd5a1df32e5fecb138c7248ad848431d284d1613c86b4d45f48381e440f196e4",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 25465
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "7e6d0b5dd2a65740754388b0599ce3b7e98a9a94f8a471d6f78a9be29b304a52",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 383.533624099975,
+        "last_observed_offset_seconds": 383.533624099975,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725753856
+      },
+      "run_id": "245e93fed418937e139c872451c7e35126b4db41f91d6814efeb2fec1e040e2a",
+      "saved_stage_elapsed_seconds": 0.0917083999956958,
+      "status": "success",
+      "status_sha256": "086c9569859e2aa4214beee99538317a863525a3f3ebe321e4f0498f19531dff",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 33749
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "f17df846f6971fa4af485b264adfab2dfc720ff8f02600c77ec918c47609c875",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "e7fdcc3319edb7bfe2bd5b885c0ddad7c2e2e97cb7fb91fbb7b765d201be1e8e",
+      "saved_stage_elapsed_seconds": 0.0299517999519594,
+      "status": "success",
+      "status_sha256": "ff895db150fe7fc6ae0fb1541e6a2647d7202eb032b4864718efe6f4b95c104a",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 31667
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "4b9a23124689c653d4b29b73c81cbd713e627300bec8462ccde6669296a27608",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 383.7539383000112,
+        "last_observed_offset_seconds": 383.9722363000037,
+        "sample_count": 2,
+        "sampled_peak_process_resident_bytes": 725913600
+      },
+      "run_id": "a98344616bfe140702b73d28dda526576c2625d4946bbe9576ee23018d221bfc",
+      "saved_stage_elapsed_seconds": 0.20762020000256598,
+      "status": "success",
+      "status_sha256": "601116e728128e8171d0554bfc4305b1ad267b0828a65f3c0ce0879523a75ba6",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 32130
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "bb9dab9c12318a26588f7bfc11845a34682320a71dd32265cadcbbda52527f41",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "72f181704be6ddff529ae56ba62c63a8340a7a7b8f05e95560d50b062f602761",
+      "saved_stage_elapsed_seconds": 0.02978029998484999,
+      "status": "success",
+      "status_sha256": "23c6b2d72e6d89ff6962d01eadbcb450175e402bf70c716a338bb1c0b3093198",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 29185
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "2df823c72900237887e448ad3f7aa4600e502fae04ed8cfe8d9126c70ad4a364",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "b583f147b30c4f5121214542b2a2911bf10a825086036c9a5313c6712d486689",
+      "saved_stage_elapsed_seconds": 0.038132800022140145,
+      "status": "success",
+      "status_sha256": "9040e88111f694f8bede89abf04cf34fc9466913c4924d81d3f8946ad08f2153",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 33760
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "84de621eaa1464c781a0991523889bfaff6092857d9e4abab2d96ddb6398597b",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 384.1765669999877,
+        "last_observed_offset_seconds": 384.1765669999877,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725913600
+      },
+      "run_id": "81ba0ceaf5a7083b7dc9b25d173f6186360974531414df7e1f06116ad8ed8aae",
+      "saved_stage_elapsed_seconds": 0.030218400002922863,
+      "status": "success",
+      "status_sha256": "f5fe69e0dd03d555a318c00592161ff74a1fd2df6943886cce3a5f9d8766294d",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 31678
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "5944203db9e1c30b5b538be635cba37627980657146ef383cbb7dcc43b2c5722",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "1facf0c4ac2c1f127f0a9bb7052e9422248af0609d9c344f3c4b2a5e90b20ee9",
+      "saved_stage_elapsed_seconds": 0.048334999999497086,
+      "status": "success",
+      "status_sha256": "61d1a98451404f896b95e588b22c5a9260b2e24a1069413cc6bbb7e9a22139ed",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 32259
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "c15523f06429c1bf809b9419e76835b809f693fedf8f8b5d2950af144edacbfa",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 384.3953368999646,
+        "last_observed_offset_seconds": 384.3953368999646,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725913600
+      },
+      "run_id": "ee48f53300718032ae1ca57689384b4871197080233b69467abf375e93e4b79f",
+      "saved_stage_elapsed_seconds": 0.033539799973368645,
+      "status": "success",
+      "status_sha256": "2aa54b09026994c635bfa8a99b453d721ccb22893259ecf4f75a1ad9766731a2",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 29276
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": "numerical",
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "f626811fc89d1edc40ce0eb2bd57ecf15d4c2e620f7fdb410e6e3fb46b2633cc",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "da0093e2b7e96daf70b8a3825bbe40a39230cdae069d3625bee36ed49275242e",
+      "saved_stage_elapsed_seconds": 0.02553109999280423,
+      "status": "failed",
+      "status_sha256": "5c4e1262a079085c64004d2a8170364554116af479d9d99967d719d160674390",
+      "storage": {
+        "file_count": 5,
+        "logical_bytes": 4001
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": "dependency",
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "26237926331839b6605acdb3b1c045fc5536d010ef0388e81ca16ec3fc4a972e",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "8c64f5020bdb67750d2848a58839af59928ad65c9047b107fa0f2e3ce3f5f3ca",
+      "saved_stage_elapsed_seconds": 0.01523679995443672,
+      "status": "failed",
+      "status_sha256": "64038dc696d3dd635e7fe5ed8eb70923a2652a77a08cdfc04d54a429ed8324be",
+      "storage": {
+        "file_count": 5,
+        "logical_bytes": 5012
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "59d2b0b8423d209f415842fc2ce73667e454d3b90009b07effc27b45467f2395",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 384.63750249997247,
+        "last_observed_offset_seconds": 384.63750249997247,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725913600
+      },
+      "run_id": "6dd3044c65e5b18c81735e2d2a698d1488214248b548cd51ba4845c7cc7d5136",
+      "saved_stage_elapsed_seconds": 0.04686729999957606,
+      "status": "success",
+      "status_sha256": "0974903ced1de7967a529b4fb7bfde341d510014072e8fa9c00c00896245e5b6",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30163
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "fe83f99532b282451be1c9a9294c2b84dc4c52abf6610b1a31f4419ee71a2653",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "84a1e03a8ebb176ea9d34bc6b78aac13f2e9d62e9f9adb9ca6c9423b836d9e84",
+      "saved_stage_elapsed_seconds": 0.03070620005019009,
+      "status": "success",
+      "status_sha256": "eb7bbcf2f4b8e503df2d2cf7ba2b709d0c78c01b478327829cc361c9747cfa8a",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27262
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "95ae3e60dc156ee469c797c016f960dad4441affdfd93b64c989e41feceed45f",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 384.86529659997905,
+        "last_observed_offset_seconds": 384.86529659997905,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725913600
+      },
+      "run_id": "77464831e638a105cf6a3b3cf7be5ec1d7d6c53914f3cbe2339b9c6dcf6fb042",
+      "saved_stage_elapsed_seconds": 0.04435159999411553,
+      "status": "success",
+      "status_sha256": "eb736b4fc8290b3ab8fd2941c077e026d2bea25b44331d920a0da8c461906ec6",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 29953
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "24f0da1e97813898a85c5898c32f232902910c9c105b877f20afd98f1fc4ce2a",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "d7d9edc0b63305b36892e262a049bacfd77bbb279493357f723629dca7bc43bd",
+      "saved_stage_elapsed_seconds": 0.02994919999036938,
+      "status": "success",
+      "status_sha256": "705cf9f5523b6328bac7550ef9b2948e05d445eb845a5757c8e19d6bfaa8cd7c",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27871
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "87e3d4798380d6f7602d486b96963b7a946c7b5742c558d1f9bc60d589c5b571",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 385.06900419999147,
+        "last_observed_offset_seconds": 385.06900419999147,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725913600
+      },
+      "run_id": "8e6a1d9b660a1b32717a70b4ab71219a935df2945b5dccb61e47217aeb2b97c1",
+      "saved_stage_elapsed_seconds": 0.041052999964449555,
+      "status": "success",
+      "status_sha256": "6dc977031ae4815c04af7cd28d6b7ef37c2f078d774245831314eaf339f6563a",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30197
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "df59893c2ee16d1d7390fa1232db9fdee2d5001cf49b05800a8f4297a1b3db38",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "bbd1be3c4c4fc5326834d1ec5f3be76cade9be64f13b43f5c243e8151b5a61c9",
+      "saved_stage_elapsed_seconds": 0.028307100001256913,
+      "status": "success",
+      "status_sha256": "8d9e5b6e08a9e9c2f19513c544bc89054cff58d39d2d70010bdf73d715002789",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27243
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "de9cd46f4a89be8f3395a2becd7e51895ed40f5e77dbb45e0f239f0711d9d0a5",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 385.27290929999435,
+        "last_observed_offset_seconds": 385.27290929999435,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725913600
+      },
+      "run_id": "4da96a477f9b2f3a2ed25b8f3af91dd0a96f5ed63467f05450b6fc48d4aef056",
+      "saved_stage_elapsed_seconds": 0.039937299967277795,
+      "status": "success",
+      "status_sha256": "8e57c7236a1aa5f120b6b6791ca19d68bd0f8bccaaaaea0ce3c9320af0da4faa",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 32034
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "4245a9a75aa393d4e00d93e8d632259a0def77a84777759d039182d88a156c04",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "fb6ba0e3c1fc8edd1ccc1e718e26e1d7452ee4844a79ccfd2d61bfdd3841b691",
+      "saved_stage_elapsed_seconds": 0.03713660000357777,
+      "status": "success",
+      "status_sha256": "0c6fc962609eae980671a67ed25ac16e50991f5e9f2d69283ae808080d0cfd73",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 29950
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "cd49a1d24368551245ec84fd4fa1f9e86195ecbe69a46f145ad2ddc4ba34e895",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 385.47666589997243,
+        "last_observed_offset_seconds": 385.47666589997243,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725913600
+      },
+      "run_id": "6b2098fd2c360ed4187331bbb64a9cade879742d91d111db8e9cedef2c2dc83f",
+      "saved_stage_elapsed_seconds": 0.041985100018791854,
+      "status": "success",
+      "status_sha256": "f9a78886a82ca797a905e7b13dac6c27c20086f780b89350e951e4f7a433c7b0",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 31116
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "bde954e7c29985512013c0a7225a6b3a53cf02bbc7286b5e539741135e6a3a2b",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "e3f137d180b28e5f637856f5beaeea5ace0016e36a91dbedcb616a3ce2b46bac",
+      "saved_stage_elapsed_seconds": 0.02811370004201308,
+      "status": "success",
+      "status_sha256": "ffdf99bb864f2497d312b97863d21cd76b3be4d9d89fcddc632206132d0d793e",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28131
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "dfa4572321cc5d45c1ccd8b8da02606e8548030b9495f5fc1539924312d2be7b",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 385.67937039997196,
+        "last_observed_offset_seconds": 385.67937039997196,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725913600
+      },
+      "run_id": "4e86332169c9ac41f8df054c037e632e79c35f3f34b2f12eb0589a1393f965af",
+      "saved_stage_elapsed_seconds": 0.03985790000297129,
+      "status": "success",
+      "status_sha256": "04e2bf8d2d4dddfc2d17f70d9d854d99c9d4226ecfd23117394db64f3a0e6d65",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30997
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "125a97ee539be85680fc094b32c4038921fe1ea85bb1ceed687244278129e448",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "3deb6e8034fb3ffea3d7845772804458757c54e7ebb14f2e0b84bfa76488f491",
+      "saved_stage_elapsed_seconds": 0.02974470000481233,
+      "status": "success",
+      "status_sha256": "b928df394b02a75a431b2d964dba9e4060d6a0135c91cc7e22fe7378e4c03ff4",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28915
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "819471451d9878baf0ebec57f932a43da87e234f5b13ce82bbf49f744f810c28",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "26de3f383d7c24ac73e28030547ab053b3683800e2850fbdeb910a077cb30be1",
+      "saved_stage_elapsed_seconds": 0.043032500019762665,
+      "status": "success",
+      "status_sha256": "0860f40adf29f1b4b1ac55f8637f7b6fe03e664e0447971688d094983476bb6b",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30872
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "800f62c0b5bcdb2e81243f8cfe1aad4240a8cd4493d43f0623ebcf6e50b14ca4",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "d9b78cfb1fb5091e4d849562f006b3e7d51baa657da24fc49c6034546fb59fa5",
+      "saved_stage_elapsed_seconds": 0.028474599996116012,
+      "status": "success",
+      "status_sha256": "efcae9a1332f4ec8358340ef8fdc7d5cba904777b96437f665e330fc378e6557",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27911
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "6a2521740561ab839bb5204c96a2ee34c8afe19d7cc9584a660186786e4b032f",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "b32ef0413ce1633926d55dad68e4fb78403c0d0b061a0ac833b128749ad94e20",
+      "saved_stage_elapsed_seconds": 0.0355457000550814,
+      "status": "success",
+      "status_sha256": "20c691e92da71ba9dde41b6f18e83d573bd5fb8153c32858dadf8e1f60f38ed3",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30486
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "8e372eb3c4604b4ada68901eb504ba72cf410eec8119ec177a304d2256853059",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 386.10166449996177,
+        "last_observed_offset_seconds": 386.10166449996177,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725913600
+      },
+      "run_id": "ab1116bd0cbd7609b9ab91afa2619e763bbde0e46fc152e06a85ceb09f59c614",
+      "saved_stage_elapsed_seconds": 0.04032470000674948,
+      "status": "success",
+      "status_sha256": "2ffa5706ffc2601683b4761f27427817004e30c9271ba7b8955ce18dfd7df66f",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 38901
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "f396c5eb99f511da227015cba0369ea2b194ae056d9dd9138451623ef298d942",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "07720c4411dabd8ff548857654597ad5d002294ac8be4efa236f0417d3815a90",
+      "saved_stage_elapsed_seconds": 0.04112359997816384,
+      "status": "success",
+      "status_sha256": "f554235e1e41a50487aa113c5a562494b7fb03ccc343778008a1e7f775bab061",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 38884
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "f4a66aeb8acf60e42aae9d3178ae0cba641a4f4e3aaac16d0b9289be65804eab",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 386.3213229000103,
+        "last_observed_offset_seconds": 386.3213229000103,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725913600
+      },
+      "run_id": "b1a2bb3e906edd3484c1eebd110446c79288695bcf8ee99fd3a5025ebc3b6288",
+      "saved_stage_elapsed_seconds": 0.03737609996460378,
+      "status": "success",
+      "status_sha256": "e46c0da32fdce6fd01744e7d2a711c2ef28d8e587005a993ff3a109869252415",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 36324
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "287fa89f58b095254757979d71253b3bb3b930858401ca7c17e215883299944a",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "2f2da3bae07a32a7bab9c259f89d2fbedebbf0956241c9cdcd13e0acd4247ad9",
+      "saved_stage_elapsed_seconds": 0.03992589999688789,
+      "status": "success",
+      "status_sha256": "688ad6bb673b3f3f45cf8d8fefc82f8e16c483037f96c7938067457a9e5755c5",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 36327
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "2b80e99560a115ac3444dd61ac69596e6347c8b6cbaa46845d1ce503ef877af1",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 386.5402267999598,
+        "last_observed_offset_seconds": 386.5402267999598,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725913600
+      },
+      "run_id": "58c863caf1f491beb8911c17e1aaa09405271f24603caedf966edc61a9ad3ab5",
+      "saved_stage_elapsed_seconds": 0.041986599972005934,
+      "status": "success",
+      "status_sha256": "25b7ee940cfa80c734675e91bf28603c6a1b814e0e298eade6fdca98cbc4ed52",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 38902
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "5c8f30ab7179b23a96f33808c3c551c95d90a7ac647553ddd086490ae978bb21",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "82f3041b0fc5e9fc5fc23ef56e4f595d3f84cf28eb4fbbb9973b5c55d1407dcb",
+      "saved_stage_elapsed_seconds": 0.041530099988449365,
+      "status": "success",
+      "status_sha256": "e9d8f7b4006beb3c51cbce55b168cd4679dc5fd92e36f498609b5e1eeae1c319",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 38885
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "99d502efd3e808b31b3e183272d5ba6b0c77265fbcf20223ed2305b73198cd40",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 386.7452249999624,
+        "last_observed_offset_seconds": 386.7452249999624,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725893120
+      },
+      "run_id": "d6401aab828b3002a39559b0e331010e7a636df673dc14efa4206c92a4a1cea6",
+      "saved_stage_elapsed_seconds": 0.06514909997349605,
+      "status": "success",
+      "status_sha256": "d061a1f5a526b3a4350d5328ad867b5cf10bf8fc8705294496c13c2db6de02da",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 38374
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "83b6e76f65d9639c7dae341e4101fa7f472aa633e569516c7a6dd466bafba8ab",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "344a7da5c729c7859db10d431f9d2ed6015abe13067ad90cb4c861ff69bda0af",
+      "saved_stage_elapsed_seconds": 0.04275870003039017,
+      "status": "success",
+      "status_sha256": "3ca5821a133edd1db612df0d6b6a777132eaefd9d56ea57c16b257ba5e3df06f",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 38377
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "1bf1013dd764a2a262b568ae3e630ac5eb0797e4313d3fbba96aca12b3ec81aa",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 386.98064969998086,
+        "last_observed_offset_seconds": 386.98064969998086,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725901312
+      },
+      "run_id": "979e04e1c9903b70758bfe6e84dba0930a78f1499aa05e481fb75c87f2ce35cb",
+      "saved_stage_elapsed_seconds": 0.032046500011347234,
+      "status": "success",
+      "status_sha256": "fa4e51e7ff98ea8dcbdf539a46b599ac17b4c90458b170b04067fad6075f1cbb",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30084
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "48f7c15a6a23e3625faea5a25090f604ec6df4493663530911f65cf2313a07fd",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "63cbc1465d1ff90c811ab05950a5e6b4f24165248eb85fc966d345770404cdba",
+      "saved_stage_elapsed_seconds": 0.029790000000502914,
+      "status": "success",
+      "status_sha256": "f00f1a3764ba21642225959df973662ee5330b22bcb55ea2c3ae3eee74bc0731",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27819
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "f0fd9e491b5ac8f4019c12d2ff35f9a33a94b74a72970bed568eb59b198e1d12",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 387.1988737999927,
+        "last_observed_offset_seconds": 387.1988737999927,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725901312
+      },
+      "run_id": "052e8adcf5e0abf002b2f84b3b7b121ebf05654f953a19b563c6d9bc6aa6ff39",
+      "saved_stage_elapsed_seconds": 0.03056839999044314,
+      "status": "success",
+      "status_sha256": "416028a5c242910855cf6b3f45f52b79934fa767bc9b5e4ef196f816cd347fc5",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 31081
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "d0d15e8d15f77d291144ea28cefa7b22605087cc66e27dc4d7a50c654cbf3c65",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "eab5da64a5aba22f74044bc8935950d034e8d31d2be22d1801b0945ea09c5643",
+      "saved_stage_elapsed_seconds": 0.02915069996379316,
+      "status": "success",
+      "status_sha256": "9788c3d88979614461d77fde3d9fcb436153281d1b6371f3c19d8d6faecc1a84",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28816
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "23e33cdb44450b6bd12214b0195d5738d0346fa362234b33a3da83dde41b66f0",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "d97ee577bfbcd70e3a604b6533f0714cd9b6eef90d3e273205257c8c11e35b4c",
+      "saved_stage_elapsed_seconds": 0.031588600017130375,
+      "status": "success",
+      "status_sha256": "b5161496a320fcbeae478ecbcc8e0c4ddfbf785f78cb0c21fb70e63595bfd8f5",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 31192
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "afdaf0190e7789e21f09a2bda5c3c0e8d353fc875a15183412131209c869bd76",
+      "repeat_id": 0,
+      "resource_samples": {
+        "first_observed_offset_seconds": 387.4051829999662,
+        "last_observed_offset_seconds": 387.4051829999662,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 725901312
+      },
+      "run_id": "ed475f04079a7c239d7059880addb59e607dbe0fb238ad60b8cb97d582dad495",
+      "saved_stage_elapsed_seconds": 0.03138940001372248,
+      "status": "success",
+      "status_sha256": "1106f428785f6d149f542ce3dbfc3b0595e7e4cc9fb5edf1afc74258e76d7d81",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28915
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r0-51eed0011798",
+      "node_id": "b7e904040580ba4d7249ba6aab18cf9b2c658a9f0cde26ddba890367797656c5",
+      "repeat_id": 0,
+      "resource_samples": null,
+      "run_id": "fd08888258dbf6c300831ee0e7e67906237c86ee3b20e71661c706d7c8cb8b78",
+      "saved_stage_elapsed_seconds": 0.09197979996679351,
+      "status": "success",
+      "status_sha256": "231253f99e02027d7bd49967b076ae155dd6958aac990b03d3d10239eb3d1be8",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 39468
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "d1f9c4558625017c0aa2b4823dda52e6dcc343e63f0420fefd7f03c25a7786f6",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 338.5389549000538,
+        "last_observed_offset_seconds": 339.5900256000459,
+        "sample_count": 6,
+        "sampled_peak_process_resident_bytes": 330543104
+      },
+      "run_id": "2c0817eea7f73292c1fb45d942c10b1bae4bc47f39614a0d03d8bb1f0d541cdb",
+      "saved_stage_elapsed_seconds": 1.1351552000269294,
+      "status": "success",
+      "status_sha256": "7e1132221b847fec2dce6af7604510f65f4537860e8fa5ee21cb2d1b25e0505a",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 42275
+      },
+      "system": "B-LR"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "4f75cc9e2285b49322f89c839f08c3750f43dac161885b8b9166a51b3693f01f",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "2626e8cf67af2bb678852c0a855cc80fb053d22ddd9e7e890a6d88249d31d57f",
+      "saved_stage_elapsed_seconds": 0.03742130001774058,
+      "status": "success",
+      "status_sha256": "2f0f712da93ad409828d0fe164fe422d24549023b555274ca7cf2a7f02d4f1a2",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28166
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "c503f737dbc5eb3dc8f43a0d236bb76cdb1c58f36631050ada8b1e57bbc63707",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 339.8098603000399,
+        "last_observed_offset_seconds": 340.0607520000194,
+        "sample_count": 2,
+        "sampled_peak_process_resident_bytes": 333406208
+      },
+      "run_id": "619544d71af3990a02b851335621969fca8bd95e28d9d04bb64f5993e7e7b063",
+      "saved_stage_elapsed_seconds": 0.23347249999642372,
+      "status": "success",
+      "status_sha256": "eeeded319e215adb5005304e245a52664b60a2df3a270e82196b6528682c1874",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 42841
+      },
+      "system": "RW-LR"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "05e923b9c7e4c8cc11965dbb95054d22f43a1be3a9fd5d1ae43f4e6a77a5c650",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "122a6e23b610ced19d42e9e495dd6effc660f1aeb597736668aa8cc3f125204d",
+      "saved_stage_elapsed_seconds": 0.027000400004908442,
+      "status": "success",
+      "status_sha256": "46351e511e1584d72e2d3244f10de61a0fbe12a4b11ba984f370fed7ea8dd20c",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28183
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "36a15779c59b5ddbaf83bf83b78cf0ba6ae315497888fdc7f1211052804baab0",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 340.281254600035,
+        "last_observed_offset_seconds": 340.497851000051,
+        "sample_count": 2,
+        "sampled_peak_process_resident_bytes": 338440192
+      },
+      "run_id": "337ead4c7d203cbfad1861a031f2c0d50207c4eeb6d605efe4b82d5228391878",
+      "saved_stage_elapsed_seconds": 0.3910975999897346,
+      "status": "success",
+      "status_sha256": "2fe0f0c4da8e6ac905fe007bd249a6bbfc7499a4e37b902e9d566eef0f7be356",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 39863
+      },
+      "system": "B-RF"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "d28a41624e0905d70d44a97db5d589b3125282a2e4d9f39e0a2fd02a6f410d6e",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "660d7bfcee7dd8610895d9514aeca8577ca2852fc4d745701ae8459ca67f1956",
+      "saved_stage_elapsed_seconds": 0.028769399970769882,
+      "status": "success",
+      "status_sha256": "dba1bd3e3cb3863643d26b76ac936baf08fca683cf73ba2753f15228db371a79",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26092
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "94328ea6930143048042b7bbaf0f681906f0d15995fdb4093bb68942c52dc73f",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 340.9364097000216,
+        "last_observed_offset_seconds": 340.9364097000216,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 339554304
+      },
+      "run_id": "2504d1eaccbcf413c7a299732e156990f2d1e89485832808304aeba875c6ec0b",
+      "saved_stage_elapsed_seconds": 0.3829269999987446,
+      "status": "success",
+      "status_sha256": "137433b36752f69759bfdbb4eab33e52acdea7d195e2d079e18a0fb96e41148b",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 40453
+      },
+      "system": "RW-RF"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "236f4b942f97daa62947edc89c6247c7ffaa68dbca65f0fac24c71d632ab005d",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 341.1710093000438,
+        "last_observed_offset_seconds": 341.1710093000438,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 339828736
+      },
+      "run_id": "62efdb737047f49b3ef6157f4d216c5d896f7817e1008ca936d939c5f9d5f89f",
+      "saved_stage_elapsed_seconds": 0.028379400027915835,
+      "status": "success",
+      "status_sha256": "e0fe10d9fcbc20e30687e5ce4fee65ece621d7cc78dadad2b560b52624e0c726",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26133
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "410d51534c4702c3c9fabbc2efa1ecbf1b32914d7692e603c348e6aeb08e2836",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 341.3902442000108,
+        "last_observed_offset_seconds": 341.3902442000108,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 344096768
+      },
+      "run_id": "3b16597eb8f6db815ff89e0ed88dfb712238e7af6b3daabf5accdd7b4e51698c",
+      "saved_stage_elapsed_seconds": 0.2645918999915011,
+      "status": "success",
+      "status_sha256": "849f870204ee62c6a2da8101447aebc930f59ddc64374a2383f412c132a8b061",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 44135
+      },
+      "system": "B-XGBoost"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "ce44d7f3dbfab1a7773a4e6d82000023a37c4de98c9e4aac777b2fb67a06ba31",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 341.6113172000041,
+        "last_observed_offset_seconds": 341.6113172000041,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 345665536
+      },
+      "run_id": "f26ad04affcd454d206715f77dccc4f17b89384cfad364b6734cccd8f588dac8",
+      "saved_stage_elapsed_seconds": 0.029256600013468415,
+      "status": "success",
+      "status_sha256": "53dedbff28397bd4fb69920d5e817f03df93f4a24e53dffbe8cedf45d3a5ef35",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26942
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "759481f43b0d0d519f76d65d7ae5c114ef3b1da8702ae97e4a0ee324220cd81f",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 341.8185407000128,
+        "last_observed_offset_seconds": 341.8185407000128,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 347385856
+      },
+      "run_id": "f9fde541cbf04c05fb6e9c47698ca78d4fb105492cffb0b88d1d5d4b49d97b51",
+      "saved_stage_elapsed_seconds": 0.26166690001264215,
+      "status": "success",
+      "status_sha256": "a008e7dcc61e86624c6013dba484d3d334d267c671ecf6d9cbf7cc1762afb1a9",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 44652
+      },
+      "system": "RW-XGBoost"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "e08ff8912253268b64e215ad5f140b18533d6ffc9c15d01c367d2038c9366eeb",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "d317089e996bfdb577288a649fb57ceafa85e7ea889e410b194484d40ef9c58e",
+      "saved_stage_elapsed_seconds": 0.031643300026189536,
+      "status": "success",
+      "status_sha256": "04e76dac3db25448bbf2010ade2b1a599bb10dda0636652cfff656397bbfa2ff",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26909
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "ac91b1174dc5141d32534833911610e1fa8d8342f764d2f46003b489b34e93ed",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 342.2526382000069,
+        "last_observed_offset_seconds": 342.2526382000069,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 350724096
+      },
+      "run_id": "2605c758028cef8def32cb64e95f4954dc221b260ae2be0b6e5d3b1768c9aa74",
+      "saved_stage_elapsed_seconds": 0.3320909999893047,
+      "status": "success",
+      "status_sha256": "2061afb027c881dad95a97f7aeccddcc9471f977e89c22278e63e41e95b373a9",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 52024
+      },
+      "system": "B-LightGBM"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "7f76358cf53e8e3ea468d05914e4ab878f66258da67f6aaf0ab88dfa432176f7",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 342.47292620001826,
+        "last_observed_offset_seconds": 342.47292620001826,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 351293440
+      },
+      "run_id": "c2604de562d5e7c12350cf5d013039252c7968f9fe217b7f13e606bb41ed1e1d",
+      "saved_stage_elapsed_seconds": 0.03493230004096404,
+      "status": "success",
+      "status_sha256": "e88df17e7a9c1907106972114147c923f70b1e31c0352c9e02fdcf126f49eb00",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28254
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "a60df6927a4ee80b4a16fe90b9ec3ba784d27f2c5e5b19239134b1a96103a2f4",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 342.6932417000062,
+        "last_observed_offset_seconds": 342.6932417000062,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 351584256
+      },
+      "run_id": "d1fc5d207e254c092cf12362b8d1d862cbab3aacbe6056b7d51fff23ad2550f8",
+      "saved_stage_elapsed_seconds": 0.28610440000193194,
+      "status": "success",
+      "status_sha256": "d61b0c217886265f271b9ea0e296783b8f6952d9b07b389dd61ac423d07b444b",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 52493
+      },
+      "system": "RW-LightGBM"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "0be50d5677ab9e2f4cc26da027971ced179feb607eba4eb57150423a4441808d",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 342.91174130002037,
+        "last_observed_offset_seconds": 342.91174130002037,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 351752192
+      },
+      "run_id": "bc8a8ae55a47c311dd8b52353c0fb256b4f10fe127d4dedb22b9433ecd556345",
+      "saved_stage_elapsed_seconds": 0.03500640002312139,
+      "status": "success",
+      "status_sha256": "00ca9fcff739438c6074a3da0e0b40647a40b4b554333db17fae33942c6ea5b7",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28238
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "2eb940ccdbaa47ba7d21724710eb40288d1f73ac3df39dde255b9f6ade2bc0ff",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 343.1326640000334,
+        "last_observed_offset_seconds": 348.4311592000304,
+        "sample_count": 23,
+        "sampled_peak_process_resident_bytes": 573431808
+      },
+      "run_id": "a250736ef88914be6fb3d5ff4049a170f6723ea21d345ada18eab222066f480d",
+      "saved_stage_elapsed_seconds": 5.5759798000217415,
+      "status": "success",
+      "status_sha256": "95e7b2adbafe190e87a2b1c148969556838cad84bfd6f69b2c0dceadd5fab90e",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 42830
+      },
+      "system": "B-TabNet"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "276152e616c3f83419c82261e5c388f3b9167992e3325dbdc07c526de86352ec",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "45c74c50a11917d09da3b436db589a77716ed0b4084f9618387f1d0640697727",
+      "saved_stage_elapsed_seconds": 0.032031600014306605,
+      "status": "success",
+      "status_sha256": "5840d24eec4cbb059a809b63fbba76f03e57d732f2ef8e35610d60c072514a62",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26795
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "d35a7b1bcd50f5a3973e078e17c06f04e3121a4e6d7dd5dc204abd1529fe0b75",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 348.8443599000457,
+        "last_observed_offset_seconds": 350.5503910999978,
+        "sample_count": 9,
+        "sampled_peak_process_resident_bytes": 577114112
+      },
+      "run_id": "099b2d894fffd94dd4bb0999faaf8331c245939fef7771a8ba49a60531f1accc",
+      "saved_stage_elapsed_seconds": 1.9634079999523237,
+      "status": "success",
+      "status_sha256": "53b9f262896126f2496d23610b1db171b8dc6c539012750307e16e5d65812ce6",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 43569
+      },
+      "system": "RW-TabNet"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "ec833a9bfa8e6c854af16287d8ce3ab580b568246d9e8f1e2275959c9852bd5c",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 350.76966879999964,
+        "last_observed_offset_seconds": 350.76966879999964,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 578146304
+      },
+      "run_id": "6040e40ce26dfc16dc77bdf763c639382a6ad138ae41e65a95ca4260c217125f",
+      "saved_stage_elapsed_seconds": 0.03644479997456074,
+      "status": "success",
+      "status_sha256": "2444c27bd2dcde43d8e8bf15093da8e539378bd36b567a8c5d124953a9ac6182",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26951
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "f664260768d0fffb21dc52fc053b5951caad40d1881a44ac10b6ec5591042438",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 350.991937600018,
+        "last_observed_offset_seconds": 352.6815459000063,
+        "sample_count": 9,
+        "sampled_peak_process_resident_bytes": 617644032
+      },
+      "run_id": "f3c9a4a9008bc44018f89cd9e814c9b4c5507d53a44c63eb79c4e135989f75e6",
+      "saved_stage_elapsed_seconds": 1.966944100044202,
+      "status": "success",
+      "status_sha256": "2418f250a54a117d7687bf84993fd1a32d9f78350d2ac78135d24fbe32853f86",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 45320
+      },
+      "system": "NN"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "48c3eb5bf4b901392a7175b5394eab0149bc34cf006d05bb08c8df4f8047e298",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 352.88708730001235,
+        "last_observed_offset_seconds": 352.88708730001235,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 617758720
+      },
+      "run_id": "6fc271361881c91b1f8f4393199df43b61de98966d696afe94409d458a243f0a",
+      "saved_stage_elapsed_seconds": 0.029785600025206804,
+      "status": "success",
+      "status_sha256": "6a12d188ee528a33f61560c60caf15a1c58bf58cbd8ac1485b645817e9b7ab9f",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27598
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "740cd4600d174f23a566f9746b552a58496e8ba011c86ff29e51188a7e8e026b",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 353.10945660003927,
+        "last_observed_offset_seconds": 353.55031520000193,
+        "sample_count": 3,
+        "sampled_peak_process_resident_bytes": 628400128
+      },
+      "run_id": "fb1e5fb9cae6f7a888e7d97c1a85b9a9be1b2142cf25f153e0a1613efebb4ae7",
+      "saved_stage_elapsed_seconds": 0.6999174000229686,
+      "status": "success",
+      "status_sha256": "c4b3013445ac7b08fd7208e549390d5fd0a9767cc8cc885b4c7b3b6d69d2e80b",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 45817
+      },
+      "system": "ADB"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "d78f67d139408e5cb0b10d082945d8f9e17d3b108a735954ce2c411e6379dfc6",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 353.7546020000009,
+        "last_observed_offset_seconds": 353.7546020000009,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 628412416
+      },
+      "run_id": "48c1156c9f1678bea013aad953ffb1b8f38144ecccb2795b46762dddda6fbd08",
+      "saved_stage_elapsed_seconds": 0.026646899990737438,
+      "status": "success",
+      "status_sha256": "b7af167f0815308393ac2ad54e4394b3186be0489689960d7f62aa316ca21e62",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27298
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "cfb74cde6b7cb21431eb844cf6f30078fd83b38db3e54f74bd943a7721d65702",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 353.96038630005205,
+        "last_observed_offset_seconds": 354.38777760002995,
+        "sample_count": 3,
+        "sampled_peak_process_resident_bytes": 632217600
+      },
+      "run_id": "02aea3dc69b3f5c7b221069a4ebcb38d5c95668525a5489f1764758d941381b2",
+      "saved_stage_elapsed_seconds": 0.680626800050959,
+      "status": "success",
+      "status_sha256": "f081e41a443b33d42a88fa4e064655e5c0a2127c71d3fa2af52e2bbd2e836048",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 132533
+      },
+      "system": "URS-ADB"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "1a9d0998facfaa8655e34261807d848f879ce310c3c16da0ff361896d93a400e",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 354.59098070004256,
+        "last_observed_offset_seconds": 354.59098070004256,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 632233984
+      },
+      "run_id": "f01a017636a1f92cf97a46cc9d834001c603e60dd6fb24cf72d62c9410a00fd4",
+      "saved_stage_elapsed_seconds": 0.02845869999146089,
+      "status": "success",
+      "status_sha256": "882fc3896301f7ddcb213f45957096a8d7736455046e8d87cd2121aa2b78913a",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27305
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "66bbe5356bca4e0e540bf1db8fe594eaaf81bead75b559f3e7ee61e3e0c084db",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 354.7991614000057,
+        "last_observed_offset_seconds": 355.2242502000299,
+        "sample_count": 3,
+        "sampled_peak_process_resident_bytes": 635187200
+      },
+      "run_id": "3e0cb3b3359193b4a7e0b52b0107af656cd647f6531c6ac84155368f7899e8a1",
+      "saved_stage_elapsed_seconds": 0.6948198999743909,
+      "status": "success",
+      "status_sha256": "bb37ddbd2bec49ae2e9b719d04c2edfc0346f26f0a0d753035954d20e6ab5482",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 131839
+      },
+      "system": "RRS-ADB"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "a9d3ecee13c562f8025c593779304eebed002c5508f7d82d71e3e9078e3cd576",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 355.4276751000434,
+        "last_observed_offset_seconds": 355.4276751000434,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 635248640
+      },
+      "run_id": "39dd9a7b7aebbc331986919e610690d33d21dd07ec4ae43aefb3ff65de398b26",
+      "saved_stage_elapsed_seconds": 0.02769869996700436,
+      "status": "success",
+      "status_sha256": "237c91adb5228ecfb615cbadc0a4f4b55fb740ceddedad64bad1285a6121abce",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27168
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "eg_internal_dummy_fit_count": 0,
+      "eg_internal_fit_count": 23,
+      "eg_iterations": 6,
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "5ccd75f0176faff524f23c8050a378482c54cc76239f707c9377b4f402f453c5",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 355.6328068000148,
+        "last_observed_offset_seconds": 356.2917559000198,
+        "sample_count": 4,
+        "sampled_peak_process_resident_bytes": 639598592
+      },
+      "run_id": "1089779fea05938b5e165cc9edcf37a0fec8eb359abe72df43a9bcc40de37f4f",
+      "saved_stage_elapsed_seconds": 0.8679321000236087,
+      "status": "success",
+      "status_sha256": "7c2074bbebae5eb2d7cb95db6a96d438928bf9b012bf68a6be22f08cf1ced2f6",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 45748
+      },
+      "system": "EG-LR"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "3ea9b6fdcb876fd541fa0c3115176f511ee1f77070fcaceaedf7a5af27d77a3c",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "a33b80e3d5af35199c9d2ba9b17ba13e015f0c4cad4fd8c9fa7256d9c6ec04b1",
+      "saved_stage_elapsed_seconds": 0.027074399986304343,
+      "status": "success",
+      "status_sha256": "85d372c8d2dae13cadd7f2e80ede953c26aa0d714800e564a65bc2300fe2fdc0",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 25876
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "eg_internal_dummy_fit_count": 0,
+      "eg_internal_fit_count": 254,
+      "eg_iterations": 50,
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "ae812b2b3c0920c28dceda788b14da9651d55c662b93c665e3f1fed7048bea56",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 356.5158519000397,
+        "last_observed_offset_seconds": 406.8303286000155,
+        "sample_count": 220,
+        "sampled_peak_process_resident_bytes": 643178496
+      },
+      "run_id": "95b816d9fda417acc7858f27ec06f5fb17a4cd34b338d2941da96e37a5d9f77a",
+      "saved_stage_elapsed_seconds": 50.514136800018605,
+      "status": "success",
+      "status_sha256": "a580891ba7c87899a3e79078cb564808892544e8ffc071fcc17610bc461e00ac",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 46997
+      },
+      "system": "EG-RF"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "b5a1e3ff1b9375c2d84d2799936c9755088d83efbbfb8217fc59bc9c526a9571",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 407.0487955000135,
+        "last_observed_offset_seconds": 407.0487955000135,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 642121728
+      },
+      "run_id": "2f5b9ee0ebf3d6fd68f444f446dd98eb808d8f84fe4bdabf048574e8df4257f0",
+      "saved_stage_elapsed_seconds": 0.029189999972004443,
+      "status": "success",
+      "status_sha256": "8a3dfa45a018aba6416f058ed831e9318d6d63b55140c3e78fc3091d6fff9bca",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 25466
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "9f0d8b1d3dd289be8bd7c3179a52adfe48e95f053583c169d964aff273e896ad",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "b2f48c529baa99a519689214220d4e21395a52e4340e653a0eb2a434b6f4db33",
+      "saved_stage_elapsed_seconds": 0.0799261000356637,
+      "status": "success",
+      "status_sha256": "c2d652a831d215292cc896591f6f78d4ae99abd058d659c23b1e8daf65568fdf",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 33749
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "218260877531b0375ef97c7dbfbbfe972d465eafa7be0f8e6354f9e50cf32e1e",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 407.2669883000199,
+        "last_observed_offset_seconds": 407.2669883000199,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 642396160
+      },
+      "run_id": "a13343e357eb55e0a36c2c500545cf62c9ce17d43ed7623bbb180d0ba46919af",
+      "saved_stage_elapsed_seconds": 0.028207699942868203,
+      "status": "success",
+      "status_sha256": "fdd68d4e7f00cea1a83d38b3249045267d06db869243443f4370d28635bed5c7",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 31669
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "afe0a78ab94c78bd32bd7a91d4981b54a952f1efee4f8dd745c3bad3108347a3",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 407.49086920003174,
+        "last_observed_offset_seconds": 407.49086920003174,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 643014656
+      },
+      "run_id": "2d3a66ce70e98443eb3b900d48f2128eb8bb45917de880ae8c5b40e3d8addfcd",
+      "saved_stage_elapsed_seconds": 0.1921116000157781,
+      "status": "success",
+      "status_sha256": "9247000049d5f354708f73ecaf0e5bab3ecce54e76ad5172aa0227fb3f51ce19",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 32129
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "ef3290ee2045d436756868dc617eb847585e855e52ce2500fba91cff22a0e6e0",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "cad8afddbf13b80045b56178c3dd993cdc3b53d20101d46352eba25bf27ea99b",
+      "saved_stage_elapsed_seconds": 0.027054900012444705,
+      "status": "success",
+      "status_sha256": "de4886f9b8edf6005b44a058d8748578c6c3c0d1795019c7fc7152233543551a",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 29186
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "5d48f5bf4a1a4ec9047733b2b6518b493e30272d402de0b950a5f5aed4376baa",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 407.72132400004193,
+        "last_observed_offset_seconds": 407.72132400004193,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 643018752
+      },
+      "run_id": "9443c1159d584c18fbfa2f8a0df4ee69d6c357e593da91773fdec89b519e2279",
+      "saved_stage_elapsed_seconds": 0.03816579998238012,
+      "status": "success",
+      "status_sha256": "5c61c1d2c480b5f96edd466c8a4d97875eea7b6f13200c66a4c172601ab72de2",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 33759
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "04076e0d0a4d7481a448f4f1e5fbf9a49c91f62d3bc3cf3014fd805afc5bafe4",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "42162b51fd853c3a51b36e2730f58e5a71127bb276c83d27dd8d36b019bed00c",
+      "saved_stage_elapsed_seconds": 0.029289500031154603,
+      "status": "success",
+      "status_sha256": "a81309bfe7784315589f2816d928e366f4857b9d87ccc30101cd041565416296",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 31678
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "bd1ba2987a38c7a289699bf5dda55153a9494a155207eeae4175d471fbcb5f78",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 407.924516100029,
+        "last_observed_offset_seconds": 407.924516100029,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 643018752
+      },
+      "run_id": "32d10d0bc72566b5c71a077acae7622613039ba4c297ff040f6cf8b31cc651ed",
+      "saved_stage_elapsed_seconds": 0.046306799980811775,
+      "status": "success",
+      "status_sha256": "1c4b5f044a9c72d377f19a4f9018c770f84674f6e95d5cf3349186a7ac5a6f7c",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 32259
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "89acb7562dc57ec869992be982f6da55ca399efec19d0b0fd8d31a0537ef4885",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "42756c9aa94888004e0ad983177dd272edaeb00bfa13b4d35a2fcdf15ad84eb7",
+      "saved_stage_elapsed_seconds": 0.03631890000542626,
+      "status": "success",
+      "status_sha256": "b6dfe706e5749de3833db300422b22cd3b338c735bc4b7a2534e4f16535d43f6",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 29275
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": "numerical",
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "7c375a957853bb3b486cc356b55f7fadba1dd66f5acdb4444139e09080bda2ed",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "e569eb0a74a4d2f7e8ad8c8e932d6f19f9123125ebe5154fb1719d919bd00a66",
+      "saved_stage_elapsed_seconds": 0.03062470001168549,
+      "status": "failed",
+      "status_sha256": "95d2f746edddd7f1b96172bcc7fce44c1714eefd293e604d359f0e5d2a35825e",
+      "storage": {
+        "file_count": 5,
+        "logical_bytes": 4001
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": "dependency",
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "bef397bb24b2fe1f73f81e55f25ae9a8873486096a105ce08ec945897c49ff09",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 408.12745960004395,
+        "last_observed_offset_seconds": 408.12745960004395,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 643018752
+      },
+      "run_id": "dbab212299960347bf776eb367adf729f8bce7f6a0b5fd910380ceeca731f8d5",
+      "saved_stage_elapsed_seconds": 0.01343960000667721,
+      "status": "failed",
+      "status_sha256": "7974317b6147a81cde0c4d9ab07a1290a42239e51fba1e26cce304458d57c59f",
+      "storage": {
+        "file_count": 5,
+        "logical_bytes": 5012
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "7695e04f26398974a54e5e9bd158b615d8763fdb359991078f4130643243950e",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "810a41617c72a86ac93f25be7b059c71ce185706080352c4f395ae255e611c25",
+      "saved_stage_elapsed_seconds": 0.04555750003783032,
+      "status": "success",
+      "status_sha256": "63ac65a2902f4ffdb63c518abfd2291a6dfd472b8dfec5a46b5f805624bb2922",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30163
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "1a4d531c6c3e8ee15c0f650ca2d1bf9d3da039d70be2109def20bc9f46072089",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 408.34780670003965,
+        "last_observed_offset_seconds": 408.34780670003965,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 643018752
+      },
+      "run_id": "dc7f8626d92f1d4fbd303e09280f4e0fa5e9311d5afbf9dc4dd50199f28aa665",
+      "saved_stage_elapsed_seconds": 0.03392169997096062,
+      "status": "success",
+      "status_sha256": "94f4a780f9341e113ff96a37991e17a570673a19b487d33c469220932c1ec8f3",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27262
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "69401ca60291777f6d709fd6eb32781f53ae4c44f6ea6ee140e215820a30c683",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "b07da61402572649de6a3d6bc927ccc72629618b720e301eb6fdc0d0d7fed335",
+      "saved_stage_elapsed_seconds": 0.04120889998739585,
+      "status": "success",
+      "status_sha256": "4a22588fdf975ce0aa854e0de237500539df78014289e8be1a01ae24a079fb21",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 29953
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "bb0e617038835eb4544752c4fe7b949a4b35d8efb2f4a140c10803db7a721db1",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "4dfce6499c8331bf9fe9f4111a035a0d7924d2596354c3e0832af93c3cd7c063",
+      "saved_stage_elapsed_seconds": 0.02678449999075383,
+      "status": "success",
+      "status_sha256": "546e4b1b333b42a8fa737b3ebf0a1f80721cc85abe6123d1e6133c53b51bc085",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27871
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "cd780cee8a99ac19e2530520465b72d49ae7edff7484e5b5d4c93a6d161649ee",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 408.56629899999825,
+        "last_observed_offset_seconds": 408.56629899999825,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 643018752
+      },
+      "run_id": "6c90e3399515c5fb831f2e3d97f11ed65127a273459b24b753a4365f9c9768da",
+      "saved_stage_elapsed_seconds": 0.03955109999515116,
+      "status": "success",
+      "status_sha256": "99cc2fbadc8f64aece989c9e0600617b545c5b2835be6ace062867b6a0681008",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30196
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "37b7c5d053a33c43a7ff51308476be5cfe09e8f57340e1447660913d1f331b5c",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "8b1f04068485e25b4cfa61bb6fd3f1b874b789d21f8f5d80ffec475d19a094ea",
+      "saved_stage_elapsed_seconds": 0.026415900036226958,
+      "status": "success",
+      "status_sha256": "1bcfe64d0f735fd1ddec7952647949fae6da88faa78ae870eaf8f633dc43b05b",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27243
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "03a96526a89c3a69a031ff1e92c86b3a660fe509d6db99c9372f6e2fe39859d1",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 408.78740780003136,
+        "last_observed_offset_seconds": 408.78740780003136,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 643018752
+      },
+      "run_id": "8290f9fc0322acb089495ce5a0c7654f5d94c52f9197be3f987a530b863299fb",
+      "saved_stage_elapsed_seconds": 0.04146169999148697,
+      "status": "success",
+      "status_sha256": "5516dc311a68923e7e3985905dcfedc8f328f0d8bcdfa71199ab4d3256a44305",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 32033
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "6352e04fe2d2831c33d8a9936c9bec66f917a54fa27fff8bc595d8f293ca0474",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "1266692c2d6e1dfb5cc2e93302f2d31479cc4e5f4c8e470cf5edcccc3443200f",
+      "saved_stage_elapsed_seconds": 0.029709699971135706,
+      "status": "success",
+      "status_sha256": "b842569aaa1eec49b85cfe070853c4d5fb4e5a2a4a52516711cdd6daddf05927",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 29951
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "2240b7714baa8d77f3a993d73389e548852a5fef59363dbe4aca70d23b84bcae",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 408.99064930004533,
+        "last_observed_offset_seconds": 408.99064930004533,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 643018752
+      },
+      "run_id": "935e99d9bdef9b35dc7a19ad44bcdaef1878eced0f3d1249f1d90e059dccbf88",
+      "saved_stage_elapsed_seconds": 0.03848960000323132,
+      "status": "success",
+      "status_sha256": "223ba0e92698fed21e5e1bc4d2b6fa1f796c47dc33345a763c223d73d6606727",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 31115
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "b3a2d6ccf51e20fb7d4f5e64f23b935924a392a24b550b4f2a9faf7f8a6fa27c",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "2309e8e6aa2184e9095a6f34345a88e3d57954d8556fbfed64a448c08e83c8ee",
+      "saved_stage_elapsed_seconds": 0.02868960000341758,
+      "status": "success",
+      "status_sha256": "3013ab039dbbcae5e12b4fc4d94a7518507ec5c71507ade3f52330480a4a406b",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28131
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "69b635e90e632cfdb81fb933155b14e78823eea6d64600284950100699f22968",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "5121826585cc431a4eaf091a5c89cb875214d61c50acde6b68fb845a9080b2a5",
+      "saved_stage_elapsed_seconds": 0.0427180000115186,
+      "status": "success",
+      "status_sha256": "550b50717e95dd5826514c66669a0583d76897f469b14ed89041558ecdbbe69f",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30996
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "e9ebf5d3497dfe70b315a4eaee4e176151790aaef10a31faa32305e911a36e47",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "e59cd3aeadab007de340fd40c59409da368c696067946b778a0f2ca6add5fa57",
+      "saved_stage_elapsed_seconds": 0.028226700029335916,
+      "status": "success",
+      "status_sha256": "556e4065eb6f97880c8ee4399734bbb2555b468360cd56679bbd7ad54e8a85fb",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28916
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "8cb8e2753839f73c24a01ffa6c21e9df6752da20713c9c4c83723400c4b60d02",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "f84a391d3e6e9c138a2ee5bc464e1bcf72e65d97f5c867ba8a31c0c510d373d5",
+      "saved_stage_elapsed_seconds": 0.03988470003241673,
+      "status": "success",
+      "status_sha256": "cf049a7a49e5de9eb2b110ba204f9dea58185a298d98e0458f732c2c0e402be3",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30871
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "e443dc5ffe2f2fa9f286f8e51aca2e2c730a0db65539fe9abdc4fd42001ab06e",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 409.4115580000216,
+        "last_observed_offset_seconds": 409.4115580000216,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 643018752
+      },
+      "run_id": "299b4465149d2f5105267ba0cbd24ea478817a232aa8f64eac84e80096d19c84",
+      "saved_stage_elapsed_seconds": 0.03064969996921718,
+      "status": "success",
+      "status_sha256": "d99296480390dc5322d247416d838105dc130f13b52166f3112a3ab338c44ba8",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27910
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "e593db87bfcb9fdb385316b9f96fc1418e8078f617aff084c3046a761dd94d1b",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "cfe1883692d69441b197ca993721fa823d0f9f7d5f61ff92fc480dc98be19595",
+      "saved_stage_elapsed_seconds": 0.0350536999758333,
+      "status": "success",
+      "status_sha256": "951437981caf2e6367d28ce24251428ce7dc82b6560dc66ddf8ef03bff43cbcc",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30486
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "92baf0e1b0f4a1449b32fa4b2ab2ae7a596423b7cd9159ea0cedd156d35d44a4",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 409.6299060000456,
+        "last_observed_offset_seconds": 409.6299060000456,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 643031040
+      },
+      "run_id": "c1563e371dcb129a5e5207d76b5211f22b3880f14972284a8988e36fb6055ee5",
+      "saved_stage_elapsed_seconds": 0.03524290001951158,
+      "status": "success",
+      "status_sha256": "aee5dff2758fcacd5d2f3bdc05c16885db7e65242803106226152e3e8673bccf",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 38901
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "5e4a28b14584f0aad722f29c3d4cf1f9c96b8e4aac5b15d024ced92e1038f3ff",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "aa45ca260866280be6df45fb4b91ad59d9a40dcf7611ea58b605a738460dcd32",
+      "saved_stage_elapsed_seconds": 0.03475719998823479,
+      "status": "success",
+      "status_sha256": "370bbae93e7830ba0f007d1b8674b43640f6f4ade8883c1c24b96829f59f8489",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 38884
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "bb90866fbaf0f674097fed3aa9634c56708fdcb76ddcf5e93eb0d9a6d599b07c",
+      "repeat_id": 1,
+      "resource_samples": null,
+      "run_id": "27415562059147171bfea074f13e9ea70a0ac0284da0aaf6d369338bae23fe24",
+      "saved_stage_elapsed_seconds": 0.03459090000251308,
+      "status": "success",
+      "status_sha256": "3673e85f895532fb0045c30837d1406558a1598465a8304bdf95ee88096c2df5",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 36324
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r1-5f93f2d3a1b3",
+      "node_id": "3ef818e2a26f28cc64bb35b880a094834882f9b0ffc130705b31b4fea30f82b3",
+      "repeat_id": 1,
+      "resource_samples": {
+        "first_observed_offset_seconds": 409.8349363000016,
+        "last_observed_offset_seconds": 409.8349363000016,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 643031040
+      },
+      "run_id": "df3b9f6def0a2cdb23fb7d75332feca6447a87f3e75911c49ebfe1950d975214",
+      "saved_stage_elapsed_seconds": 0.03709659999003634,
+      "status": "success",
+      "status_sha256": "2d103fc41abc2d69059690a7e3cdaa6eb92fa3ac2d3d224e8130676197bb06f6",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 36327
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "141581ae929ce6efed854047abc1157b837913b3f1ebce3863d53a37bfef13de",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 321.23917009995785,
+        "last_observed_offset_seconds": 322.53566579998005,
+        "sample_count": 7,
+        "sampled_peak_process_resident_bytes": 319512576
+      },
+      "run_id": "a62fce59eec922c2bfd1c6ac25cfea54d0f89c7b1f38ccb6d36167b88e9465ca",
+      "saved_stage_elapsed_seconds": 1.383537600049749,
+      "status": "success",
+      "status_sha256": "ebb7920d8d0fdebfd42f910dd8f3f03ce040c78ee732031708cdd3cc7728dc42",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 42274
+      },
+      "system": "B-LR"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "58272ea0f08570ac19367ce4d20d6a1451c00f401e5ef093bd1b8f5560b68ea6",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 322.7546882999595,
+        "last_observed_offset_seconds": 322.7546882999595,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 320868352
+      },
+      "run_id": "bb0277574e2e34bbcbfb56076375f7803290610800094e47cd2de0ca562d3220",
+      "saved_stage_elapsed_seconds": 0.052495300013106316,
+      "status": "success",
+      "status_sha256": "507a40f16f20f818a965b90c47859533afb3905727f6c31876cdf5986fdb905b",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28167
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "ee5715b7360419b52bd7300b3f88db22d2968bbc8ac6ca94e0b52550809a2ba0",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 322.97133189998567,
+        "last_observed_offset_seconds": 322.97133189998567,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 321081344
+      },
+      "run_id": "f95a37d747691a05f6fa42f37d9f05ab2b317fa8b42e14e10d3ec6cc898dc5d7",
+      "saved_stage_elapsed_seconds": 0.252247600001283,
+      "status": "success",
+      "status_sha256": "1f270d00eabd7084d36a331c87d14357c819406103f9ec4d177306f4ebab6163",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 42839
+      },
+      "system": "RW-LR"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "ed190e57268111b6226d4bb54919507767561c7ef58f4cdb4d017353bec6e9e1",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 323.1928019999759,
+        "last_observed_offset_seconds": 323.1928019999759,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 321138688
+      },
+      "run_id": "883dcb45012fe6e3f21b795fa8433f8a835d54ac2935e49a3366b66369b35a84",
+      "saved_stage_elapsed_seconds": 0.045281499973498285,
+      "status": "success",
+      "status_sha256": "362c5165be8f13de77b857a7eb133f3b17f9899e41a144c15040a82f05f47121",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28183
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "459b6c774eb480e207c07deceac2ba0c175db9ed0a5315f98d3badd800c9f543",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 323.4400378999999,
+        "last_observed_offset_seconds": 323.72108669998124,
+        "sample_count": 2,
+        "sampled_peak_process_resident_bytes": 326209536
+      },
+      "run_id": "75fb72f4485393f8a4d06fe62ff891c5a23519bd57d9ffb81e5dca1705e39e06",
+      "saved_stage_elapsed_seconds": 0.4534177000168711,
+      "status": "success",
+      "status_sha256": "88d5293bdedf70489e7b63eeb51416279ebd1b82b07b6aba76f4f6a15bef775e",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 39863
+      },
+      "system": "B-RF"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "d4a0b164c7b163b96c783089aa0da137f9841cf40d42f65e8ac70d4636b04c76",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "02419fcfb6c2b761d3d362349ba8d70480e4b1b0722cfa750e9480cca305d19d",
+      "saved_stage_elapsed_seconds": 0.033972400007769465,
+      "status": "success",
+      "status_sha256": "fceadaf54c3da886c0bbac884d332c092972fa0d5c47105451d69ef5700bf422",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26092
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "eb6062a7152d8b80165e9623a9f68099d94ddbf76cb7a0e6f4065b2b8da67831",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 323.94521839998197,
+        "last_observed_offset_seconds": 324.18899170000805,
+        "sample_count": 2,
+        "sampled_peak_process_resident_bytes": 328048640
+      },
+      "run_id": "6086fc2c2da71510bc5414b85df29e3111f3b44933f2231fbe11010bf0a64a10",
+      "saved_stage_elapsed_seconds": 0.4323877999559045,
+      "status": "success",
+      "status_sha256": "14ad0b8c1573315a687cb46be63f1b32ef234ec79c82ae55ab49d7ed945b5b2d",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 40453
+      },
+      "system": "RW-RF"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "a5c851e63be2c8dcc2c951303f68e90c1dd5284b4a827e67918336e10cc79cf5",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 324.40810389997205,
+        "last_observed_offset_seconds": 324.40810389997205,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 328077312
+      },
+      "run_id": "86e7645754b376690ebe09f2a52a157d213b2566d307560afcf2bd0d460410a5",
+      "saved_stage_elapsed_seconds": 0.02796949999174103,
+      "status": "success",
+      "status_sha256": "6ff8e11d2314199972f8a2e43f61df0df4efbb23f388d1cacada844ea100bae7",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26132
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "1c88737d6f0bcb3e085f19c566d7ba26603e36f813c09946314730ce3831e484",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 324.62645729997894,
+        "last_observed_offset_seconds": 324.62645729997894,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 332058624
+      },
+      "run_id": "7d6ca0f4ee30d11ebaf8be111885a6b06666e46278c569106acc97ec209a764c",
+      "saved_stage_elapsed_seconds": 0.3214153000153601,
+      "status": "success",
+      "status_sha256": "483ffb8254085abd67d9add2768cf697d95bdc6328e997703e50ba500b7e081c",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 44135
+      },
+      "system": "B-XGBoost"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "fc24b2e0bbfa0daf6422da3d321116028d2f551916033e242a40482671fe9014",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 324.8444007000071,
+        "last_observed_offset_seconds": 324.8444007000071,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 333758464
+      },
+      "run_id": "cefb08c36c04c90ad007004bd2359c7cc09cbb0cb8250218bbeea3d436ceb6fd",
+      "saved_stage_elapsed_seconds": 0.035768300003837794,
+      "status": "success",
+      "status_sha256": "4fb80030cb864f4daf348bb19f834229c9f7feb80f1c451f9a7bfaeff7b69fcc",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26942
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "d7b0c23b136435ce9e03069fd810d0b1a799232d29e112a74ab0464eab9e696f",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 325.0769764999859,
+        "last_observed_offset_seconds": 325.0769764999859,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 335425536
+      },
+      "run_id": "0ae9087eb4da951340405974dd749faa1adea4c202615fa9ff22f360fc26691e",
+      "saved_stage_elapsed_seconds": 0.2611371000530198,
+      "status": "success",
+      "status_sha256": "84db49f54b54a933d1e687f1518f1375afcc76e24a2ae762c78fc2581244c206",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 44651
+      },
+      "system": "RW-XGBoost"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "48e739f4a3a12f22765c5961d6cd5bfb90eff1a485757dadd89af080b6fe33c8",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 325.2973876000033,
+        "last_observed_offset_seconds": 325.2973876000033,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 335425536
+      },
+      "run_id": "c10b408203e2d4cbaae73fe8f03c7f2eb97921d6822e47a7f9e4152cc087f80a",
+      "saved_stage_elapsed_seconds": 0.033852500026114285,
+      "status": "success",
+      "status_sha256": "67f0d6a6dbe6e4227cebf4044ac98c0a05cabacef4996250cb35ed2efeccb2c7",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26909
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "419fd2967b3a91ccf0049533ab2f0163b3c8348312e244e0d67d183e998e98a3",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 325.503403300012,
+        "last_observed_offset_seconds": 325.72332859999733,
+        "sample_count": 2,
+        "sampled_peak_process_resident_bytes": 337580032
+      },
+      "run_id": "c12fde1e0668fa38884249d18d4cb0db8ec05714794d3a2d90aac3d4f1dddbac",
+      "saved_stage_elapsed_seconds": 0.343646599969361,
+      "status": "success",
+      "status_sha256": "7920e1245fabee723ed20809400b55834b26996d169a5e8061be4ff8d4a5d359",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 52023
+      },
+      "system": "B-LightGBM"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "54905c2e9985c3f926bc48efe9c032f869cad6241bf32a76ee7e1c180185c4a0",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "738107ab2a22ed54e47bb8a5571766a1d43f2d3643c8e491eb53c3c66fa01f32",
+      "saved_stage_elapsed_seconds": 0.036359500023536384,
+      "status": "success",
+      "status_sha256": "fd1dfdddf4967c2773f457332c2a33d4c6b9dfd5049586e5a96e8d95eeca1433",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28255
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "5e52a6a7b937debd254ada27c1403ce6b2a3a2e98293c385633d94ae437ad128",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 325.9432982999715,
+        "last_observed_offset_seconds": 326.17789589997847,
+        "sample_count": 2,
+        "sampled_peak_process_resident_bytes": 338366464
+      },
+      "run_id": "ac4e799089d73513170cbe4660ad5482e00a6af9e51dc2b3234cd57b2124b565",
+      "saved_stage_elapsed_seconds": 0.308302299992647,
+      "status": "success",
+      "status_sha256": "ae8b042c7392f59d1b5d8d9e60aa282dc78803f8d9958a894c120b0bdeb7b0ac",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 52556
+      },
+      "system": "RW-LightGBM"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "1e64c3f5a59d103ef8116f8fd21d453fded91792e008be153de8e30888b38fea",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "77a39e44e2f13cb8273eb5cd9a754be6bbeef883a0434af7f36f0998d9ffb1d2",
+      "saved_stage_elapsed_seconds": 0.03101600002264604,
+      "status": "success",
+      "status_sha256": "7999f06154455f48d3266607b358d3e54d8905c06bec3ea4990d0085a9bcd496",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28238
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "aa0309f035083e05bd101de8bb625b55fb91aea11a100ed60f6b7c75fb8cc72e",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 326.39859569998225,
+        "last_observed_offset_seconds": 331.43269089999376,
+        "sample_count": 23,
+        "sampled_peak_process_resident_bytes": 626880512
+      },
+      "run_id": "674e42b75b6d2ef8ebbc993824756506c9ce299b270bef054411b34f3674ebdb",
+      "saved_stage_elapsed_seconds": 5.097825100005139,
+      "status": "success",
+      "status_sha256": "ecb2cc06c3810f9bed850c52a46dbf4020a27bb2d73c3bc4cc30788eaf54658c",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 42829
+      },
+      "system": "B-TabNet"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "558b0b3c8ab8a1458ae6331f587448dcd373ac66c1a80566bc5b11b22f96f233",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "43b1c4d3359e0255efb68752d31342b5240eb96e81e65397bf24f0a41b053aad",
+      "saved_stage_elapsed_seconds": 0.04518489999463782,
+      "status": "success",
+      "status_sha256": "b79580e04620abf909652ee16c47f0fbac823ca1d4229538bf7c2f2bdb39e2cb",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26794
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "c816f3f714ed27dd9e90a0800266ed4f5da12dab9cb4ffc85a2a590870eea98e",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 331.65451379999286,
+        "last_observed_offset_seconds": 335.17270669998834,
+        "sample_count": 17,
+        "sampled_peak_process_resident_bytes": 629350400
+      },
+      "run_id": "d23606c2ff2ba6b1b6d3fedc565b8287b807f26856bb148d74a39340b05f7583",
+      "saved_stage_elapsed_seconds": 3.544787799997721,
+      "status": "success",
+      "status_sha256": "dc5fcef4bc845b16d8d4c02adbe046b0f877ab2f90ce4ab18b79dd03428aaf9f",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 43568
+      },
+      "system": "RW-TabNet"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "4f64e82f7ca464b77ece501d7f4351691c6729cb4f000ba3316b2843ffa3a4e4",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "cea0d5f0178773710a4d9004dcd5154ce762c845551d2097e6f8242e0b49b0e1",
+      "saved_stage_elapsed_seconds": 0.035780099977273494,
+      "status": "success",
+      "status_sha256": "21e0a19b8fbf55e39bd61496f0bb596b034291deb1f363f06d054f3f604a662f",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 26952
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "ca0fa32397e46715aa199eaeceb00181ab99c752011fddf48c0ebed37a0df6d8",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 335.3933227999951,
+        "last_observed_offset_seconds": 337.5395128999953,
+        "sample_count": 11,
+        "sampled_peak_process_resident_bytes": 644390912
+      },
+      "run_id": "51ed29b6b0d6f72128a77f1524df1e072caad39bc4a7b7f31c93e850486f349a",
+      "saved_stage_elapsed_seconds": 2.213279599964153,
+      "status": "success",
+      "status_sha256": "b32652ffdbb79be441b8c881ae7db07ef5de14c0582b0f3c48cea1042201ac94",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 45320
+      },
+      "system": "NN"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "1bb80eeaa8889e9aedec491aff9db393ff9ff0022cfdccd0fcfb6bc7b4c44bee",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "031d6420f91edba338b05a242ba99492932b8f49bc3a10bec7a0d11e284a1a9b",
+      "saved_stage_elapsed_seconds": 0.03221620002295822,
+      "status": "success",
+      "status_sha256": "e25d5821ac108bc003f7666f0ed85a5173443de96e67080df91ad2779f9c8534",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27597
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "fe6bef55d78917b49497bd2a292bb9ba8dd758479c6de250a51650044198d1af",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 337.7493431000039,
+        "last_observed_offset_seconds": 338.450244800013,
+        "sample_count": 4,
+        "sampled_peak_process_resident_bytes": 654917632
+      },
+      "run_id": "87f18edcb0753c10ebbccbf69977a4b202bcf70629c1b10c95699bcfd134cabb",
+      "saved_stage_elapsed_seconds": 0.898399600002449,
+      "status": "success",
+      "status_sha256": "b265d7a21c81d1d6de23fd2961aa2b2649f1e147c509f458b59d9b0aab2f1a2c",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 45816
+      },
+      "system": "ADB"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "36914e17f42a541aa6d27b058f1a5b5f10f018cbe1130e9b3a9b8b1fe0f792b0",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 338.6677192999632,
+        "last_observed_offset_seconds": 338.6677192999632,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 654942208
+      },
+      "run_id": "193bfa27c17b52ae5f11e9ff3f59ebf19f871f77bcec8fd420a82e75d2c466c3",
+      "saved_stage_elapsed_seconds": 0.0379572999663651,
+      "status": "success",
+      "status_sha256": "d0b37dbe57617a94cee51bc1e8acd60cb240451ac3e49d37f9b5b2857ce4ec61",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27296
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "fc3a54e72b2fdbcd4d4072b992e60a041f3a119e51c82ac64e69bdbfa39587a1",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 338.9040918999817,
+        "last_observed_offset_seconds": 339.5644043000066,
+        "sample_count": 4,
+        "sampled_peak_process_resident_bytes": 658644992
+      },
+      "run_id": "43d374a5590e9ab3de238f2c104e832f81c075f92f9c81cb44b9af4472f8093c",
+      "saved_stage_elapsed_seconds": 0.8046704999869689,
+      "status": "success",
+      "status_sha256": "bd6847f71e9c3938a575306adac55120ee75169dd14612352302fa52d42b9e6d",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 132534
+      },
+      "system": "URS-ADB"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "83e7fa4df95396aff74d9cbf8f21974a5d0123706ae41ac067fdac9d860758c5",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "319746675bb300f47ea1a34f07deab37dc2a88b9066bcaa13c71a24996f50b1b",
+      "saved_stage_elapsed_seconds": 0.03299109998624772,
+      "status": "success",
+      "status_sha256": "ff27ac2adccdc82c3c38689f6b01bf22be97f908068d7c13bd8e31a6a311a4fe",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27305
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "cc0bcb80edc5a3db077e2b51f5e0c7ce36c6c393cb36726409a42bd58bad1fc8",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 339.7841393999988,
+        "last_observed_offset_seconds": 340.4438964999863,
+        "sample_count": 4,
+        "sampled_peak_process_resident_bytes": 662560768
+      },
+      "run_id": "e65b3ee9b279d679ca30f3617b79f35109787141fc267d4e6274178fa39a7aad",
+      "saved_stage_elapsed_seconds": 0.7938302000402473,
+      "status": "success",
+      "status_sha256": "403d949055319c88e344eae2230280775fe62160b4f2c1a3b3c4d2680fa6d564",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 131839
+      },
+      "system": "RRS-ADB"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "63d2a1b712bb771feb92f12314ecbc6779dba011ef13f7533f8987da1d534892",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "cec27e5ec9aa49faaac095551bf18a4e88cffea4017dac9a1c88a3dce8fb3ba3",
+      "saved_stage_elapsed_seconds": 0.029145000036805868,
+      "status": "success",
+      "status_sha256": "4fa357da27409b908b360622c1525c730fd5e378241a512101312047d6bed431",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27169
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "eg_internal_dummy_fit_count": 0,
+      "eg_internal_fit_count": 23,
+      "eg_iterations": 6,
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "6cf0883a0c2712d6dd34912264ea1a59bb7d59b418057496d50ca4fcdef310ea",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 340.6479787999997,
+        "last_observed_offset_seconds": 341.5359748000046,
+        "sample_count": 5,
+        "sampled_peak_process_resident_bytes": 666603520
+      },
+      "run_id": "0bc60d125402e9205e036967a2bb347590179b0fecc3c0925db747f973f19162",
+      "saved_stage_elapsed_seconds": 0.9517942999955267,
+      "status": "success",
+      "status_sha256": "a708d47a624f8324a973ad32a494e83f4b79b7ef0a2081c13fa451fb8bda1d07",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 45743
+      },
+      "system": "EG-LR"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "1b7548a2adfe476e2be115dcf7d0fe0e926a19d230c4f70ea3f40c1463385def",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "908494fda42b3bbcaa3c2c5dfae1f5d28681264ac45c8e32affc6cdaa8a3b108",
+      "saved_stage_elapsed_seconds": 0.03698969999095425,
+      "status": "success",
+      "status_sha256": "f1a844001d3113be8ed50df6f95c7b018ef5a09b4d4d6c77c0de66d26c6463a7",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 25875
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "eg_internal_dummy_fit_count": 0,
+      "eg_internal_fit_count": 254,
+      "eg_iterations": 50,
+      "execution": "new",
+      "failure_class": null,
+      "kind": "fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "ed26090338dc19da6a10f4375d92ccf371afbbfe152ba37d18d5b57ae1b4f244",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 341.75475729996106,
+        "last_observed_offset_seconds": 393.8504263999639,
+        "sample_count": 228,
+        "sampled_peak_process_resident_bytes": 668340224
+      },
+      "run_id": "575b19ae76a3865dfc4bdbad632e21cc70deacde1741f64ce79f421e8e84d93d",
+      "saved_stage_elapsed_seconds": 52.0904470999958,
+      "status": "success",
+      "status_sha256": "3a5eb7ddab84c0c1c0a47b81aa3ffa09d8577f48585b351834182b388801b9cd",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 47013
+      },
+      "system": "EG-RF"
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "2f27a2edd147d8dd5e8670bb986185932862a050288339cdbec15c8b66df237e",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "ce29960b29c8fce852f335f3525f328e418624a7e3312f865001d43b52ffbce0",
+      "saved_stage_elapsed_seconds": 0.030730800004675984,
+      "status": "success",
+      "status_sha256": "207a60682231601906ac0e9e2b54c521be1fa4f144dd30853bb1d02fc7813ed0",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 25466
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "77527f3e9e5fb26f3447d165a65d12619525ea41b4aea2db0ddadc6a05a81ea6",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 394.05532310000854,
+        "last_observed_offset_seconds": 394.05532310000854,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 646799360
+      },
+      "run_id": "79bffce9adae8c10250915cfa0dc5a88503c7bda4b9227ae04d10ce261bfebb3",
+      "saved_stage_elapsed_seconds": 0.1048443999607116,
+      "status": "success",
+      "status_sha256": "2f6b4ea93f5a9f3c89c7568ce9b4cdfdfc68d2af5932243d2126d47e12737937",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 33749
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "4bc19b9492551cfae98ec02fc82e77f57f5acf584b2aa88616b64c3416f4bfd8",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "2da1901869737d9eb93f480e1df187fe65489cca1d5be12e2b7a4e4253308df5",
+      "saved_stage_elapsed_seconds": 0.028514400008134544,
+      "status": "success",
+      "status_sha256": "670908809a5d281384a070d2b0ff29b1c40571354d590ff5c7f2e5e5e58577a3",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 31669
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "9140106067175bb5d24a9216f7fe6b88c5b97044b5e89977f13ece66c306661a",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 394.2873015999794,
+        "last_observed_offset_seconds": 394.2873015999794,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 646832128
+      },
+      "run_id": "c6347a5efaa3bc64ec312ab1e9906713178468a87bbcbac76ebf3120433f2564",
+      "saved_stage_elapsed_seconds": 0.2152232999796979,
+      "status": "success",
+      "status_sha256": "0f5df8d1cccd1cb956a4ac968ef7fcc5aae08920081ae724eb9c5de5cf37c02d",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 32129
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "ca0ccb0a7039b26f9bc1204e0908a666c8c36fee41920052dd8d6250d963ef47",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 394.5063380000065,
+        "last_observed_offset_seconds": 394.5063380000065,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 647151616
+      },
+      "run_id": "b4b6c4bd5bd33a005690d2c0e5d0bf8819b86982f00f16e882930d222c73beaa",
+      "saved_stage_elapsed_seconds": 0.0276941999909468,
+      "status": "success",
+      "status_sha256": "edbc90d53b5bb4bee25b8d1a946a88f0d789a222a8983e83e7fa26eaf4ee5162",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 29184
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "bc5e6ea465abca2402f3555cb2186aa9b23e7870b74467128be64c9029fe5924",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "201296c807f173ee662f319f13178b63da216b6649bc592182699572da6f0122",
+      "saved_stage_elapsed_seconds": 0.0420659999945201,
+      "status": "success",
+      "status_sha256": "52aebaa2f036ed2b4b5ef6fe0beeeb0bdc05e5e55c57777e3c2c2b8024ac778c",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 33758
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "0d1c058a6fb8c9d60bd592252f59a4103ad9ebcef1d3d591929f530e8fa7af7d",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 394.72456959995907,
+        "last_observed_offset_seconds": 394.72456959995907,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 647163904
+      },
+      "run_id": "d65d1f1e8dd862489cafd8ae2534b0d4a57ff6057e41ea0527617cefe252c826",
+      "saved_stage_elapsed_seconds": 0.03251359995920211,
+      "status": "success",
+      "status_sha256": "65770207f2ba02b52c6833d69696ec6bb50f2b6cd33111aed81850b9f48b8423",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 31677
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "5dc83a76af7c9829c7f664b960fb32236758d364b4422052e3a20c97f6c19401",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "d3fcfdada576a5ccb99d35685e0e96df26542ad60b2af52ce1880a8f7dac5dd4",
+      "saved_stage_elapsed_seconds": 0.039238199999090284,
+      "status": "success",
+      "status_sha256": "efb82994d85c1c98c508ee33ac3922804c3c6e6fa4361f5e50567a1668c9afa7",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 32259
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "99f11444017c7b97ec26caa8c74add6d4e749749c82fed29ef42e227f3a25079",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "ede7e0e117b3da6a70001389d26c1f0252cb99a7437bf1fce684e9bd94c02356",
+      "saved_stage_elapsed_seconds": 0.02882740000495687,
+      "status": "success",
+      "status_sha256": "4ce75265cbe2e3823485ef631fbda64f10508a3b602b01e1581ac95b24bbef49",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 29275
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": "numerical",
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "c7609ef74f5ee0abef33581b18766c9a4540e82de67cb076eb69a12991188d0a",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "2553bcb58bde5ac9579f8940f38542c32bfa8dd977c4525e0f3a252eac3e92e8",
+      "saved_stage_elapsed_seconds": 0.024266100022941828,
+      "status": "failed",
+      "status_sha256": "164b34d401c83301f52d5b4199c2affb0c452627807edfc72aa98faefd7d0139",
+      "storage": {
+        "file_count": 5,
+        "logical_bytes": 4002
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": "dependency",
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "783f5d509f4898176d3811eefb6148ca4652703bcb5832eec2ce7ea9633b9c3d",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "70b6c9b57b76df0aa3182c84ad02bcf635a7b4982b9577d33a524e551340f836",
+      "saved_stage_elapsed_seconds": 0.014455500000622123,
+      "status": "failed",
+      "status_sha256": "6e6378df5a78e9966f25096a8ce2f622542a15cb187b0c8e4cc3c2a53ac27c36",
+      "storage": {
+        "file_count": 5,
+        "logical_bytes": 5013
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "3b3a61ef08e06d5107de1421ad1def48d47495f1e00b24392b3b93178a7e5f89",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "12ece7f18c8215fc88e15735e88541596da74233514e4bebbffb2653bf39ba77",
+      "saved_stage_elapsed_seconds": 0.03687970002647489,
+      "status": "success",
+      "status_sha256": "577d9c47805e7c4889b178a1677efb833d0b2965fff2fff0a646e15c807739cb",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30163
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "c3ea98fbd161af9b68012b6a9bd0991c0e8a64175cf3031af048b503f38991af",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 395.1647274999996,
+        "last_observed_offset_seconds": 395.1647274999996,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 647184384
+      },
+      "run_id": "619ab91fc64505635fb0eca5f77cd76df472fd5624f6a2002d3c73487c8e9924",
+      "saved_stage_elapsed_seconds": 0.029016099986620247,
+      "status": "success",
+      "status_sha256": "41b1806f886fe2c4c66cf85ddf28c090111e51f617032ad2ca24e54bf16fec97",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27263
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "12705526f9ed270ad608c985fd62d38bf1e79c459afb6c2404bdd2dde02992c2",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "da561e74324e5b82e83acae3367fce9d69f6dd153e9728cc8ce89c3fc1430eb0",
+      "saved_stage_elapsed_seconds": 0.041838100005406886,
+      "status": "success",
+      "status_sha256": "8e2bec3775ae42be67099d03218dcfdad1c8a9f99070008790e762008f31796d",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 29954
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "cf418109ce92b489d7048cba10c279266ae1e459d6dba392497a3814a13a6ab6",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 395.38170159998117,
+        "last_observed_offset_seconds": 395.38170159998117,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 647184384
+      },
+      "run_id": "b43ea6a5bf112d3ce8fcdd2fd64372fb51b221b56c8275617e8018b4c81c8fab",
+      "saved_stage_elapsed_seconds": 0.02829569997265935,
+      "status": "success",
+      "status_sha256": "13b19853a97300dbf6dca2186175e036439ca61bf07241fd0fa5f110e5c65eb6",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27871
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "5bbe1c09b5a192a385a5ee4e1858f0fb9eda596b377e6851088c722ef29ffbcf",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "87a692781e49591425ec7af658a548c91114c43425f6cf1406605169bac9379a",
+      "saved_stage_elapsed_seconds": 0.04218560003209859,
+      "status": "success",
+      "status_sha256": "35c2a5066aa56f6e6cf959cf5066685577825c1cb6f65a1f69ad00e2251d57ad",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30196
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "3314244262330a272fd1254d5f7920fe9736846f9a90e3d9a5460c28a71e04ee",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 395.6002879999578,
+        "last_observed_offset_seconds": 395.6002879999578,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 647184384
+      },
+      "run_id": "9e9d5f03c0bb1f5d8bf797891b73478657098de1f750fd8f8254ac8a1ec6c677",
+      "saved_stage_elapsed_seconds": 0.029388100025244057,
+      "status": "success",
+      "status_sha256": "b35d875ec4d95d76bd5b4b509b4b5f5236caa3bb6d0c160ce7b40b71e69007d3",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27243
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "5a75e4a03185b30d6d7744ea898a99320aa0a17c40e1f3c4a4ec0dde48c60ba7",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "ec4715c3cff4a3663255691396bb19fd1119f971ff8372ccff51049cac9ae3ff",
+      "saved_stage_elapsed_seconds": 0.04148400004487485,
+      "status": "success",
+      "status_sha256": "55473d7a79d95f545cc5e8eaed10ae3c3f860f6fb557e70b0193020050431f98",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 32033
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "6e875f598c153359672d33f374ca749e75ccf307cbfe59479edf32eacbba278e",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "3d2285cacec607f0e87b2d31e69a53e0525fec6970e683d0bed38e7230d83691",
+      "saved_stage_elapsed_seconds": 0.029617000021971762,
+      "status": "success",
+      "status_sha256": "d42cecde3ae8c351998182d103657f54f7007bcfbb876e9fb92ad43685e2d30d",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 29951
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "cdbb602ba5b99343f06805cd6a1c262c86a5551eda642b3e047779d04b7fa9e8",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 395.8041801999789,
+        "last_observed_offset_seconds": 395.8041801999789,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 647188480
+      },
+      "run_id": "da30084e2ed4859f5f97acdb9549b7f9f5cdaa0cd3056c2195895bf9683ce459",
+      "saved_stage_elapsed_seconds": 0.04252190003171563,
+      "status": "success",
+      "status_sha256": "db759d6a34aad059fd8b3d328c4e4d87c656ab1ea0656923212654e762424fd0",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 31115
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "466f2af69e7b5a2aecebdc49a1c10d1d5be0eec816c11fa78de899e214a6d5f8",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "d8e57239c6f3687f7c1d0549c143c2758701ddb4be3c315dddb1e30394b79832",
+      "saved_stage_elapsed_seconds": 0.029765799990855157,
+      "status": "success",
+      "status_sha256": "9d499b91a070330a61817d130b5c3c23cd57feb9567ed2ecb40d1c0b4a41e899",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28132
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "9f5a730a096bcf7fb88351d370f29a5730f28fcb1494cd14e70a0d183cb6548e",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 396.02458889997797,
+        "last_observed_offset_seconds": 396.02458889997797,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 647200768
+      },
+      "run_id": "d4db84f2acd6a782d226c3889ac60c86acc8dbceb7b63d7a8ceded2c49465af1",
+      "saved_stage_elapsed_seconds": 0.04858920001424849,
+      "status": "success",
+      "status_sha256": "51c7d34f54c1f79906021d97619c6aec16686763d1e4802a8d19b9ce9ee17863",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30997
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "c380a0d3cd220751ea3d6987092004c498bb19308e8da23c85639d247e04e335",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "4acf5c4b500885fa316cc189ffe73ddea6c043333e86a87855b5b04cf5954478",
+      "saved_stage_elapsed_seconds": 0.031464100000448525,
+      "status": "success",
+      "status_sha256": "f8e3bcec950fdc5b25ac7416f58d6730826343797ca908b3d23e55fdee011886",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 28916
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "postprocess_fit",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "15af5b59c9ef55f5ac485486ac35ba27f466a0eea3a6b15a6d042588682211a8",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 396.2568383999751,
+        "last_observed_offset_seconds": 396.2568383999751,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 647208960
+      },
+      "run_id": "cbabcd24d3075cd906c98fc1f5036aef0357ffbd82522be119c824f495e551c8",
+      "saved_stage_elapsed_seconds": 0.042242700001224875,
+      "status": "success",
+      "status_sha256": "21168c7a25114c4db3463023569d68f9712fc03f22846737ef75175f320ece5b",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30872
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "prediction",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "c3a92d8a34d526dc317d035a683480b83c6ed5fdfd6167389c12a48c29dd7355",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "e8da7e9adeeafc48a5b80f20cd61495d62feb7c2a7cf0bed56aac6185f5ad0c9",
+      "saved_stage_elapsed_seconds": 0.0323534999624826,
+      "status": "success",
+      "status_sha256": "c4de63b07cd379281624504284f76b5fd6b749a1397437e6629c720b4e315880",
+      "storage": {
+        "file_count": 8,
+        "logical_bytes": 27909
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "e9b4e00fdbf43c49783a66f3fc1293b5a7f739cf42088c7b6a70d8714314b319",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 396.4596373999957,
+        "last_observed_offset_seconds": 396.4596373999957,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 647217152
+      },
+      "run_id": "67c4f74eb7c6fb43fbee8f281eb57a212dbf5b768b01083dace9da5ec979207c",
+      "saved_stage_elapsed_seconds": 0.03793830005452037,
+      "status": "success",
+      "status_sha256": "af417ee1daf6d90797fb697cc938457ac8a1861ebf339c055017321f57cb1889",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 30487
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "5069f7334c97863e18ffffe164d37d4cf54412ccf2ef8844ee234593188992c2",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "e875e7172506f2c97a7937120894f82fc77171c3960a7f6ca30d0551cc3ad408",
+      "saved_stage_elapsed_seconds": 0.03651750000426546,
+      "status": "success",
+      "status_sha256": "4cf538fef72c90d5108a96e0483e82b7c73efe4f0cd682131f7e0f5afb5ee212",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 38901
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "bf4eb00eeab9c2e0b192fde76319d9c5ebf116532ee7d0b569de164fcd97e29d",
+      "repeat_id": 2,
+      "resource_samples": {
+        "first_observed_offset_seconds": 396.66141200001584,
+        "last_observed_offset_seconds": 396.66141200001584,
+        "sample_count": 1,
+        "sampled_peak_process_resident_bytes": 647221248
+      },
+      "run_id": "9126c03ed9fa4b75fda6b42099ce0773a79ef7e9e4624b6d5744fa601d8a861e",
+      "saved_stage_elapsed_seconds": 0.03972659999271855,
+      "status": "success",
+      "status_sha256": "737dc9cc936d70e8aa4e9569c42bdd7b9ec53252e94788f1a6a0d7a19150ca04",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 38884
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "bd0ab84454ef7a666c184305cd47423c3585bd7f4db15d1cd438cfbed2810ef0",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "2abf7f7511bc478687b3fe0e9295aeb3bb5c2b928ab5ee27fa9cf111c63d906d",
+      "saved_stage_elapsed_seconds": 0.03952799999387935,
+      "status": "success",
+      "status_sha256": "4aae34de3c41b87897ee842610e89e648e9376e697524629fc17f1379adde4ce",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 36324
+      },
+      "system": null
+    },
+    {
+      "dataset": "german",
+      "execution": "new",
+      "failure_class": null,
+      "kind": "policy",
+      "measurement_directory": "D:\\FairLearn\\artifacts\\phase2-measurements\\german-r2-733d1f6de783",
+      "node_id": "a6350a1332aaf20709b5e4e4c4ebb0a036c7451b4272cd8809ef554248c4186e",
+      "repeat_id": 2,
+      "resource_samples": null,
+      "run_id": "2b4d79d35176a997fb5312bf9f179bac8c5928fdd1574d17dab8ddeedc9d909c",
+      "saved_stage_elapsed_seconds": 0.039241100021172315,
+      "status": "success",
+      "status_sha256": "8640c56ab9ca291340a39bc1699ab9bfb998f325f4e729e1f26d7b1771a77a9b",
+      "storage": {
+        "file_count": 9,
+        "logical_bytes": 36328
+      },
+      "system": null
+    }
+  ],
+  "status": "incomplete",
+  "summarizer_sha256": "34212b1282262b7a1f355a72a127c95f330968509fda663a6a496655aa122028",
+  "totals": {
+    "controller_elapsed_seconds_sum": 1204.4986052000313,
+    "maximum_observed_worker_peak_private_commit_bytes": 1168547840,
+    "maximum_observed_worker_peak_resident_bytes": 730771456,
+    "measurement_count": 3,
+    "new_eg_attempts_with_unknown_internal_fit_count": 0,
+    "new_eg_internal_fit_count": 831,
+    "new_parent_elapsed_seconds": 203.6177270000917,
+    "new_parent_fit_count": 48,
+    "new_stage_count": 194,
+    "new_stage_elapsed_seconds": 209.38948810007423,
+    "reused_stage_observations": 0,
+    "unique_stage_count": 194,
+    "unique_stage_file_count": 1638,
+    "unique_stage_logical_bytes": 6921077
+  }
+}

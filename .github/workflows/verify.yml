@@ -1,0 +1,57 @@
+name: Verify public evidence
+
+"on":
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: public-evidence-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Check protocol, claims and aggregate replay
+    runs-on: windows-2025
+    timeout-minutes: 45
+    env:
+      PYTHONUTF8: "1"
+      MPLBACKEND: Agg
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+    steps:
+      - name: Check out the release
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up CPython 3.11.0 for Windows x64
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11.0"
+          architecture: x64
+
+      - name: Create an isolated environment
+        run: python -m venv .venvs/fairlens-reference
+
+      - name: Install the hash-locked Windows wheels
+        run: >-
+          ./.venvs/fairlens-reference/Scripts/python.exe -m pip install
+          --only-binary=:all: --require-hashes --no-compile
+          -r research/environments/windows-cp311.lock.txt
+
+      - name: Check installed dependencies
+        run: ./.venvs/fairlens-reference/Scripts/python.exe -m pip check
+
+      - name: Check the public protocol snapshot
+        run: ./.venvs/fairlens-reference/Scripts/python.exe -B -m scripts.verify_public_snapshot
+
+      - name: Check claims against their sources
+        run: ./.venvs/fairlens-reference/Scripts/python.exe -B -m scripts.claim_evidence
+
+      - name: Regenerate tables, figures and supplements from released evidence
+        run: ./.venvs/fairlens-reference/Scripts/python.exe -B -m scripts.reproduce_paper --aggregate

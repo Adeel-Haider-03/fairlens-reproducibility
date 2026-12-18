@@ -1,0 +1,98 @@
+{
+  "adult_worker_exits": [
+    {
+      "path": "artifacts/phase2-measurements-eg-contract/adult-r0-e401fff026bc/exit.json",
+      "sha256": "4dc7192f21799ff47da23b7075554616b8daa09ce5309fd44a442195230768f4"
+    },
+    {
+      "path": "artifacts/phase2-measurements-eg-contract/adult-r1-5a386c068021/exit.json",
+      "sha256": "96ec14be0ff487ea14ccbe21520227658611612def7d4b55c98a63907418c2d9"
+    },
+    {
+      "path": "artifacts/phase2-measurements-eg-contract/adult-r2-8308f3517125/exit.json",
+      "sha256": "c433072501df37e26fd5bb4c942ab6cd8330303ceaa40c8421156f6cefd152d1"
+    }
+  ],
+  "all_baseline_counts_and_hashes_matched": true,
+  "baseline": {
+    "path": "docs/phase2/adult_preservation_before_2026-11-20.json",
+    "sha256": "e00d015368bf918ff057b862fe88c0280d94355af395dce7dd4bbb47674512ce"
+  },
+  "digest_recipe": "Map each regular file by repository-relative POSIX path to its lowercase SHA-256 hex digest. Hash json.dumps(mapping,sort_keys=True,separators=(',',':')).encode('utf-8') with SHA-256. Count unique paths.",
+  "earlier_compas_only": {
+    "inventory_checks": {
+      "combined": {
+        "file_count": 1911,
+        "sha256": "e75b7d71da0a98b2b924bb363aee030e3514a6b0d9900daf9996b95409fb1eae"
+      },
+      "measurement": {
+        "file_count": 12,
+        "sha256": "9f85aed2a40936771c96e2d094e372b988b5a18119b877d20a44ab2aa0f091d2"
+      },
+      "reports": {
+        "file_count": 4,
+        "sha256": "73f06bec345ea73f84e6132116b4402d88929d9dbeae8082a9c97dd1f67cb76f"
+      },
+      "scientific": {
+        "file_count": 1895,
+        "sha256": "06a13f516abae36413f9b6715bd66dac8a6328d15092ac740168fed4f6ee2686"
+      }
+    },
+    "reference": {
+      "path": "docs/phase2/taiwan_preservation_2026-11-20.json",
+      "sha256": "6c19055c0abcf2ec6bb72a912b347eb4807661fc84d39f3c131723447b5ccb6d"
+    },
+    "unique_scientific_stage_directories": 223,
+    "unique_stages_by_dataset": {
+      "compas": 223
+    }
+  },
+  "fit_calls": 0,
+  "gate_ledger": {
+    "freeze_status": "not_frozen",
+    "path": "docs/phase2/campaign-gates-eg-contract.json",
+    "sha256": "0431942aaff4fc2f2935f942bfd6264988a5bc1777dfe5c5b2737ce70eaa51d8",
+    "verified_evidence": {
+      "full_recipes": {
+        "path": "docs/phase1/full-recipes-61453c34ec464939.json",
+        "sha256": "040aab58f313a4b64838a193af1a531470ebfd170a833d7d064c3ccec06bd397"
+      },
+      "reference_environment": {
+        "path": "docs/phase1/environment-e73d630ffcd54022.json",
+        "sha256": "8aeeef8bf610fc48ef70c2288278f4e474537c961b7dfb14cbcfeb6932c653f6"
+      }
+    }
+  },
+  "inventory_checks": {
+    "combined": {
+      "file_count": 3590,
+      "sha256": "2c538dd48fc8a0b9d977b5e7567917b7115214442aba826f624297eaa11e2dc1"
+    },
+    "measurement": {
+      "file_count": 24,
+      "sha256": "0e671c6b7d0a5d71ad728b6801300596f169950943471533a1c96e25a2797a8c"
+    },
+    "reports": {
+      "file_count": 9,
+      "sha256": "98d80c19faeb3c5eced1484042c2f30650cd5a767937f522450f15ecee90f754"
+    },
+    "scientific": {
+      "file_count": 3557,
+      "sha256": "85fcda753ae4ae533edeccdde860d1182029191f277d563bf1bb47f6a636b8cb"
+    }
+  },
+  "kind": "adult_checkpoint_preservation",
+  "manifest": {
+    "manifest_id": "0b2a403dd197c243037a95715e35d2b2cd671bdc254fca455be4f06636b2f750",
+    "path": "data/prepared/campaign/manifest-0b2a403dd197c243.json",
+    "sha256": "c26db2024a4925ed2780a890931f6f5b1c61987a094d00657744d8ad956be293"
+  },
+  "schema_version": 1,
+  "scope": "Post-Adult recheck of the pre-Adult COMPAS and Taiwan inventories and the earlier COMPAS-only preservation inventory. All three Adult measured workers had exited when checked.",
+  "status": "passed",
+  "unique_scientific_stage_directories": 417,
+  "unique_stages_by_dataset": {
+    "compas": 223,
+    "taiwan": 194
+  }
+}

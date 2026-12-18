@@ -1,0 +1,1729 @@
+{
+  "archive_sha256": "9e50ffc5674db7b8a3a891026e80fb72f089809fa51a8e5e6e1ea36e568a6b72",
+  "dataset_split_pairs": 20,
+  "datasets": {
+    "adult": {
+      "cells": {
+        "42": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "4e1c3a9c2d1b0e48ccc0e6ee65520bc3c2405be9bd5979d5a64f9f210dedf0d1",
+              "historical": "daa27552907b6d76db8dab92d65a77faf839aa2ec91a4f8c7c22043c082dcb57",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            },
+            "RF": {
+              "favorable_labels": "a4ab4b8232933b0c26cd988e2bf7dcfc77b7487a6efb9aed7e7a49f25ad368b2",
+              "historical": "fd9f7b12be683375f90c1bdf622726a81bbd9ce88f692254adbcf8e27a605bbc",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "de8d0554cd346b55190316858fa488b409d27f6b37c8b909de29cee777a4ae78",
+              "historical": "72fbfa9431ab74e1cb2a84f10f1bc12ffa30115a0498352554fdbc16813fb10a",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "216fc1a699c87dc8d34a434293686ab6967e61c8e1e552a90af6f2207d67cf4b",
+              "historical": "37c466ede7966ed873869db458534bb805a10da3aa2e3edc76fa5c0f749b31f7",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            }
+          },
+          "favorable_partition_id": "d4ee7a5f126f2dbf06b10fe4e31d7da42b1576580501147c88dc611a274819ce",
+          "historical_partition_id": "d4ee7a5f126f2dbf06b10fe4e31d7da42b1576580501147c88dc611a274819ce",
+          "partition_ordinals_sha256": {
+            "test": "74d268808db0373e64c3f42e364d26fb72966f4dfc5919061262ee4e4533c6ba",
+            "train": "d89d10e65d5711893d9eb70551ffe81c518dd3ddeae7cc8293ecc16b8a9a0563",
+            "validation": "2518272841665d6e5962504d25829bc4429e5dbd39d11cdd212bf5803c8110a8"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 0,
+              "favorable_positive": 3506,
+              "legacy_positive": 3506,
+              "legacy_reference_group_rows": 12524,
+              "predictors_sha256": "6ee9baae16c46f5e8b6ddef8963ad90e90d621be0963282ec85c7fc0ebd847f2",
+              "rows": 14653,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "ab990e336e98977e25c64bac31cba97af0af795bd5a34298c09c88a19a7f547a"
+            },
+            "train": {
+              "changed_labels": 0,
+              "favorable_positive": 7012,
+              "legacy_positive": 7012,
+              "legacy_reference_group_rows": 25039,
+              "predictors_sha256": "fe9a991411e5d4f3b7870c57bc13259a7dc52ebf8afaf6148cb23a7a7df66d9a",
+              "rows": 29304,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "29462bdecfd4d3f0e7f09e8b3327bc3710b8442fafb885fc0daeb1b1e3d46610"
+            },
+            "validation": {
+              "changed_labels": 0,
+              "favorable_positive": 1169,
+              "legacy_positive": 1169,
+              "legacy_reference_group_rows": 4199,
+              "predictors_sha256": "e2f4a1dd4c10b134cf027e9edcc4ae8e7f934c97715e9d3df35d921786f15f1b",
+              "rows": 4885,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "774fa3814cf3f6804e86c567cab8fd7d8e4ad50d56aea1216a634573cc1a1847"
+            }
+          }
+        },
+        "43": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "892a084698ee176d6c696e1d960d85e13167a9546f1edf7c096f062bbb79e88e",
+              "historical": "ee1956a6c85ab3cf67b42df408af5487c2ef0ad32b447135d29bb21800913baf",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 43
+              }
+            },
+            "RF": {
+              "favorable_labels": "c2202afb29b0d57faf2f42493ecaaef5d967a54a3a8987ea34b2cd1accc87202",
+              "historical": "0982dbe882f810abbd0a2e2da46aaa1db2b113051306cf796276a1f7bce2cff6",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 43
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "80a577dd7cd998eab9527ade9732cd8694f57cc6868d28fb7357186efefd557f",
+              "historical": "0012ac9d7e0b491a177ad92e8705d5f276cb9297289e43ce048009fc6ce19664",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "6310cb54eecd0d57216add6e527cc5586fcbf2363d59f2652a50b6b9e3fc4a3e",
+              "historical": "e0297d7089eab58c8cb38ffc88cbfc1b1a078621f542817e3c281763221ea59d",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 43
+              }
+            }
+          },
+          "favorable_partition_id": "5a44e909fddfadc920e0dfaf5bf140d56bc6b916e0a773092f7452efb14a8680",
+          "historical_partition_id": "5a44e909fddfadc920e0dfaf5bf140d56bc6b916e0a773092f7452efb14a8680",
+          "partition_ordinals_sha256": {
+            "test": "a6462d197b10885cccb2e6cf4a7fb5fa302d9929ebc5f17b3316b6c38d067cf8",
+            "train": "f9ea8748b09bb91f9a4af030da2c63deb8abdd7b976acfcc3e334e3974e7643d",
+            "validation": "c092de815dcd8a0076178d16febea826253de7b630c970f91d13817afa7b5838"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 0,
+              "favorable_positive": 3506,
+              "legacy_positive": 3506,
+              "legacy_reference_group_rows": 12581,
+              "predictors_sha256": "9d02efbf61dc85e6524ec901a5a3e1dcbda0c8de0ecdc9c830b014a03007c442",
+              "rows": 14653,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "603b54613404b3d21b9582285769e5c0b5bac3cd93f5b12fd8595325ca078999"
+            },
+            "train": {
+              "changed_labels": 0,
+              "favorable_positive": 7012,
+              "legacy_positive": 7012,
+              "legacy_reference_group_rows": 25003,
+              "predictors_sha256": "03b550594660995075ec2987776ecbfd9ae93a6389f76eab0368f08f0c2b464f",
+              "rows": 29304,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "0740a8ffca6353d22a5ad12be48e3542dd5019dd194138bebece5e9c30d957c7"
+            },
+            "validation": {
+              "changed_labels": 0,
+              "favorable_positive": 1169,
+              "legacy_positive": 1169,
+              "legacy_reference_group_rows": 4178,
+              "predictors_sha256": "7a7af0b13a4f91441b841200e2ff10bafe56eea86fe22c07843632af591bfc22",
+              "rows": 4885,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "59e38e2c8ac129ba20999dc192e1c02cfa5d785ccd8318e6f79f7a2c06a4f0a6"
+            }
+          }
+        },
+        "44": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "fb99ce3e84be8f35977753800ea5d86010fa4d15bafa72505eba6e32a313fc82",
+              "historical": "08049dcde09453a459df65dfd2d3a081a878de472a9ab9bc0b4bb443cd224c51",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 44
+              }
+            },
+            "RF": {
+              "favorable_labels": "e314ff03def366c34f2d902e57e3b2814fec49c568df5f5f3682efbcc17c6cf0",
+              "historical": "48bc1b74476c7a43ed22738d99e5e862c43f65adca8d52561f4ae0617795764f",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 44
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "6f924d8b8d2f8016ce2dcda139d11973b0729ff67d2bca94935283ff630275ed",
+              "historical": "d5b982705366d4f7f5bca612a2e60d246ab92a36722dd1e1a25cb5f6030feb42",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "96514102909f004d31a3781f2ef9fbbe880868c180ec58bf100b40f0ca85f15e",
+              "historical": "bc32a3c93676cc3763800132e1378d4ea44550a7c2fc44c24bb20a413e514e81",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 44
+              }
+            }
+          },
+          "favorable_partition_id": "16626e7780808c391a2a095ad641e3e46461d2f18680ce02a6bb77f4e5ecbaf9",
+          "historical_partition_id": "16626e7780808c391a2a095ad641e3e46461d2f18680ce02a6bb77f4e5ecbaf9",
+          "partition_ordinals_sha256": {
+            "test": "8cd9e469a0998fb689484a1a0e0eb02a4a96f8cd4f7d3023ae276ca323bf3ff5",
+            "train": "0ba0a6a92e6d7a4e3824690e39e08e7a6c1f90fc519703ad33d05bce07891f34",
+            "validation": "c7eddb19c20e26c6750596591e56187db7f6a612cc53ef047ed4f99a91986fba"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 0,
+              "favorable_positive": 3506,
+              "legacy_positive": 3506,
+              "legacy_reference_group_rows": 12548,
+              "predictors_sha256": "f0637810ef8c0a525b6e6843fa06bd1d562680b0d025e9f94aaa23d3f984f355",
+              "rows": 14653,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "9a5ffb442ecfdfd2329aba724efbcf7e5c8db4789ed247eb8d64ba5836fccf4a"
+            },
+            "train": {
+              "changed_labels": 0,
+              "favorable_positive": 7012,
+              "legacy_positive": 7012,
+              "legacy_reference_group_rows": 25069,
+              "predictors_sha256": "e17de1202fbd842900c571a920737b25bfd41940915348724ca0ebbb1a87fc7e",
+              "rows": 29304,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "2e4e7eabb15552296e04af833bdd398e9d4ff31f2294f22014fd178a59d1d79a"
+            },
+            "validation": {
+              "changed_labels": 0,
+              "favorable_positive": 1169,
+              "legacy_positive": 1169,
+              "legacy_reference_group_rows": 4145,
+              "predictors_sha256": "1ab55094959d8eea7923a197e159096adf6c1fe281fe3f832b786c8446b0a3b4",
+              "rows": 4885,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "d3a87015088314eca8aa14ee53a5dc01e341e9164bf789ddf20f5aabf1d047fd"
+            }
+          }
+        },
+        "45": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "22960565ac7e0950ac00653481e68612b6a02bba77bfa133ed87eb75cd6a24fb",
+              "historical": "1111049cba2a3af8ff002b0ebfd1db02b361bc252b83aebd4774349ce130df79",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 45
+              }
+            },
+            "RF": {
+              "favorable_labels": "5f5622a550f1c74aa83a4f0111c9f903ba4b8fab850e06249b536476857ce036",
+              "historical": "bf8f10d568fc77b6a60c562276b42a3877e4cba06354a5fb0a403d117874461c",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 45
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "53061cc73b8db8d080d1b8417e7a277427d22a080a6ddf1e426921f296967c0e",
+              "historical": "43c4e88491385798684d0a06a16545b5216a2fefe0e5511130dd6cab74b93220",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "f27b415994a2cd82cfb589da9d03a6d28ee5f02b6f11cc48b7a73472cc3ed99c",
+              "historical": "a075448959b133f2017e1dce0728bac34582ec46c7ead5dbfdd1aa04407e9b8d",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 45
+              }
+            }
+          },
+          "favorable_partition_id": "9e44d8ceceafa142214314889d52be13c3ee502c25a68825c657ee11e622bd7a",
+          "historical_partition_id": "9e44d8ceceafa142214314889d52be13c3ee502c25a68825c657ee11e622bd7a",
+          "partition_ordinals_sha256": {
+            "test": "1607d15c27b4f9dc21c7c8be0e6ec837cd9e171d01d680d92369686dd9d07977",
+            "train": "1ae249dcf0dce581fcf66429b3e27289a123f87cc40fd8f5e6d74bc580578c8a",
+            "validation": "6f9bd4f41a5742d7ef06eb179f20d3491c370738a578a9a0f67353818f1ff499"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 0,
+              "favorable_positive": 3506,
+              "legacy_positive": 3506,
+              "legacy_reference_group_rows": 12544,
+              "predictors_sha256": "01770ffab2e02e3c9304e5b0bed0a3328f9056aae44a4abb540b1f1838ef49b5",
+              "rows": 14653,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "c06c31a6dda072529b51de3a5960383c02ec9cfa36dfd7a03de98c15f468bf35"
+            },
+            "train": {
+              "changed_labels": 0,
+              "favorable_positive": 7012,
+              "legacy_positive": 7012,
+              "legacy_reference_group_rows": 24999,
+              "predictors_sha256": "3d27cbe24feb87f7315391b42c5215a6e8ead7f4abbea37c9cb9ed57bb232de8",
+              "rows": 29304,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "eeedbabbcf6993fc6648f17ad345c158dbf697d876b79f28bf9b48017caeb80d"
+            },
+            "validation": {
+              "changed_labels": 0,
+              "favorable_positive": 1169,
+              "legacy_positive": 1169,
+              "legacy_reference_group_rows": 4219,
+              "predictors_sha256": "787176dce9872e4454c39db7b0b8e16b5236ff84a9872dcbb83ee8ec23ee893c",
+              "rows": 4885,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "224ebef572eefcb042d77c7461f55293965bd574866b49116887cef2346bc130"
+            }
+          }
+        },
+        "46": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "a36fc7aa4189768406476fdcae29eed349fc32255fc40262770d84a6513781cb",
+              "historical": "cf1309de695d90f8955caf02d8e429f8ceb65d89f70c5e863709d428b3d5ccd6",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 46
+              }
+            },
+            "RF": {
+              "favorable_labels": "733876dbd481cfe5267e115668b66959bc638b25824d95654f7363a3b2260446",
+              "historical": "2d748d60c12e2a91d6ed648abb2c06efbe902e32e79d0819060d29eedb135a88",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 46
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "23fee2ee5d2ad15359dcb22db94c520708628e2a416b2315976b82eec3ad7f04",
+              "historical": "0fef59608df8c85ce9c12f9576efc40898043a2709d4d700252dfc464b0b0189",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "9cb41481321d86bee6447a8f1854590549d1d74876692e9e3d95fec1fb1dad83",
+              "historical": "b1f7c6c46c74e5d856c5db4670f1f41ed733c38e49df89a520542c989502b917",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 46
+              }
+            }
+          },
+          "favorable_partition_id": "a8de681f5c030a91d41a259b0a7c37de8b05be62527bbd82b80b5fc48640716f",
+          "historical_partition_id": "a8de681f5c030a91d41a259b0a7c37de8b05be62527bbd82b80b5fc48640716f",
+          "partition_ordinals_sha256": {
+            "test": "1f0c0885141f94ca31f8e0c8f2d5c3f3522536eaba90598282d67cac33213d1b",
+            "train": "66ef7a118a3189b27f225a8ea734eaf0d18dd3feb2cf04af821eca0802e1d466",
+            "validation": "95c53dc66ccadc69abba19aa196f652a9f1d071749ade508bae5512414bf5f11"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 0,
+              "favorable_positive": 3506,
+              "legacy_positive": 3506,
+              "legacy_reference_group_rows": 12546,
+              "predictors_sha256": "f3901ddd4f6de055fb1b058f1680e4bcec81b77b676d6e4f802821e3a4c482e9",
+              "rows": 14653,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "061853f29b95120c1cf2cf8cd0aa5a52a9270293bf5161e52de9cd6c9530063d"
+            },
+            "train": {
+              "changed_labels": 0,
+              "favorable_positive": 7012,
+              "legacy_positive": 7012,
+              "legacy_reference_group_rows": 25045,
+              "predictors_sha256": "a24008c274f386778ea35141a24c0aec99d709bbbc43e25ad70291505a6bcf74",
+              "rows": 29304,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "6d5c5967005ba4e50da77ebfbe37f516e0f926c1b7c1bc011319e9e4cf2f423a"
+            },
+            "validation": {
+              "changed_labels": 0,
+              "favorable_positive": 1169,
+              "legacy_positive": 1169,
+              "legacy_reference_group_rows": 4171,
+              "predictors_sha256": "cc64751db5f43105b81271f83d0937a1d46434143d05ff769b919cb4d31d326f",
+              "rows": 4885,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "28187f3efcf2c312cbf9d6a10ad3c25c7fd33c704bd6215da56e58965e939a19"
+            }
+          }
+        }
+      },
+      "positive_outcome": "income above $50K",
+      "raw_sha256": "9b752b285bdeac9c695396de0c8b66f7e0002fd3781bd8637456e5b21fcdef51",
+      "sources_sha256": {
+        "adult.data": "5b00264637dbfec36bdeaab5676b0b309ff9eb788d63554ca0a249491c86603d",
+        "adult.test": "a2a9044bc167a35b2361efbabec64e89d69ce82d9790d2980119aac5fd7e9c05"
+      },
+      "spec_sha256": "02e423efc0226b855017170515c6d522314dc1cc10e5006a6d9b6fba538b1060"
+    },
+    "compas": {
+      "cells": {
+        "42": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "91fae2d5168f11a1fc8cafbac0312ac51a2a5f347b79ffd1decf0ec883080af8",
+              "historical": "31ea08ab1e5ddd17825f3302fdd5c9228530cd31b4b2427755d4fdcdabfa24ab",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            },
+            "RF": {
+              "favorable_labels": "f39f9f752c149d9d61d8d6ff91e66441d7398b225520de7511bbbc16e601ffb4",
+              "historical": "89ae109f425baabf2374ef66431aa5d90b9a67cbe69c383db2d64ef225453181",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "52763255c847a0afc726e00101e7e972fba703d85b1b70068fee9e7bd3e08e8a",
+              "historical": "c152bdd0fbd5e4747a53d5ef28532e742dbb499235c89ef7ed96cea1f6afb674",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "1cb609be29520c0faa05355ecd911a935897851cd8a362887cc6c8da94ef8705",
+              "historical": "13a5ee4588de4252796ddff0de57f18a2bcda62db917707f003db800d671795b",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            }
+          },
+          "favorable_partition_id": "de18038cc6314ec0ef5cdab00c5c8d193673f8f37829434e58597c714729d453",
+          "historical_partition_id": "1cea93dcb9c0a06f22e1c38613835d53e98d1e9adf9d6c5af08e7f273e210b89",
+          "partition_ordinals_sha256": {
+            "test": "5afea6c5204f7d5b489020d4bd8a081b91735a73cda9391cdef1a64a3ad0e505",
+            "train": "330968808d8f3b141967aeb7d4aa0947edcd7f9e5c0d4178bcb08f87067beb0f",
+            "validation": "dd7dbd5d219ede302000223b81cf7a93c82df9623cff3e31acbd5dc466fe2b8e"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 2165,
+              "favorable_positive": 1189,
+              "legacy_positive": 976,
+              "legacy_reference_group_rows": 702,
+              "predictors_sha256": "d522f5a2d6336cba1f7d2626ecb036a24db58b43761f30c4af0c9bc0d943123d",
+              "rows": 2165,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "10be2948378e2a5036a38f95fb4d0c2980ae53b5027efef5bc23a7419f889227"
+            },
+            "train": {
+              "changed_labels": 4327,
+              "favorable_positive": 2377,
+              "legacy_positive": 1950,
+              "legacy_reference_group_rows": 1495,
+              "predictors_sha256": "5fef9cd9640fe0b98a0bc1290ac9523d87446e2c8ba76bc20e4b9498baf8a168",
+              "rows": 4327,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "64f74eb8ed049638d26cecab8dc59bec135d2d6b9ef994e1439e3933bee95cc0"
+            },
+            "validation": {
+              "changed_labels": 722,
+              "favorable_positive": 397,
+              "legacy_positive": 325,
+              "legacy_reference_group_rows": 257,
+              "predictors_sha256": "6accf78435e5b5f9cd490bc09cbf2fca02c0a80ab5c6922802338945ff67dbe3",
+              "rows": 722,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "b122f2fcff3dabdc28fa157ce21941be970cd6b328efb36821cd1c6eb65c768d"
+            }
+          }
+        },
+        "43": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "5fbb142b7faef748ae54b56f5b71599e9f47c16facbd90144beddb0dd8a8d43c",
+              "historical": "949dc6c256cddd94a9e36fe10c1f9d5f45afcd98532bb3df95ebb1a07b7314a4",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 43
+              }
+            },
+            "RF": {
+              "favorable_labels": "5d45cc8f8d609b2078b6b3d1cc63ee1fcf39df11bb8cb3eddb77999a4a4f9e11",
+              "historical": "51ac91929b629d0832017276b55d09332ccff5089d85af78da3b551a3de5c557",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 43
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "d9f17db6b0e22fc19d7e96d7ad2a7a360e8fd37ccc15fdcb69a348a276b1652e",
+              "historical": "e348de69aa3d9bbbdb60ccc1d6405848da3e839a8aba98e3d3cacca49c9b5330",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "2af2c30a747781c392e81daa1e2984fe6b3ed537b4efa044b92055d140808211",
+              "historical": "7896f8ac9ddaf35859d4dbca14aca0994c0765cadefab31365b2fbc8b5e0df7a",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 43
+              }
+            }
+          },
+          "favorable_partition_id": "c16a6144f69106a6816db80de4b7eeb3e224c3f7b91ca7408ede29c9c9d85e7d",
+          "historical_partition_id": "dd4371a0a2b21b912a43196c4852128107e9e7e2ab74a15d8d3b0beecb4a995c",
+          "partition_ordinals_sha256": {
+            "test": "af8d461988e597cf3332db2e7b705750fb803cc9f0eaad03c2f6dc86e00358fb",
+            "train": "3ab901fba20602caec18168ff687f298d28b292eb822a7be414326a748b92c82",
+            "validation": "637bb87730b834dd4be9e86d66c4a0cec2a33e4e685b30497766312657de2c90"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 2165,
+              "favorable_positive": 1189,
+              "legacy_positive": 976,
+              "legacy_reference_group_rows": 716,
+              "predictors_sha256": "12e49dca32217edfc6d776df8ae0f57936a79a17eae8f62b3f8033f80199113d",
+              "rows": 2165,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "a9690d386c89ca935b5077fd2e498e442929537d7e949e40e465160092ea9e52"
+            },
+            "train": {
+              "changed_labels": 4327,
+              "favorable_positive": 2377,
+              "legacy_positive": 1950,
+              "legacy_reference_group_rows": 1484,
+              "predictors_sha256": "3adbd6b41a3759abed09760cc74af32db5144dd6cc1dcd5332401c18165b395b",
+              "rows": 4327,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "03d2c544c8f6d4657cb9061eb2000d2e9c7309dbeca976dca1094335a7c7c958"
+            },
+            "validation": {
+              "changed_labels": 722,
+              "favorable_positive": 397,
+              "legacy_positive": 325,
+              "legacy_reference_group_rows": 254,
+              "predictors_sha256": "1fbb039a864f06a50dcefbd37736ffe0ce67d2fd67ad7fef7552b4bc48407a34",
+              "rows": 722,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "c61872f210bc6981fe95401b03f1c56aa8c940fa3bad0979c66f9203ef19e668"
+            }
+          }
+        },
+        "44": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "fb4a6377f5631e5fccaac30dfa67424163c5ace11adb28d2b2253a6f73e91b33",
+              "historical": "1afdff47babf62546b32eba5fcd2b80dbae95239c36d74edd3e2a2532f515472",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 44
+              }
+            },
+            "RF": {
+              "favorable_labels": "ae6fdef149fa08b5f2c8065e4bade346b3731931414922b61e2e8399bb54425c",
+              "historical": "8123f372c62087a242f8209bb2edb2d0529f38a4de8bed941570e7666155fae1",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 44
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "78f504a6251a91c555e92b83884812691fc518940e640f9a4831c35f970da0f7",
+              "historical": "851ee2c3d07518e3cfd2fdf0a443a2010254de1967fb50ab093edd9ca8703fb6",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "4464d021d76358c4759d9ded079a241c8594d69b8a710f0b910707902ea7b5ad",
+              "historical": "cdec9bc904b16d3de13937732897a174f46fae74065ec90fddfb71cc696f0edb",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 44
+              }
+            }
+          },
+          "favorable_partition_id": "3aacbb77194192b839d963ab8936f83aa6dd617d8eaf19c87d4e12ee593378ac",
+          "historical_partition_id": "daec75ea035c0b0bbf590f00621be5f3e4dcf1dc42fa94c14bd877a0b6a97f54",
+          "partition_ordinals_sha256": {
+            "test": "c717065cd3bb0a0bea976d2612b9ad64721df0fc8b32a86c54d64100bc9e66d5",
+            "train": "5e4cb303d07914581483bc4613b581b19d5e9fdc336507e6e994617398d6c41d",
+            "validation": "509967a18c6970234406c85a6d687be73fe049b126de9294e9920cd9cfe9cae1"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 2165,
+              "favorable_positive": 1189,
+              "legacy_positive": 976,
+              "legacy_reference_group_rows": 719,
+              "predictors_sha256": "8a16f90d31e08dfe3179a4e0667f148a1214c4d40f756938b938f23dae378847",
+              "rows": 2165,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "df8de329088205158da739166ca1c48c92b826814b70f5276509e4240221b403"
+            },
+            "train": {
+              "changed_labels": 4327,
+              "favorable_positive": 2377,
+              "legacy_positive": 1950,
+              "legacy_reference_group_rows": 1501,
+              "predictors_sha256": "1035e57a77def9ee2e392b22cbd38508c2d63c29903e41edc43f007ca48d5947",
+              "rows": 4327,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "d1580f828a1009b95877f23912cc851106dcd99ca574ae25dd0b19d62d089e75"
+            },
+            "validation": {
+              "changed_labels": 722,
+              "favorable_positive": 397,
+              "legacy_positive": 325,
+              "legacy_reference_group_rows": 234,
+              "predictors_sha256": "d949c2ee5fc5ea0732e1efc7ee031d230256c5576f621b007dd841a2a0d9f1d5",
+              "rows": 722,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "0e477d08de4cc8da58ecb41bac66d0adcbe38d977f707835d38b9d63ad17df84"
+            }
+          }
+        },
+        "45": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "6ccac6d079803fdf7bbef33dd82308ce64d6deb621f1726ba715ce298accb2ed",
+              "historical": "f7f7ba9244447e373819596d40ee7664c93f9ae1c6f370c3a0b1355e6fc036c9",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 45
+              }
+            },
+            "RF": {
+              "favorable_labels": "fdfb96925f641efc0536ef2abb9cb26de3744b0c2480edef88d5160256892a2d",
+              "historical": "a7e1d403120f039c0716bd52f5befd1fadd1eab9c1209b0bb5074746110e1097",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 45
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "89976c03861302567fae410d350cb87daef77efb7e062398723acf7050e5fb35",
+              "historical": "81ee2af5f4aaf5ddcf58cb897b370948e1259e1a7cd28cd1acf0dae0fda40f65",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "236b3b7d13824a3d565b22886f4523efcbdf1c0cdaca59f17cf566cc6afd22c1",
+              "historical": "55c763020d16e4cd630ed1f000a79d86e2daa08889b26f467fdd4d25d2ad9fd8",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 45
+              }
+            }
+          },
+          "favorable_partition_id": "e73abedaa485136ab1a05d39c536e15c9c410da7cc2cd077b0d51c0a9781b571",
+          "historical_partition_id": "340916f1dcaba0e21d503e3d5e2ea80a3ae773a3553942ee7af2d32bc265930d",
+          "partition_ordinals_sha256": {
+            "test": "4b7ccc0bfc1a1d0cbf07bc59ceab6d33f12e18a3fbf92a1b4d73c8f3cb8fc35b",
+            "train": "ac4b36c1eed36fe133686d84c1c5e2cf3ba65130c9e3358823e43f9456d6a52a",
+            "validation": "4d8e8072d910c6e7abcc839e1d5f70273c785fc850d48c763032eec7b9160cdd"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 2165,
+              "favorable_positive": 1189,
+              "legacy_positive": 976,
+              "legacy_reference_group_rows": 742,
+              "predictors_sha256": "f877bc91b76a83974268596dc0bc9d50b984c169fe50ed06b73d05b793016077",
+              "rows": 2165,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "adfaa3f8f4fb6ed51d0e5bbb17d77dc60baec9fb11a8134e4ca14b85cd2db216"
+            },
+            "train": {
+              "changed_labels": 4327,
+              "favorable_positive": 2377,
+              "legacy_positive": 1950,
+              "legacy_reference_group_rows": 1474,
+              "predictors_sha256": "8cce17bc778001afae6a8df624806cad78033a0be383eaea0ff7aa8dbf2b82c3",
+              "rows": 4327,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "e0bc981dec2f0943e2f01b9098be08ceb9851d17eef67280fe4516e84c9a005d"
+            },
+            "validation": {
+              "changed_labels": 722,
+              "favorable_positive": 397,
+              "legacy_positive": 325,
+              "legacy_reference_group_rows": 238,
+              "predictors_sha256": "2ab80824f5867b7335072d8ad869ddd7c4862dfeb91e9ab95618bfc18783ba90",
+              "rows": 722,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "992b9f814e8257abf6e3a07e416fbeec4b5c580886ea021afb08c494fe3b2c3e"
+            }
+          }
+        },
+        "46": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "3e8fb6c5b8ade1904c93a368cc82772c411bb4c64d9c1f8359dbd0abaae32c0d",
+              "historical": "c8a647c1cc4197ed24d778d5a3c0b5765da7bc5cad041c5cff6255dfccc3da97",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 46
+              }
+            },
+            "RF": {
+              "favorable_labels": "ce7a2fbf81524fe7de20b6f61ed4bc752fc6f75330c15c2ec7749760f3ff7a16",
+              "historical": "095e70f994c1ac0564f263819e08ef7084c11b79da1a11c1f1b554c7e7c881c3",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 46
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "11fe5b5fd1a671097b2b0dddd4cac1f425f7300d4d5fc036a8fbd3ff574dbf94",
+              "historical": "ec8d2ed98f19448c2857dcb0450211c184fadb14a944bf3478025b34d712808b",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "a7d40a639bf3c7f8b6b5e3c82bc0f0ec0afff08c237986fdd5743737a3d7e3dc",
+              "historical": "c03050df19364597bb0ac4a821327264f8a14bbf4eaaddfcbd7e6c6d0d343141",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 46
+              }
+            }
+          },
+          "favorable_partition_id": "ba616edfad9ef0fc56c726760ad3bc8e684b5fad9ad585700e4a535184adfe7c",
+          "historical_partition_id": "a04114930d9f4fd1beeeb432485350a59270c9d1b8cbd86cca49b5f2bf06fd79",
+          "partition_ordinals_sha256": {
+            "test": "897eeafe7e6fe5b40802cf27b7c9f95e417abb91d45d763ed1a0f0ffcac50454",
+            "train": "9ed50d1e980f33f2e7bd5323c557600883562b59d73b0580876e2e1ac17f1557",
+            "validation": "4fa7671b4b03464b4976f13f52faa4ddf68e40ecb9ab8ab3f560a2747aaf65ba"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 2165,
+              "favorable_positive": 1189,
+              "legacy_positive": 976,
+              "legacy_reference_group_rows": 769,
+              "predictors_sha256": "0af9b158f3e5fb44fa79305f7a6b65abd2e865904049d5cb699b813d39f53291",
+              "rows": 2165,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "a6f37960e057422211a8abbdc36e40aa19a47768e9b0b3da29502b8e1afca0bd"
+            },
+            "train": {
+              "changed_labels": 4327,
+              "favorable_positive": 2377,
+              "legacy_positive": 1950,
+              "legacy_reference_group_rows": 1446,
+              "predictors_sha256": "c709086d5d6200a9ceecc2b5c3f293b41779673f36094a0a559c2ef0835005d3",
+              "rows": 4327,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "60f1dcbcb79555fb67be7fe8c6a42ed56a7b2c43c6df25c52af3c5662b0f82b8"
+            },
+            "validation": {
+              "changed_labels": 722,
+              "favorable_positive": 397,
+              "legacy_positive": 325,
+              "legacy_reference_group_rows": 239,
+              "predictors_sha256": "6a40fda4015473cda52d7e274eef3c7b2892e5557bacf6d214471daa3543002c",
+              "rows": 722,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "2615b217541790f3ecbaf171ede3159fb126495939cafc654b9a9022615a4e35"
+            }
+          }
+        }
+      },
+      "positive_outcome": "no recorded two-year recidivism",
+      "raw_sha256": "4260210718767c7d040cc6ecd268179ff5d898b2039946cf0cb7dc051dc6da94",
+      "sources_sha256": {
+        "compas-scores-two-years.csv": "c451db85908b2f7fef1d83203bedf6b71ecda0d5af468d82ae62178f91d0cc7d"
+      },
+      "spec_sha256": "a9713aee3a47aecfd85c8a0451c908eaea738182c4adbf7557b768e12c9a9161"
+    },
+    "german": {
+      "cells": {
+        "42": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "d021aad052eca045845d84825204a6e8319125911ec0635f1b111238c1b3ba43",
+              "historical": "59942c007ef384236880456c18a2c8f6f2a66533d4f5eb26f7489a96c748f22e",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            },
+            "RF": {
+              "favorable_labels": "c214aa3cc06e9d533ec02478b25ce1076c056289281e7ce0ec71438ed514a5e5",
+              "historical": "d1c4fa4c5d14891a220da11a074b9758087ccb3e958201d66389752ec4fa3cad",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "47e6f3a6ccbb86ba2998909a688b523314a5c170fbe6f5d8843cfdcc75ea6c91",
+              "historical": "f9cc806a825d7638e7a97d0bc08312c1788ddf72b720e31182b7e068ee921b4f",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "44596c77383c5fbce3b36c202ce1d64456349e4f90c4eb3c444da376c50bb1a5",
+              "historical": "3c164ee77dbbf8865fc46a142715211d695066063f5a332db623f35bcd99243a",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            }
+          },
+          "favorable_partition_id": "1bff32445faf7ef75a46ab98fdbfc03b0b902f18207359676627d99151a0cfa3",
+          "historical_partition_id": "f2f4515bb39cc22dfd1086f58b9c3e5299c31ce71e835fa72abd96729187ee7e",
+          "partition_ordinals_sha256": {
+            "test": "0d3fbbdb52e3dbe5155ea53954e6739316330c12646c63d2c89293538850fa26",
+            "train": "3e79b4d21a4a80eb880a4c522abefa51096f6bb5a3cc2814f171ac43070289e4",
+            "validation": "689254b7b5bb494652ec46bf7d170e3dc7c11d5e619e2b068779deb619fa503a"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 300,
+              "favorable_positive": 210,
+              "legacy_positive": 90,
+              "legacy_reference_group_rows": 241,
+              "predictors_sha256": "0296649bbd4da249322c633d7e210d8938201d7bbe11ce68d7e53bac657d168b",
+              "rows": 300,
+              "rows_with_different_controlled_group": 7,
+              "scaled_predictors_sha256": "99ec797e1b4ab6439960f7ca12f66153f488efd532b60a1c34d72adf7b18014e"
+            },
+            "train": {
+              "changed_labels": 599,
+              "favorable_positive": 419,
+              "legacy_positive": 180,
+              "legacy_reference_group_rows": 518,
+              "predictors_sha256": "a341492a046ba998039e1c0142e162ca0d00e9aa3830d8b0022aef2ac77c637c",
+              "rows": 599,
+              "rows_with_different_controlled_group": 26,
+              "scaled_predictors_sha256": "5b04d295f73f5c86de715d60b1cb389de3912acdc186ab76cbbcca3e2aa326e7"
+            },
+            "validation": {
+              "changed_labels": 101,
+              "favorable_positive": 71,
+              "legacy_positive": 30,
+              "legacy_reference_group_rows": 92,
+              "predictors_sha256": "9c5701a27a1be4cc678dd3b56e6b6c91ce13dbfae3ceefbf9ff79d26da627b3d",
+              "rows": 101,
+              "rows_with_different_controlled_group": 8,
+              "scaled_predictors_sha256": "324d047eea413d6870f85218b4de0a72f25c9405ee9f759895c087212f7b964c"
+            }
+          }
+        },
+        "43": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "b1837b526e5b1d5c6426365068ee37d80681d5ef9139784420cf466f975d1584",
+              "historical": "af9bd5d245ccb985f6372a2427ae366295460d5e71f41fd4cfde347cf7053921",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 43
+              }
+            },
+            "RF": {
+              "favorable_labels": "27f920400a7ab361a741f460a63fb2c51a578507a1c76a3018a89595f2676e87",
+              "historical": "9dd9f7c57cea1048a00e6d6ffb8729f450f3c2d085d4b7859c40fd6a35bf4230",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 43
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "153186b2212a8c2a4455770be197c626712bf18cb779cc572aba7f435ef22eee",
+              "historical": "e30d051e139a4a2f50034b184159d4cd950180c3cb2d49d7cf863d60beb6efb1",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "10a59376c6bc8fded62d8196b0234881e09a2744e772a5a452eff20dc7757756",
+              "historical": "56abfc7109b2b3d332ab208a11f7de068b3e0530058cbdf012e0d2512d4981f8",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 43
+              }
+            }
+          },
+          "favorable_partition_id": "1b15e901264cd2b6e1503fc09a65362f6ddf9fef3f78efadb6fde44a1ff0e1a6",
+          "historical_partition_id": "dd7a13b28520e57c3c08ebb75edca5778a9caa6ec7b6d4fc989afd57cd35e144",
+          "partition_ordinals_sha256": {
+            "test": "5744513f9ffc2c9440d11070e04a608c4c32dbc5bdb61711953c67e39305ee62",
+            "train": "2ce29e497ed1edc25c0edc6601b3b20439aa372c979324605f786f074fa654fb",
+            "validation": "0cf2e992e3e11fec4c68b7e8e52290058efd1ed00d846be621ffe4c57ee0d5ee"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 300,
+              "favorable_positive": 210,
+              "legacy_positive": 90,
+              "legacy_reference_group_rows": 251,
+              "predictors_sha256": "710863199135e99508caca656dc407765b6cdd03c5f1bf20963bcb7692bae7a6",
+              "rows": 300,
+              "rows_with_different_controlled_group": 12,
+              "scaled_predictors_sha256": "33ae0d2c3718bbe80acc1c0346a7c991fbb50eef99b10b0172c1b14e322a5ab3"
+            },
+            "train": {
+              "changed_labels": 599,
+              "favorable_positive": 419,
+              "legacy_positive": 180,
+              "legacy_reference_group_rows": 512,
+              "predictors_sha256": "fb2e036037f73beb241292632dee6b406cb646b5a975852d3557b09b6fafaebf",
+              "rows": 599,
+              "rows_with_different_controlled_group": 25,
+              "scaled_predictors_sha256": "08c797e1f771f7a4c88694667e28991697693f23369bfbba47068133dc93c955"
+            },
+            "validation": {
+              "changed_labels": 101,
+              "favorable_positive": 71,
+              "legacy_positive": 30,
+              "legacy_reference_group_rows": 88,
+              "predictors_sha256": "9f8c2ba94e9686c9241dcc8ac818e0f8248e9af4ae2f73df72fdf76041eb43ac",
+              "rows": 101,
+              "rows_with_different_controlled_group": 4,
+              "scaled_predictors_sha256": "6db4e8bd5fee0ca9668dcb401e656dadb4a428d8e7ff329579f0ac4d5bfa3d32"
+            }
+          }
+        },
+        "44": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "7782f3fe39c6989661854894e57dbe6a4cf02b58a61ed4b5daec4194e91af685",
+              "historical": "0d088affb2735328a4f933cfcc6418fcf88038be7b1c41ecca45695186008db1",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 44
+              }
+            },
+            "RF": {
+              "favorable_labels": "d912789c0948cf8e29bb58098d52ce7118800ae471f635995b74a407c824740b",
+              "historical": "33eeb5da231598122b2254ae06bcadb1fd4b7cd23d4297c549a39f2d01717f42",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 44
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "e39fd656ccb484da7a2e0a1524b63d5f4a8da0a1ef5baa4ec0f24479c5b16449",
+              "historical": "1d7bccfc680959ab0bb10beca3d124eddf79964f91c5b018d49412e87e4d73e7",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "67222cafb0d588914fc625211b872e95b6cf961f8b3cfdb5cfbaa546f01c38ea",
+              "historical": "997063f8ed60d3555b10e9238280f1f1ea7a14f831088fb6c49a8ea728613103",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 44
+              }
+            }
+          },
+          "favorable_partition_id": "8d8a4138191838d8630c3a613cc8bd3b7b3b27efa05721c0e245de6f2ad7c18d",
+          "historical_partition_id": "e9f05b002e644e2fed54d3ee0a5c59a25fc386aa1fefdf048ba82adab0876153",
+          "partition_ordinals_sha256": {
+            "test": "7523cd20ee4ea01ec3f670d376432094ecef1eff9a9d6fa233e1ff26cc7dc01e",
+            "train": "940be6407780da8f8228e7a80b682ac7a6bb13dbf68505a38c2fa8b2b0580b59",
+            "validation": "7ec1596dee56639ab99adcd2dcf261ad75dbfa311396b516767f270776c1544b"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 300,
+              "favorable_positive": 210,
+              "legacy_positive": 90,
+              "legacy_reference_group_rows": 252,
+              "predictors_sha256": "42fc54faa8bef67c7b4aa7ed6f3df74e2e197fb8768f565bfd97261f822319da",
+              "rows": 300,
+              "rows_with_different_controlled_group": 16,
+              "scaled_predictors_sha256": "732fd095d903620b56e26f70c64929940dbfe726478884b2f745b66776c276b7"
+            },
+            "train": {
+              "changed_labels": 599,
+              "favorable_positive": 419,
+              "legacy_positive": 180,
+              "legacy_reference_group_rows": 518,
+              "predictors_sha256": "2b8104d8ab031cbfe32292c9a79b2673626ef548fd8e868ccf35c514459372f0",
+              "rows": 599,
+              "rows_with_different_controlled_group": 21,
+              "scaled_predictors_sha256": "912d247e4085d32986adf24a8b31cc002f5b02c891aed26f10da3a42969baba7"
+            },
+            "validation": {
+              "changed_labels": 101,
+              "favorable_positive": 71,
+              "legacy_positive": 30,
+              "legacy_reference_group_rows": 81,
+              "predictors_sha256": "28b8a952c554f80b3f3510ad8224b0cf6401f15c4cf589d16782f5e1a91b295a",
+              "rows": 101,
+              "rows_with_different_controlled_group": 4,
+              "scaled_predictors_sha256": "374136ae7d6e1882714e704c472fb481892c0b09006c41b31b8beee012df4ba3"
+            }
+          }
+        },
+        "45": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "d4856b841223058eee82f9418bc380b2de32b5de0905dd5dc3ec33854c62aa3b",
+              "historical": "433c1ced4cfbc4ef657f31dff698c24fd2e45a5cf764f8fa8d78ddf77166d850",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 45
+              }
+            },
+            "RF": {
+              "favorable_labels": "ca495510ecf2b4251140e090cb4aefc35943abc710c2d384856ed6100091f051",
+              "historical": "f399a71cc0a1748f2e6d4048dbfccf5144ddf60e177b94a8f639c3a005f2774a",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 45
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "30f9e1d629f88471e4607e920e6d4edddc264f26212e502082017ce1c38a7a9d",
+              "historical": "580d652caf018b68a57d506a3c070391d63ced04e22d00d14a0f32034b189108",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "9312960f28214f1947b725aa361454f1bf3e0bac047d93f0044e0a2ceed02582",
+              "historical": "ae7692204049ef0f208f4deabd8cbb4c791ab3dacc58489707805566ae573e34",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 45
+              }
+            }
+          },
+          "favorable_partition_id": "44fe739b75b3b97d182c3f20cfa355b63970be1cc437367501054391a77bfac6",
+          "historical_partition_id": "3ea8f54c9c9140fa7c32239d0391dc0eb2fcffa659c2d01081f87a4b7d34d0c0",
+          "partition_ordinals_sha256": {
+            "test": "dc4400bac1c44cd5101ac8c4af66296cb96f7fa70ab3afef406d7abc76757124",
+            "train": "0c88fedd9111f24148bed0898386cf3fcfed2ec7f8f895796c74f089d08de399",
+            "validation": "7b1910550ba48601d25cb90de07bf3a4c372af1a9bb6e68b526554bfe33aa266"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 300,
+              "favorable_positive": 210,
+              "legacy_positive": 90,
+              "legacy_reference_group_rows": 263,
+              "predictors_sha256": "64f4d543319a86da4e7f3f7f48a2a6db8fc598b79728d9767a86be2fdefc767b",
+              "rows": 300,
+              "rows_with_different_controlled_group": 14,
+              "scaled_predictors_sha256": "1b6d3867d9201dfdc2f739bd9e29da476563320238620748160ce104e74ee159"
+            },
+            "train": {
+              "changed_labels": 599,
+              "favorable_positive": 419,
+              "legacy_positive": 180,
+              "legacy_reference_group_rows": 503,
+              "predictors_sha256": "67486ba2a28dc334abd84077abb769cb25c6ea61f5897838e1d6fea5916b0938",
+              "rows": 599,
+              "rows_with_different_controlled_group": 24,
+              "scaled_predictors_sha256": "6d19b32c1ede7460f0867f10a60fd8ad43375e994356a3cab5e84211f5ab15f6"
+            },
+            "validation": {
+              "changed_labels": 101,
+              "favorable_positive": 71,
+              "legacy_positive": 30,
+              "legacy_reference_group_rows": 85,
+              "predictors_sha256": "3d8d2cd3bd40463897d004e6c7c4e634359cb5237b35af179eed2b4681b6f266",
+              "rows": 101,
+              "rows_with_different_controlled_group": 3,
+              "scaled_predictors_sha256": "8c68fcbbbc2c98d106582d3e626e421f3e39c095b021f365bf3aa0a6f44e0136"
+            }
+          }
+        },
+        "46": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "15fc5b29def0abeb9638128ddf0258a5feffaa877070a92a78f90589b0fe26b4",
+              "historical": "3111ffb998378b11b6e831ff45dc0ed8386ba6f48df588059e913bc46e021fef",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 46
+              }
+            },
+            "RF": {
+              "favorable_labels": "00c04f9d63dfc3ca05c40326f12309380dbe815c7809e73725d0818ad4d2f354",
+              "historical": "5f7f2ae12d07f233cde4019f3bcc54853e26e1e0a573a535dbfbf11d0d1ebb52",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 46
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "05636ca03eb6598aadabbcdfcacf0c44dc1913e903497edb06577b9409f93b08",
+              "historical": "bf7486418fdd4037edc6f7a00360e108f8468d68de2cea91e7f0998f186dcaea",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "63b8e366b0b0d37fae5f71ce8af3f206304a2da293d89ffe8d6adc99c065eddb",
+              "historical": "9e8caf75035a2674babd2cde56cc7a717a2f3d49fae3c672f200ce17a017e57a",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 46
+              }
+            }
+          },
+          "favorable_partition_id": "0825ec2152a842ba50455e3dfcaae9f04a4efcb788b840d5b3f6093b66a2306d",
+          "historical_partition_id": "baa6070aa472e8574d90690db62a5ab3672498e89a0e156f0dcdc2ea8780ae34",
+          "partition_ordinals_sha256": {
+            "test": "de1e27c59048018c328a79b3ce98b41025e9215746c206dfe8263f1e1fd47d9d",
+            "train": "d661416f56d953daf89225af128ab697fd62351914d86555a17d5e51bd717ce0",
+            "validation": "f0caec19dfebbcc8c57323b43553ebe97f8dbee4ac63433193049802801bc3e2"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 300,
+              "favorable_positive": 210,
+              "legacy_positive": 90,
+              "legacy_reference_group_rows": 263,
+              "predictors_sha256": "d02e8a23f2ff30c102ac8a72edaff5a239f66c7cf8c07ca1f5691f27452e45e7",
+              "rows": 300,
+              "rows_with_different_controlled_group": 15,
+              "scaled_predictors_sha256": "3bbeda27c9f6d5eaba04048eab6314e1506743005af72010fc6a117ce526c3dd"
+            },
+            "train": {
+              "changed_labels": 599,
+              "favorable_positive": 419,
+              "legacy_positive": 180,
+              "legacy_reference_group_rows": 508,
+              "predictors_sha256": "b3c83fe5d9569bf57255fe0d060c6de4eb944970a47059bc191ee89f343b83a8",
+              "rows": 599,
+              "rows_with_different_controlled_group": 23,
+              "scaled_predictors_sha256": "df26637cc95d27e62f0917992115af78fd7ed30dc40fe4a0b7eef7421998fc38"
+            },
+            "validation": {
+              "changed_labels": 101,
+              "favorable_positive": 71,
+              "legacy_positive": 30,
+              "legacy_reference_group_rows": 80,
+              "predictors_sha256": "fbae071e57c303ec657d5f5cf883c98dbff7870cf49083a2272d6f5c04030878",
+              "rows": 101,
+              "rows_with_different_controlled_group": 3,
+              "scaled_predictors_sha256": "081a8d1468a661ecda6aa17d7db4bd06d8e1b6eba37498e3ee4d25ba4954d5be"
+            }
+          }
+        }
+      },
+      "positive_outcome": "good credit risk (UCI source class 1, local class 0)",
+      "raw_sha256": "d5b1da93d68c0c2690ba13c5e266b80b7a876fe29191947f7c08e8bec81acd5b",
+      "sources_sha256": {
+        "german.data": "b21f3d81db8071257d5ff1deaeba1fd4303b62712e6fcc9715c7a86202cb5871"
+      },
+      "spec_sha256": "c0d19868ea7f9b45b3864601901bb046835a296e3185ce7659a881e87846d751"
+    },
+    "taiwan": {
+      "cells": {
+        "42": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "6691bf6961172ed17cbbe6f77291af8f51a5312c9f0fd14ce674258a044f2756",
+              "historical": "a6fcab1f0ed08412452e60596bc8f62cac164dc4e64229d6dfb49101e7feba5b",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            },
+            "RF": {
+              "favorable_labels": "cc013c8027410ca63598d310fb826b92648b9a1fd270fe4d12768ea3e387f2d5",
+              "historical": "a7d1ca4758b0f21bd72cadc9fc3a9b04cc12730f7b8cc3bc85eb5476854f8a41",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "6dd623eaca63273210b63487569bc18df5b5b0673a7b2a326bb563406ad3910d",
+              "historical": "4b42ca7fdb1424170c1913a78a6330b4dec9d96e87977df540120482c6fcb888",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "7d201d1729a972c64b1d2910042336dd5b951bfa5770ff2311a3fce197851a9e",
+              "historical": "271fda552bea54a7e7b973583b465a1f10610a4c47d2171d1e2c5eb1a86bbe6a",
+              "seed_roles": {
+                "adb_training_seed": 42,
+                "prediction_seed": 42,
+                "split_seed": 42,
+                "training_seed": 42
+              }
+            }
+          },
+          "favorable_partition_id": "57d243fad8cd4a501ab4becdfaddc7dd7187ede747a4215c1d3eba726a5111a0",
+          "historical_partition_id": "39c493a35406e1df8d8d38dd29408a3381e8c207e646762fc7a759aa0529c2f5",
+          "partition_ordinals_sha256": {
+            "test": "4bedd413a2c3baa99604dbc203cbaa01b49f0844a77809b5f8de0171f8ea68e0",
+            "train": "7dc98d8445de70b3c44369088100b84d2822db9644800f503d3e5a7486833014",
+            "validation": "2001652f0a6cc3ace752f1adfc2feb8ebf192c5ed5886b277ca2344b55adef09"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 9000,
+              "favorable_positive": 7009,
+              "legacy_positive": 1991,
+              "legacy_reference_group_rows": 3563,
+              "predictors_sha256": "206fcbf904c91f262d13d3779ccbbedf903ae278a2e36b75a96a5afa13770491",
+              "rows": 9000,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "fb630ddf3236a1abf32913b11c19bff00655ac0b131433791229ac6d490d2b59"
+            },
+            "train": {
+              "changed_labels": 17999,
+              "favorable_positive": 14018,
+              "legacy_positive": 3981,
+              "legacy_reference_group_rows": 7150,
+              "predictors_sha256": "bcf62cd413d79375193ce7a791abbd800750809d4728db170ac7df1ea6ae6b6f",
+              "rows": 17999,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "edea0fdcc966a7230ea175fbbbcfc97ae64c29469cb0befc71264f622d732b24"
+            },
+            "validation": {
+              "changed_labels": 3001,
+              "favorable_positive": 2337,
+              "legacy_positive": 664,
+              "legacy_reference_group_rows": 1175,
+              "predictors_sha256": "6da6657e434a4fdd68e208b5938a8d2c17d670c6afaf8e048040de2abe802c85",
+              "rows": 3001,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "ea2ed3ce530bf3191a5b559cdb9d1f578c397c72f6e21a626e58c7988914ebc1"
+            }
+          }
+        },
+        "43": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "ade775bc75e315c7628b34a3a1c07bda45b30427fbcd93f2abc16edf98c1814b",
+              "historical": "fec3e8aae6f0cf03e05042f83ac66dcf4c7fb2d4a9bfef21ad07af040ff92156",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 43
+              }
+            },
+            "RF": {
+              "favorable_labels": "28499d604d20a2263e75580cc3a7c647c7efd5959b1b6e55867d57012f328687",
+              "historical": "fc86425eefe6088d95fa8ecc65b700ccfd4cbd30a0f7a480026446fe1d972a50",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 43
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "8cdbaf7dc23e1929c98a49a91c3975ac7ff5091af4b322c774c21f7578d1bb41",
+              "historical": "006e6ccd30642bccaf49a42a24a4d9ec31315b432aefa11af3c066de2dc2f962",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "dd07a445621f007b5a2efa280ba551ed3ef504d4006ced65a279d32a419945d4",
+              "historical": "6b5ab162b32dc87c3d7a1bab050366430b1b3eb281034d054720c36b48ed8246",
+              "seed_roles": {
+                "adb_training_seed": 43,
+                "prediction_seed": 43,
+                "split_seed": 43,
+                "training_seed": 43
+              }
+            }
+          },
+          "favorable_partition_id": "95239d093134c2fefba21c4441766a84e30024efb74708aea5b74aceb16f3d39",
+          "historical_partition_id": "d57063307fd3398079923770d91dc1a2677afac35b2b0e17157a999d8ec5d99f",
+          "partition_ordinals_sha256": {
+            "test": "e49a969d27dfab6b933b45806b016ab23cc2089773d6d4a0e87365760b745b41",
+            "train": "221bae994bfdbc71f23e9e57b15e4872566f8a9bafabeccd2670d0ac34bf2689",
+            "validation": "804fd236c450a493cb6424cd62ef6c6a3a14237e2292f0349973d1b0a9224049"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 9000,
+              "favorable_positive": 7009,
+              "legacy_positive": 1991,
+              "legacy_reference_group_rows": 3588,
+              "predictors_sha256": "be8bee9370969ee49b22e5d66bae77a9391bf6f0d945d66eac94d1476a4d84ba",
+              "rows": 9000,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "2b4831e37e5268206c82ebe78100b266b2c4ce8ea6eab932f1b94f7d05116f6c"
+            },
+            "train": {
+              "changed_labels": 17999,
+              "favorable_positive": 14018,
+              "legacy_positive": 3981,
+              "legacy_reference_group_rows": 7146,
+              "predictors_sha256": "58031a4f197dae2f04bed440e9403aca493936bfa3230f119925e7cd7317375a",
+              "rows": 17999,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "1ec3f1eb176354976516b9b66180754e573cdd784080f0d662c9188a9f6b7e42"
+            },
+            "validation": {
+              "changed_labels": 3001,
+              "favorable_positive": 2337,
+              "legacy_positive": 664,
+              "legacy_reference_group_rows": 1154,
+              "predictors_sha256": "356c8a9e913b543cb82f9e0f4f27221c0f69ea9f9a79f839769473d67c750e6a",
+              "rows": 3001,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "5fce0b2507d139b524ddf7003d5d309bb80c134799d972a1f7113a57d2a993eb"
+            }
+          }
+        },
+        "44": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "964ee60db5955db13cb62003a9779e80413001dc43b87de157af276f67889298",
+              "historical": "43fd1cff4853cd654cc29933d8f1283d1f28e2e426a8017c136a1460e1a044fe",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 44
+              }
+            },
+            "RF": {
+              "favorable_labels": "2f2cec1315b5360871116b87da5bc14fed411738178547fa0e76c6370c55f246",
+              "historical": "7e19646201f320fde74f93bf1b8b938be41f1c8541c50b027517441a8f81931b",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 44
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "095e7adc260c43a82194bdddf3e9756dee4477a381b1b82e907527292e2cc418",
+              "historical": "3653494e62787c7fdea42b6663b30981e61f5e72957f851fac525d11194accee",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "c4bc6ad94e66f73e5df18ed0f442f3016776db3a9f7723ba7dd667fd28aff499",
+              "historical": "6c090a59fc0f69b9d2d6520af0f14c66ca8968d2260e9ff2a6dcc8dc10fd7314",
+              "seed_roles": {
+                "adb_training_seed": 44,
+                "prediction_seed": 44,
+                "split_seed": 44,
+                "training_seed": 44
+              }
+            }
+          },
+          "favorable_partition_id": "dfb7802c8f311dd9fbc38f2a3b736695b04e569601d93b862526c7890f0601b7",
+          "historical_partition_id": "adea92fe1eea0c81a4134339b008e4766126f65a0defccafe0b03de5f6b08cc2",
+          "partition_ordinals_sha256": {
+            "test": "6bd2fb178f152a2c8e40731df0f2c5116743bc6f32963bb7cd07e4154db31b37",
+            "train": "ab68f4f75bd5d14fb594a7b581e1d57279bab0694cbb70c58d42d22f6aa41c8d",
+            "validation": "c64f8c7a616578bcb58f0813ac8326fc52f2434bccb979ad5756c0666c8d7375"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 9000,
+              "favorable_positive": 7009,
+              "legacy_positive": 1991,
+              "legacy_reference_group_rows": 3585,
+              "predictors_sha256": "91fa7f73e90d5dd9cc7750e5bdb90c3a68c046fb2fbce60685863988283f5c52",
+              "rows": 9000,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "dff90ea1916d1b5bd2df8b703124e9d5e13b59bd6a195d9ab9af9da3d8aa9845"
+            },
+            "train": {
+              "changed_labels": 17999,
+              "favorable_positive": 14018,
+              "legacy_positive": 3981,
+              "legacy_reference_group_rows": 7106,
+              "predictors_sha256": "e491d9420f269f300e25c749c4d32de27a4332237e4ad828385a4e6f251f79a2",
+              "rows": 17999,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "f78e3f78f84f2936bdd3c420f9a02aa76af39eb661dc03d49c9b108ef1ad4e90"
+            },
+            "validation": {
+              "changed_labels": 3001,
+              "favorable_positive": 2337,
+              "legacy_positive": 664,
+              "legacy_reference_group_rows": 1197,
+              "predictors_sha256": "90a8b24a80cfdc98df7be4542addadcbfc4bc44a929710060de3667587bb8199",
+              "rows": 3001,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "5057838f461c0961f8595eb45dd90550abf3ea6e6832b6d7ad45f51d1664fa0c"
+            }
+          }
+        },
+        "45": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "92bfcdc3185e577f578056470f1163cd303e7f695a431da52ab3ff833cf5eb17",
+              "historical": "88956a5d4380ee2614ed9be01ffb2accce7fdf98d13527d08640fc3d33d8672f",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 45
+              }
+            },
+            "RF": {
+              "favorable_labels": "608b83f3f55e0c59cdad78698b2054cda20558c3553c81087838c80ea2466270",
+              "historical": "daf2600bda950fa74e5d019cb0a8576436d2ca1fddf41a6abcd3265d3c3f01fd",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 45
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "402edc67c2c87002fad4bef2103c537d17aa2d6a6c9023f36ee652c839ffe918",
+              "historical": "f25ab62312a0f66cbd5c8646e0c86eb7b4d700ef98f1ace5f5d0d004f5d79a2e",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "a3c9bcd3df341c03aa14e3121e65aad45831e04b5993a021ed5971a86b292d92",
+              "historical": "bec986acced7e8c1f9e39a400efe238dba48d4f5c596fe02b8e590a07b93b140",
+              "seed_roles": {
+                "adb_training_seed": 45,
+                "prediction_seed": 45,
+                "split_seed": 45,
+                "training_seed": 45
+              }
+            }
+          },
+          "favorable_partition_id": "1941e39ebaddd56ad01fff6f7edaef16f478d5782281639b8b3863867c8d9255",
+          "historical_partition_id": "a4ef718d85eb5a57debef330d2872104545ea7fbf3f5f0784a4045016b047c31",
+          "partition_ordinals_sha256": {
+            "test": "50af94fe26e00ca5e4cbec22ef52e8ed6dffc3a71f1e5bdc622508c44708c4da",
+            "train": "c9cc1d2c93d7464604df85c569a13acb610f0ae2a3e43ebdfb460d359e6dc762",
+            "validation": "b285791e24c276a9f218f18ebcd359501fe57a28ef4311f6937c6cec60efb1ef"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 9000,
+              "favorable_positive": 7009,
+              "legacy_positive": 1991,
+              "legacy_reference_group_rows": 3540,
+              "predictors_sha256": "2560355176de419c95f5d0969bc9645a3e4f2bc79d25623c62bb3a800abf58c8",
+              "rows": 9000,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "72a36062e58b15ba32e647432150979594ddbff485075e9bf2c47f6a230e1ab7"
+            },
+            "train": {
+              "changed_labels": 17999,
+              "favorable_positive": 14018,
+              "legacy_positive": 3981,
+              "legacy_reference_group_rows": 7113,
+              "predictors_sha256": "9b4198ce86bb6a63230e8a591ad93f8743cd505c548b6ad0c3906d41aa374c63",
+              "rows": 17999,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "c9688505b6bf4b0e6f8ee0beaabcbc1576cde2533d9ad313f5399a333a8682bd"
+            },
+            "validation": {
+              "changed_labels": 3001,
+              "favorable_positive": 2337,
+              "legacy_positive": 664,
+              "legacy_reference_group_rows": 1235,
+              "predictors_sha256": "b225635ce8ab7df430a9034f3f258740272bde10dc38e4ff1360530a04323cb7",
+              "rows": 3001,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "d18af323c752b8eaed41d20f44a94c2b7b20997959bc812fdf4ad4e236c151db"
+            }
+          }
+        },
+        "46": {
+          "family_tasks": {
+            "LightGBM": {
+              "favorable_labels": "8e92926017dbd683f997be7b38e23519eb9a58a4169bd311751540067a344c42",
+              "historical": "9d44891e59461cb0421a4ed269f97a135bc0085b9bebc73e17891e3ab1c31c4d",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 46
+              }
+            },
+            "RF": {
+              "favorable_labels": "08c2af90577efbbcf10e77e5d46f79f8a2ef2e26c54ca7235a53188218e9b425",
+              "historical": "f3458d5f29c6ab3cd96079e9eb00d7bbf0b1fbd4605e55551a5468bd719bd483",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 46
+              }
+            },
+            "TabNet": {
+              "favorable_labels": "6c4485b36890e5919e7e7b487e34c217ee4642693f1548259d8285db06081734",
+              "historical": "a468b9fac7adec369cbc55468726b2b0ec5f95009dfa51ca720bdc8d354fef7f",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 42
+              }
+            },
+            "XGBoost": {
+              "favorable_labels": "5d50a9c45af0433c8a9a3954c9697d38c51d99faf52bb98b050740e0af5c21c7",
+              "historical": "d2c03cd97c6ea02f39853edc7d6f59272b584db21e8d88fcfc7e72a2ba062866",
+              "seed_roles": {
+                "adb_training_seed": 46,
+                "prediction_seed": 46,
+                "split_seed": 46,
+                "training_seed": 46
+              }
+            }
+          },
+          "favorable_partition_id": "3cd2e7fd68a48227bcf7f97c9913acde3e294f0dc2c042f30599a52e65e43d6a",
+          "historical_partition_id": "5043243fcd5876b1bc29060fd399c8a02607b60e068956bd0ba7cddc46576e24",
+          "partition_ordinals_sha256": {
+            "test": "b7223f144b29bda88056af316040db814bfe72a30f962c4a402f10ea446a573a",
+            "train": "5c9055b7460354e4b3d7c1e87e73702c23d7487a4adf470f76a3ab973c2a9314",
+            "validation": "f21ef0b4f9e99fbc91ae375a4507fc2463d76b7c6e6d352a9bb103a543c7c16a"
+          },
+          "partitions": {
+            "test": {
+              "changed_labels": 9000,
+              "favorable_positive": 7009,
+              "legacy_positive": 1991,
+              "legacy_reference_group_rows": 3548,
+              "predictors_sha256": "0c493f734c4ca2e112726e02d02c4d231ae76c82f29efebb00f50b73004b5029",
+              "rows": 9000,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "7987bbf912a302f96f78ddbc1ff65911b7fef78912b6be0ef4ce7b5e92a1ea3a"
+            },
+            "train": {
+              "changed_labels": 17999,
+              "favorable_positive": 14018,
+              "legacy_positive": 3981,
+              "legacy_reference_group_rows": 7173,
+              "predictors_sha256": "28da2f9b4f9d3a9b11fcd4967857b36914a8e68169c55ae016807477fad9d2c9",
+              "rows": 17999,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "160c4e6751fbf4aceaf7375d0c26f0f4f66b031f692913dec0c272d1b85c7cb6"
+            },
+            "validation": {
+              "changed_labels": 3001,
+              "favorable_positive": 2337,
+              "legacy_positive": 664,
+              "legacy_reference_group_rows": 1167,
+              "predictors_sha256": "9bb63a9832d67411c0089e6ea6027b54cfa1b40f628c73de7a532598e5e7338d",
+              "rows": 3001,
+              "rows_with_different_controlled_group": 0,
+              "scaled_predictors_sha256": "159741964388521e5406e0695108933095f1d39fcbcf2d3bde61c935d60ac653"
+            }
+          }
+        }
+      },
+      "positive_outcome": "no default next month",
+      "raw_sha256": "42b525962ffabf98e8b3298cc6d6652766dd7db26ad5221963284629979ddd57",
+      "sources_sha256": {
+        "taiwan-uci.csv": "45bcf4df62ff2e237a74eb155cabfb4bbbc171219a0637daef44fdad07503dd0"
+      },
+      "spec_sha256": "32e04e3134039512d2cb8d8eb8e11882b94f3a9bb2089c9365e3a3a88a887bc1"
+    }
+  },
+  "environment_id": "fa7fe2a6ed71f2d9873130128810a4dec63a5e073a79ecca2496b8faa6b23c51",
+  "kind": "track_l_favorable_label_preparation",
+  "manifest_id": "0b2a403dd197c243037a95715e35d2b2cd671bdc254fca455be4f06636b2f750",
+  "manifest_sha256": "c26db2024a4925ed2780a890931f6f5b1c61987a094d00657744d8ad956be293",
+  "predictor_fit_calls": 0,
+  "protocol_frozen": false,
+  "registry_family_pairs": 80,
+  "report_id": "ac68e86dd7816795c6c5f8425a4f26394f7ad8b8ed667ffe2d3055826889a502",
+  "rung_protocol_sha256": "9ec97d07ca2a80d47eb7d2993cee92de282ea47d88ab686e834fd3a5dc23ad10",
+  "schema_version": 1,
+  "source_files_sha256": {
+    "research/data.py": "0ee8a9440617705b691a8871d0e6271bb2f94edbb02be30f6d3364732813a2de",
+    "research/prepare_data.py": "239ff1047c68c619dc4f4172b9ca40f073892910995b912ea1449c522a844c2c",
+    "scripts/check_favorable_labels.py": "805c3ac963d559b9a1ce82d3ada288b656aed271a2e0ef23bd80f66be8e7f864",
+    "scripts/legacy_accounting.py": "9c74c543d1898b3a874a884d7bd8473ca4edd763cc1b1b6df8188dc539d45796",
+    "scripts/legacy_compatibility.py": "0deb76530fa09afd13daaa5090f1ac0c4ef09bd696366dfcbbfcef34dc15c516",
+    "scripts/legacy_favorable_labels.py": "9dceb1bea4236b26385f9ba21fb17038628ebebcbe800a3548eb8551d697f457",
+    "scripts/legacy_partition_accounting.py": "4134389d12856a825e235f22826fa8ed3dd9ceb724a9acb2decee738dcb0691f",
+    "scripts/legacy_rung_protocol.py": "52312b314692b5f4939a25ed03fca958be5d7a49104c2d661b3d040ee83ace0f",
+    "scripts/resource_monitor.py": "17c705e156cab2b260800e4850a014ae66b9e86673b6c968201f83b08bdfe5fd",
+    "scripts/run_measured_pilot.py": "617ad0e7d2ab5753ce84324f7313d6b49cc4d68e41cd7b3dd2193d084e6414ed"
+  }
+}

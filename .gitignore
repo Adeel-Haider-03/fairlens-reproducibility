@@ -1,0 +1,36 @@
+# Datasets are downloaded by research.prepare_data and never committed.
+data/sources/
+data/raw/*
+!data/raw/SHA256SUMS.txt
+data/prepared/*
+!data/prepared/campaign/
+data/prepared/campaign/*
+!data/prepared/campaign/manifest-0b2a403dd197c243.json
+
+# Private raw run outputs and local check folders.
+artifacts/
+rebuilt/
+environment/
+
+# Python and environment state.
+__pycache__/
+*.pyc
+.venvs/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local editor and operating-system files.
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+~$*
+
+# Internal freeze, working correspondence and locally generated method reports.
+/docs/phase2/analysis-snapshot-v1.1-2026-12-04.zip
+/docs/phase0/correspondence/
+/docs/phase1/full-recipes-*.json
+!/docs/phase1/full-recipes-61453c34ec464939.json
+!/docs/phase1/full-recipes-e68eb285569a3a1d.json
+*.bundle

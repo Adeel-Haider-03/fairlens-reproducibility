@@ -1,0 +1,45 @@
+{
+  "evidence": {
+    "analysis_plan": {
+      "path": "analysis_plan_2026-11-28.json",
+      "sha256": "ed844ae7e585155daf7a659083660d7bd009e8bc283366d1cfcc36686166d2be"
+    },
+    "cross_machine": {
+      "path": "cross_machine_2026-11-28.json",
+      "sha256": "d77b02b6ec245c765b62242fd406910548d3a30d9114152cc09d80e64caaac3f"
+    },
+    "full_recipes": {
+      "path": "../phase1/full-recipes-61453c34ec464939.json",
+      "sha256": "040aab58f313a4b64838a193af1a531470ebfd170a833d7d064c3ccec06bd397"
+    },
+    "legacy_accounting": {
+      "path": "legacy_accounting_2026-11-21.json",
+      "sha256": "62e4776796906bcd862d380f84edd90898302f80eb5212e2fd335f94a6ab6862"
+    },
+    "reference_environment": {
+      "path": "../phase1/environment-e73d630ffcd54022.json",
+      "sha256": "8aeeef8bf610fc48ef70c2288278f4e474537c961b7dfb14cbcfeb6932c653f6"
+    },
+    "runtime_memory_storage_pilot": {
+      "path": "bootstrap_2026-11-21/runtime_memory_storage_pilot.json",
+      "sha256": "d66392016645211c8e1f3c0dcf613a971aaff83922dfddd124ee4b763a2d9028"
+    },
+    "same_configuration_repeatability": {
+      "path": "four_dataset_repeatability_eg_contract_2026-11-20.json",
+      "sha256": "942e7720a1d846a9368aab6baf02c145a1038a201906e82a2a0fd6e0705e4acf"
+    },
+    "statistics_fixtures": {
+      "path": "bootstrap_2026-11-21/statistics_fixtures.json",
+      "sha256": "d7dd74b0c8ae0b80b494bdbacfcc1fcf5e6604c4a6c78b45155bcf5de2a010c9"
+    }
+  },
+  "freeze": {
+    "status": "not_frozen"
+  },
+  "note": "Cross-machine gate passed under D20 (single reference machine) and analysis plan v1.0 recorded. The independent student data review is open and blocks the protocol-v1 freeze.",
+  "previous_ledger": {
+    "path": "campaign-gates-after-legacy-accounting.json",
+    "sha256": "0f4b8763d9406ca2538c29db8c68e776eedd52d610043355cc1a7517c77d6fe3"
+  },
+  "schema_version": 1
+}

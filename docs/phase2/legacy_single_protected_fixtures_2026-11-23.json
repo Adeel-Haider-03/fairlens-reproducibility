@@ -1,0 +1,39 @@
+{
+  "end_to_end_fixture": "Synthetic RF and reweighted RF fits, standalone ADB fit and both predictions observed at the estimator, three raw CEO candidates and validation-only guard. Output provenance checked against saved arrays.",
+  "kind": "track_l_single_protected_fixture_checks",
+  "module_hashes": {
+    "test_check_favorable_labels": "c3dd740ce4c5c449725c611ddd4a1be77236eb420534f159a2ecc26943a00ccb",
+    "test_check_single_protected": "2a2b2d3874245e2bab46a36f22b95ded5787ddd8966222ce7a89791cf7c4d6d8",
+    "test_check_training_preprocessing": "95f2d39c8984bb92ba0b8b93f8025632716474487fed0550935e68400af4d418",
+    "test_legacy_accounting": "6afac802b239c438f0aba5761521ebb74f3e2189c08c936e5925a8503e8afe5e",
+    "test_legacy_balancing": "3cd545f1df9a2f9ab121e52fdebfff8ffd04a5e5ed5d6a46b8e293ee285b42e0",
+    "test_legacy_compatibility": "aa8f951901d9f435a8223f9b73894451dcaef6508cb85e68e1b8e8a648097737",
+    "test_legacy_favorable_audit": "b5247fafc232fe7e3eb5487c354a2b0739cda27256b81901b0289dab31412fbe",
+    "test_legacy_favorable_labels": "568a829b81a3e50e9e062921e0fef7f8b345a414d48dc1e695bc2a7d580100b3",
+    "test_legacy_favorable_pipeline": "1333c583511dbc293c8730930ba91d0e8754cb43f2aa2774e7bf9cd311b86a7f",
+    "test_legacy_partitions": "ecfb8f4e658c8eab556dcfe1ef15ba562da29a6720d04f61167bf08c66ff1a66",
+    "test_legacy_pilot_audit": "c75b3fef32a52b642d7a08802db7378516f8c86af38313d935469f2dc44251cf",
+    "test_legacy_rung_protocol": "018b2c60789c027e683001c767b966f86f55ffae004b3ca5af2668e7fbb331d5",
+    "test_legacy_single_protected": "a480add1adfbe0549bb8b0456cb7e82fce9d661ad00dc9c48909c4d9dec22b02",
+    "test_legacy_single_protected_pipeline": "4b633c2e7d5bbdccdfa66ee7494e20d3c5f30ca8ca1254e99d008f58cb80ab24",
+    "test_legacy_training_audit": "8a6749b5e4fe12a04e792f8143f2dfb1172bfbbbe2b224148809414638c170fb",
+    "test_legacy_training_pipeline": "1d54fdc0d84da1d928c6ffe20e68fe66a4ca4bf8d8c1a39c37ea28120446ba21",
+    "test_legacy_training_preprocessing": "03461931ecc3ba57112af7c0060dde76ca8492df09854c22f2095530657f7899",
+    "test_legacy_truthful_outputs": "155f27632708e1d2bcdeb38ff24b1163cdba751251eaef60787fa19748e10c5c",
+    "test_preprocessing": "e93ce1d886388853cdf2ab868c8cc3f1a2f8580e3ed1b7bb7e107876736301f8",
+    "test_registry": "1219ab06443a9124c9d2cad1608cedce69640d0a0bc16226fafaddc53a5f16ae",
+    "test_run_legacy_pilot": "1d51aacfe108dde94aba4234df829dd9b88d228366aacf61e4ef4ae3d4f354bf"
+  },
+  "preparation_evidence_sha256": "afb859de7b92f3aedd14ba55e725e7bc2abfff674249a6c73d336e2abf9c1268",
+  "report_id": "7ecdf73ec467334ea7ef5a1211aa31bcc8106a29de5109e3b46a06cb03e25be7",
+  "research_dataset_predictor_fits": 0,
+  "skipped": 0,
+  "source_sha256": {
+    "check_single_protected": "5dcac3034e249d0a27a1ea454db28af251df0c414cecc9f61e943202f4773537",
+    "legacy_single_protected": "facfea363c89901699174fd52484282495f74b51ee0781da8f787f4fdc5f2228",
+    "legacy_truthful_outputs": "acb97e066a09fa3b0538edda8f9f84b99466979a13cfd613ab94e57a1ebd6c96"
+  },
+  "tests_passed": 107,
+  "transcript": "artifacts/phase2-single-protected-fixtures/tests.txt",
+  "transcript_sha256": "abd076ae660113663baa387adf06aa81c175760bda92c2c9a04cce432e978c59"
+}

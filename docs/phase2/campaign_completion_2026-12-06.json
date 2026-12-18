@@ -1,0 +1,59 @@
+{
+  "kind": "controlled_campaign_completion",
+  "manifest_id": "0b2a403dd197c243037a95715e35d2b2cd671bdc254fca455be4f06636b2f750",
+  "receipt_directory": "artifacts/campaign",
+  "receipts": {
+    "total": 41,
+    "dataset_split_batches": 40,
+    "initial_german_s0_subset_stages": 72,
+    "overlap": "The initial 72 German s0 stage records also appear in the full German s0 receipt. Each stage counts once."
+  },
+  "timestamp_basis": "Final s9 batch receipt modification time in Asia/Karachi (PKT)",
+  "datasets": {
+    "german": {
+      "stages": 8117,
+      "success": 7388,
+      "numerical_failures": 321,
+      "blocked_by_numerical_failures": 408,
+      "final_receipt": "summary-a28e4a47e67e0b96.json",
+      "final_receipt_at": "2026-12-05T16:24:19.473441+05:00"
+    },
+    "compas": {
+      "stages": 8117,
+      "success": 8111,
+      "numerical_failures": 3,
+      "blocked_by_numerical_failures": 3,
+      "final_receipt": "summary-8c7aaab380e0f333.json",
+      "final_receipt_at": "2026-12-05T19:48:02.752175+05:00"
+    },
+    "taiwan": {
+      "stages": 8117,
+      "success": 8115,
+      "numerical_failures": 1,
+      "blocked_by_numerical_failures": 1,
+      "final_receipt": "summary-dda667aa135f3a4a.json",
+      "final_receipt_at": "2026-12-06T08:18:00.614461+05:00"
+    },
+    "adult": {
+      "stages": 8117,
+      "success": 8113,
+      "numerical_failures": 2,
+      "blocked_by_numerical_failures": 2,
+      "final_receipt": "summary-af78f7fc56e09a07.json",
+      "final_receipt_at": "2026-12-06T22:36:29.111753+05:00"
+    }
+  },
+  "overall": {
+    "stages": 32468,
+    "success": 31727,
+    "numerical_failures": 327,
+    "blocked_by_numerical_failures": 414
+  },
+  "verification": {
+    "command_from_repository_root": ".\\.venvs\\fairlens-reference\\Scripts\\python.exe -B -m scripts.check_campaign_progress",
+    "exit_code": 0,
+    "disposition": "CONTINUE. Every requested stage is accounted for.",
+    "checks": "Frozen manifest and ledger, summary checksums and coverage, attempt identities, status and configuration checksums, file inventories, and failure evidence including parent links.",
+    "large_payload_scope": "File inventories only for prediction and training payloads."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "active_training_workers_started_by_this_checkpoint": 0,
+  "archived_source_sha256": "363f8ff8e28d7c2be34c4f96c8f7b7db6ecf5ed6aae608ea3ed38f40e8cee60b",
+  "corrected_recipe_stages_verified": 37,
+  "corrected_regression_stages_verified": 31,
+  "current_gates_sha256": "0431942aaff4fc2f2935f942bfd6264988a5bc1777dfe5c5b2737ce70eaa51d8",
+  "current_manifest_id": "0b2a403dd197c243037a95715e35d2b2cd671bdc254fca455be4f06636b2f750",
+  "full_campaign_launched": false,
+  "notebook_sha256": "3e46a6744a11c251fbd4c08cf21874e5c5c1d5fc2190a642b41a2a10d4a9bc24",
+  "old_smoke_retrained": false,
+  "original_files_unchanged": 609,
+  "original_membership_verified": true,
+  "original_reference_files_unchanged": 337,
+  "pre_correction_pilot_stages_verified": 266,
+  "protocol_frozen": false,
+  "regression_report_sha256": "0ce194f6175a87ebea69c687d23816cefcbce17a28ca4584fc057ca13053af28",
+  "status": "passed"
+}

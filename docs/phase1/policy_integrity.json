@@ -1,0 +1,19 @@
+{
+  "verified_source_stages": 44,
+  "verified_derived_stages": 26,
+  "successes": 24,
+  "retained_failures": 2,
+  "policy_decisions_recomputed": 20,
+  "adaptive_candidate_fits": 6,
+  "legacy_candidates_with_invalid_raw_mixing_parameters": 5,
+  "base_model_fits": 0,
+  "checks": [
+    "checksums and source identities",
+    "exact validation-only decision replay",
+    "selected predictions copied unchanged",
+    "validation/test separation",
+    "validation-only fitting IDs",
+    "metrics recomputed from predictions",
+    "declared legacy clipping and numerical mode"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "evidence": {
+    "analysis_plan": {
+      "path": "analysis_plan_2026-12-04.json",
+      "sha256": "2cb78cdd8df63afdb9b7b67be129441ef539a5e9c3d688a4bdf4ff5d7455dd36"
+    },
+    "cross_machine": {
+      "path": "cross_machine_2026-12-04.json",
+      "sha256": "746d0dc51062c1aca0a2349d67f68e61aafe3ae5d04ce2b27b70b5de82e42c19"
+    },
+    "full_recipes": {
+      "path": "../phase1/full-recipes-61453c34ec464939.json",
+      "sha256": "040aab58f313a4b64838a193af1a531470ebfd170a833d7d064c3ccec06bd397"
+    },
+    "legacy_accounting": {
+      "path": "legacy_accounting_2026-11-21.json",
+      "sha256": "62e4776796906bcd862d380f84edd90898302f80eb5212e2fd335f94a6ab6862"
+    },
+    "reference_environment": {
+      "path": "../phase1/environment-e73d630ffcd54022.json",
+      "sha256": "8aeeef8bf610fc48ef70c2288278f4e474537c961b7dfb14cbcfeb6932c653f6"
+    },
+    "runtime_memory_storage_pilot": {
+      "path": "bootstrap_2026-11-21/runtime_memory_storage_pilot.json",
+      "sha256": "d66392016645211c8e1f3c0dcf613a971aaff83922dfddd124ee4b763a2d9028"
+    },
+    "same_configuration_repeatability": {
+      "path": "four_dataset_repeatability_eg_contract_2026-11-20.json",
+      "sha256": "942e7720a1d846a9368aab6baf02c145a1038a201906e82a2a0fd6e0705e4acf"
+    },
+    "statistics_fixtures": {
+      "path": "statistics_fixtures_2026-12-04.json",
+      "sha256": "5a16d5e99e63a3ffa6f623c817813e1e62d4c1bf41ac5eeac449e79c82b3d30c"
+    }
+  },
+  "freeze": {
+    "status": "not_frozen"
+  },
+  "note": "Pre-freeze v1.1 registration. Independent student review pending. 32,468 controlled nodes, with 600 historical nodes separately blocked.",
+  "previous_ledger": {
+    "path": "campaign-gates-after-analysis-plan.json",
+    "sha256": "3138fa79af79d3508df0690ff8342ebbae9a0a8e5c83ad128bd44277710cb1ac"
+  },
+  "schema_version": 1
+}

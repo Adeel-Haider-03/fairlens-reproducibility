@@ -1,0 +1,54 @@
+{
+  "accepted_evidence": [
+    "full_recipes",
+    "reference_environment",
+    "same_configuration_repeatability"
+  ],
+  "campaign_blocked": true,
+  "campaign_launched": false,
+  "checked_ledger": {
+    "path": "docs/phase2/campaign-gates-after-g.json",
+    "sha256": "d107964f277c92e9dc023ed20cac473ee6501946e2951cfb3fc42421ddf2c56a"
+  },
+  "checked_with": "research.campaign.gate_blockers",
+  "environment_id": "fa7fe2a6ed71f2d9873130128810a4dec63a5e073a79ecca2496b8faa6b23c51",
+  "fit_calls": 0,
+  "freeze": {
+    "status": "not_frozen"
+  },
+  "kind": "campaign_gate_admission_check",
+  "manifest": {
+    "path": "data/prepared/campaign/manifest-0b2a403dd197c243.json",
+    "sha256": "c26db2024a4925ed2780a890931f6f5b1c61987a094d00657744d8ad956be293"
+  },
+  "manifest_id": "0b2a403dd197c243037a95715e35d2b2cd671bdc254fca455be4f06636b2f750",
+  "mode": "campaign",
+  "previous_ledger": {
+    "path": "docs/phase2/campaign-gates-eg-contract.json",
+    "sha256": "0431942aaff4fc2f2935f942bfd6264988a5bc1777dfe5c5b2737ce70eaa51d8"
+  },
+  "registry_sha256": "04522601a1f438ab1d3db2c5acf0b8bb1511c3d66cf31ef7c17e604c45cb118d",
+  "remaining_blockers": [
+    "cross_machine: 'cross_machine'",
+    "runtime_memory_storage_pilot: 'runtime_memory_storage_pilot'",
+    "statistics_fixtures: 'statistics_fixtures'",
+    "independent_data_review: 'independent_data_review'",
+    "legacy_accounting: 'legacy_accounting'",
+    "analysis_plan: 'analysis_plan'",
+    "Protocol freeze is absent or not bound to this manifest and evidence"
+  ],
+  "repeatability_evidence": {
+    "path": "docs/phase2/four_dataset_repeatability_eg_contract_2026-11-20.json",
+    "sha256": "942e7720a1d846a9368aab6baf02c145a1038a201906e82a2a0fd6e0705e4acf"
+  },
+  "retained_failed_g_stages": 6,
+  "schema_version": 1,
+  "source_sha256": {
+    "research/campaign.py": "6afcf7a998c560c17c54c4f2cdc6ed7e5e04c12746345415e6023da5c800cc8f",
+    "research/environment.py": "622e961afdbd7ed19a8784450f773402ec01315d014661d48037311d48ec149f",
+    "scripts/verify_repeatability.py": "002c677e409f239bfd4abc951db4b9d85e722419b8540d50177d72760baea353"
+  },
+  "status": "verified",
+  "verified_g_groups": 244,
+  "verified_g_stages": 732
+}

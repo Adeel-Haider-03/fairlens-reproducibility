@@ -1,0 +1,39 @@
+{
+  "accepted_evidence": [
+    "full_recipes",
+    "reference_environment",
+    "runtime_memory_storage_pilot",
+    "same_configuration_repeatability",
+    "statistics_fixtures"
+  ],
+  "campaign_blocked": true,
+  "campaign_launched": false,
+  "checked_ledger": {
+    "path": "docs/phase2/campaign-gates-after-bootstrap.json",
+    "sha256": "ac0c12f77bc4683215ebdf6191b2e73424391f9badcfab207006d4bf9d0d0179"
+  },
+  "checked_with": "research.campaign.gate_blockers",
+  "environment_id": "fa7fe2a6ed71f2d9873130128810a4dec63a5e073a79ecca2496b8faa6b23c51",
+  "fit_calls": 0,
+  "freeze": {
+    "status": "not_frozen"
+  },
+  "kind": "campaign_gate_admission_check",
+  "manifest_id": "0b2a403dd197c243037a95715e35d2b2cd671bdc254fca455be4f06636b2f750",
+  "manifest_sha256": "c26db2024a4925ed2780a890931f6f5b1c61987a094d00657744d8ad956be293",
+  "masked_statistical_replay_verified": true,
+  "mode": "campaign",
+  "previous_ledger": {
+    "path": "campaign-gates-after-g.json",
+    "sha256": "d107964f277c92e9dc023ed20cac473ee6501946e2951cfb3fc42421ddf2c56a"
+  },
+  "registry_sha256": "04522601a1f438ab1d3db2c5acf0b8bb1511c3d66cf31ef7c17e604c45cb118d",
+  "remaining_blockers": [
+    "cross_machine: 'cross_machine'",
+    "independent_data_review: 'independent_data_review'",
+    "legacy_accounting: 'legacy_accounting'",
+    "analysis_plan: 'analysis_plan'",
+    "Protocol freeze is absent or not bound to this manifest and evidence"
+  ],
+  "schema_version": 1
+}

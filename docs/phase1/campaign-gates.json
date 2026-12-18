@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "freeze": {
+    "status": "not_frozen"
+  },
+  "evidence": {
+    "reference_environment": {
+      "path": "environment-e73d630ffcd54022.json",
+      "sha256": "8aeeef8bf610fc48ef70c2288278f4e474537c961b7dfb14cbcfeb6932c653f6"
+    },
+    "full_recipes": {
+      "path": "full-recipes-e68eb285569a3a1d.json",
+      "sha256": "37449155347a26901297f54027c78b1396a21c20d3bbe06c81f948e0bd4fbad8"
+    }
+  },
+  "note": "D8-D19 are approved. Protocol freeze, repeatability, cross-machine checks, measured pilot, independent review and analysis evidence remain separate gates."
+}

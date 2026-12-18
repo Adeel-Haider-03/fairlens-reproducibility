@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "dataset_id": "compas",
+  "protocol_status": "supervisor recommendations approved; protocol not frozen",
+  "raw_file": "compas_recidivism_dataset.csv",
+  "raw_sha256": "4260210718767c7d040cc6ecd268179ff5d898b2039946cf0cb7dc051dc6da94",
+  "expected_rows": 7214,
+  "expected_columns": [
+    "id",
+    "name",
+    "first",
+    "last",
+    "compas_screening_date",
+    "sex",
+    "dob",
+    "age",
+    "age_cat",
+    "race",
+    "juv_fel_count",
+    "decile_score",
+    "juv_misd_count",
+    "juv_other_count",
+    "priors_count",
+    "days_b_screening_arrest",
+    "c_jail_in",
+    "c_jail_out",
+    "c_case_number",
+    "c_offense_date",
+    "c_arrest_date",
+    "c_days_from_compas",
+    "c_charge_degree",
+    "c_charge_desc",
+    "is_recid",
+    "r_case_number",
+    "r_charge_degree",
+    "r_days_from_arrest",
+    "r_offense_date",
+    "r_charge_desc",
+    "r_jail_in",
+    "r_jail_out",
+    "violent_recid",
+    "is_violent_recid",
+    "vr_case_number",
+    "vr_charge_degree",
+    "vr_offense_date",
+    "vr_charge_desc",
+    "type_of_assessment",
+    "decile_score.1",
+    "score_text",
+    "screening_date",
+    "v_type_of_assessment",
+    "v_decile_score",
+    "v_score_text",
+    "v_screening_date",
+    "in_custody",
+    "out_custody",
+    "priors_count.1",
+    "start",
+    "end",
+    "event",
+    "two_year_recid"
+  ],
+  "cache_evidence": "backend/cache/0f48a5f4-2a21-4c44-918a-3cffe7e01468/results.json",
+  "feature_columns": [
+    "sex",
+    "age",
+    "age_cat",
+    "juv_fel_count",
+    "juv_misd_count",
+    "juv_other_count",
+    "priors_count",
+    "c_charge_degree"
+  ],
+  "numeric_features": [
+    "age",
+    "juv_fel_count",
+    "juv_misd_count",
+    "juv_other_count",
+    "priors_count"
+  ],
+  "categorical_features": [
+    "sex",
+    "age_cat",
+    "c_charge_degree"
+  ],
+  "target": {
+    "column": "two_year_recid",
+    "allowed_values": [
+      "0",
+      "1"
+    ],
+    "favorable_values": [
+      "0"
+    ],
+    "favorable_meaning": "no recorded two-year recidivism"
+  },
+  "protected": {
+    "column": "race",
+    "allowed_values": [
+      "Caucasian",
+      "African-American",
+      "Hispanic",
+      "Other",
+      "Native American",
+      "Asian"
+    ],
+    "reference_values": [
+      "Caucasian"
+    ],
+    "reference_meaning": "Caucasian"
+  },
+  "protected_source_columns": [
+    "race"
+  ],
+  "missing_tokens": [
+    "",
+    "?"
+  ],
+  "missing_label_or_group_policy": "drop with recorded sample IDs; never impute",
+  "unknown_label_or_group_policy": "fail explicitly",
+  "excluded_columns": [
+    "id",
+    "name",
+    "first",
+    "last",
+    "compas_screening_date",
+    "dob",
+    "decile_score",
+    "days_b_screening_arrest",
+    "c_jail_in",
+    "c_jail_out",
+    "c_case_number",
+    "c_offense_date",
+    "c_arrest_date",
+    "c_days_from_compas",
+    "c_charge_desc",
+    "is_recid",
+    "r_case_number",
+    "r_charge_degree",
+    "r_days_from_arrest",
+    "r_offense_date",
+    "r_charge_desc",
+    "r_jail_in",
+    "r_jail_out",
+    "violent_recid",
+    "is_violent_recid",
+    "vr_case_number",
+    "vr_charge_degree",
+    "vr_offense_date",
+    "vr_charge_desc",
+    "type_of_assessment",
+    "decile_score.1",
+    "score_text",
+    "screening_date",
+    "v_type_of_assessment",
+    "v_decile_score",
+    "v_score_text",
+    "v_screening_date",
+    "in_custody",
+    "out_custody",
+    "priors_count.1",
+    "start",
+    "end",
+    "event"
+  ],
+  "source_page": "https://github.com/propublica/compas-analysis",
+  "source_licence": "not stated in source repository; do not infer redistribution permission",
+  "source_files": [
+    {
+      "file": "compas-scores-two-years.csv",
+      "url": "https://raw.githubusercontent.com/propublica/compas-analysis/master/compas-scores-two-years.csv",
+      "sha256": "c451db85908b2f7fef1d83203bedf6b71ecda0d5af468d82ae62178f91d0cc7d"
+    }
+  ],
+  "entity_policy": "source id; unique in the verified file",
+  "exclusion_notes": [
+    "Preserve the 7,214-row FYP cohort; do not silently apply the 6,172-row ProPublica analysis filter.",
+    "Only eight cached assessment-time predictors are retained. Identifiers, outcome fields, dates, COMPAS scores and duplicates of priors_count are excluded."
+  ]
+}

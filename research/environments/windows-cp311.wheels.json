@@ -1,0 +1,380 @@
+{
+  "machine": "AMD64",
+  "packages": {
+    "absl-py": "2.4.0",
+    "aif360": "0.6.1",
+    "astunparse": "1.6.3",
+    "certifi": "2026.2.25",
+    "cffi": "2.0.0",
+    "charset-normalizer": "3.4.5",
+    "colorama": "0.4.6",
+    "contourpy": "1.3.3",
+    "cryptography": "46.0.5",
+    "cycler": "0.12.1",
+    "fairlearn": "0.14.0",
+    "filelock": "3.25.0",
+    "flatbuffers": "25.12.19",
+    "fonttools": "4.61.1",
+    "fsspec": "2026.2.0",
+    "gast": "0.7.0",
+    "google-auth": "2.49.0",
+    "google-auth-oauthlib": "1.3.0",
+    "google-pasta": "0.2.0",
+    "grpcio": "1.78.0",
+    "h5py": "3.16.0",
+    "idna": "3.11",
+    "jinja2": "3.1.6",
+    "joblib": "1.5.3",
+    "keras": "2.15.0",
+    "kiwisolver": "1.4.9",
+    "libclang": "18.1.1",
+    "lightgbm": "4.6.0",
+    "markdown": "3.10.2",
+    "markupsafe": "3.0.3",
+    "matplotlib": "3.10.8",
+    "ml-dtypes": "0.3.2",
+    "mpmath": "1.3.0",
+    "narwhals": "2.23.0",
+    "networkx": "3.6.1",
+    "numpy": "1.26.4",
+    "oauthlib": "3.3.1",
+    "opt-einsum": "3.4.0",
+    "packaging": "26.0",
+    "pandas": "3.0.1",
+    "pillow": "12.1.1",
+    "pip": "22.3",
+    "protobuf": "4.25.8",
+    "pyasn1": "0.6.2",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.0",
+    "pyparsing": "3.3.2",
+    "python-dateutil": "2.9.0.post0",
+    "pytorch-tabnet": "4.1.0",
+    "requests": "2.32.5",
+    "requests-oauthlib": "2.0.0",
+    "rsa": "4.9.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "setuptools": "65.5.0",
+    "six": "1.17.0",
+    "sympy": "1.14.0",
+    "tensorboard": "2.15.2",
+    "tensorboard-data-server": "0.7.2",
+    "tensorflow": "2.15.1",
+    "tensorflow-estimator": "2.15.0",
+    "tensorflow-intel": "2.15.1",
+    "tensorflow-io-gcs-filesystem": "0.31.0",
+    "termcolor": "3.3.0",
+    "threadpoolctl": "3.6.0",
+    "torch": "2.10.0",
+    "tqdm": "4.67.3",
+    "typing-extensions": "4.15.0",
+    "tzdata": "2025.3",
+    "urllib3": "2.6.3",
+    "werkzeug": "3.1.6",
+    "wheel": "0.46.3",
+    "wrapt": "1.14.2",
+    "xgboost": "3.2.0"
+  },
+  "python": "3.11.0",
+  "schema_version": 1,
+  "system": "Windows",
+  "wheels": {
+    "absl-py": {
+      "filename": "absl_py-2.4.0-py3-none-any.whl",
+      "sha256": "88476fd881ca8aab94ffa78b7b6c632a782ab3ba1cd19c9bd423abc4fb4cd28d"
+    },
+    "aif360": {
+      "filename": "aif360-0.6.1-py3-none-any.whl",
+      "sha256": "2bae0f7ba95c4902f551df33c7603c3be0319442a96b35ad99199a7d62093217"
+    },
+    "astunparse": {
+      "filename": "astunparse-1.6.3-py2.py3-none-any.whl",
+      "sha256": "c2652417f2c8b5bb325c885ae329bdf3f86424075c4fd1a128674bc6fba4b8e8"
+    },
+    "certifi": {
+      "filename": "certifi-2026.2.25-py3-none-any.whl",
+      "sha256": "027692e4402ad994f1c42e52a4997a9763c646b73e4096e4d5d6db8af1d6f0fa"
+    },
+    "cffi": {
+      "filename": "cffi-2.0.0-cp311-cp311-win_amd64.whl",
+      "sha256": "66f011380d0e49ed280c789fbd08ff0d40968ee7b665575489afa95c98196ab5"
+    },
+    "charset-normalizer": {
+      "filename": "charset_normalizer-3.4.5-cp311-cp311-win_amd64.whl",
+      "sha256": "f8102ae93c0bc863b1d41ea0f4499c20a83229f52ed870850892df555187154a"
+    },
+    "colorama": {
+      "filename": "colorama-0.4.6-py2.py3-none-any.whl",
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+    },
+    "contourpy": {
+      "filename": "contourpy-1.3.3-cp311-cp311-win_amd64.whl",
+      "sha256": "3519428f6be58431c56581f1694ba8e50626f2dd550af225f82fb5f5814d2a42"
+    },
+    "cryptography": {
+      "filename": "cryptography-46.0.5-cp311-abi3-win_amd64.whl",
+      "sha256": "38946c54b16c885c72c4f59846be9743d699eee2b69b6988e0a00a01f46a61a4"
+    },
+    "cycler": {
+      "filename": "cycler-0.12.1-py3-none-any.whl",
+      "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30"
+    },
+    "fairlearn": {
+      "filename": "fairlearn-0.14.0-py3-none-any.whl",
+      "sha256": "2ffe37b71f5b6a8e140b5db75a7990da64fd04b46e7acfc81654f92497ed2ece"
+    },
+    "filelock": {
+      "filename": "filelock-3.25.0-py3-none-any.whl",
+      "sha256": "5ccf8069f7948f494968fc0713c10e5c182a9c9d9eef3a636307a20c2490f047"
+    },
+    "flatbuffers": {
+      "filename": "flatbuffers-25.12.19-py2.py3-none-any.whl",
+      "sha256": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4"
+    },
+    "fonttools": {
+      "filename": "fonttools-4.61.1-cp311-cp311-win_amd64.whl",
+      "sha256": "fe2efccb324948a11dd09d22136fe2ac8a97d6c1347cf0b58a911dcd529f66b7"
+    },
+    "fsspec": {
+      "filename": "fsspec-2026.2.0-py3-none-any.whl",
+      "sha256": "98de475b5cb3bd66bedd5c4679e87b4fdfe1a3bf4d707b151b3c07e58c9a2437"
+    },
+    "gast": {
+      "filename": "gast-0.7.0-py3-none-any.whl",
+      "sha256": "99cbf1365633a74099f69c59bd650476b96baa5ef196fec88032b00b31ba36f7"
+    },
+    "google-auth": {
+      "filename": "google_auth-2.49.0-py3-none-any.whl",
+      "sha256": "f893ef7307f19cf53700b7e2f61b5a6affe3aa0edf9943b13788920ab92d8d87"
+    },
+    "google-auth-oauthlib": {
+      "filename": "google_auth_oauthlib-1.3.0-py3-none-any.whl",
+      "sha256": "386b3fb85cf4a5b819c6ad23e3128d975216b4cac76324de1d90b128aaf38f29"
+    },
+    "google-pasta": {
+      "filename": "google_pasta-0.2.0-py3-none-any.whl",
+      "sha256": "b32482794a366b5366a32c92a9a9201b107821889935a02b3e51f6b432ea84ed"
+    },
+    "grpcio": {
+      "filename": "grpcio-1.78.0-cp311-cp311-win_amd64.whl",
+      "sha256": "1afa62af6e23f88629f2b29ec9e52ec7c65a7176c1e0a83292b93c76ca882558"
+    },
+    "h5py": {
+      "filename": "h5py-3.16.0-cp311-cp311-win_amd64.whl",
+      "sha256": "17d1f1630f92ad74494a9a7392ab25982ce2b469fc62da6074c0ce48366a2999"
+    },
+    "idna": {
+      "filename": "idna-3.11-py3-none-any.whl",
+      "sha256": "771a87f49d9defaf64091e6e6fe9c18d4833f140bd19464795bc32d966ca37ea"
+    },
+    "jinja2": {
+      "filename": "jinja2-3.1.6-py3-none-any.whl",
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+    },
+    "joblib": {
+      "filename": "joblib-1.5.3-py3-none-any.whl",
+      "sha256": "5fc3c5039fc5ca8c0276333a188bbd59d6b7ab37fe6632daa76bc7f9ec18e713"
+    },
+    "keras": {
+      "filename": "keras-2.15.0-py3-none-any.whl",
+      "sha256": "2dcc6d2e30cf9c951064b63c1f4c404b966c59caf09e01f3549138ec8ee0dd1f"
+    },
+    "kiwisolver": {
+      "filename": "kiwisolver-1.4.9-cp311-cp311-win_amd64.whl",
+      "sha256": "be6a04e6c79819c9a8c2373317d19a96048e5a3f90bec587787e86a1153883c2"
+    },
+    "libclang": {
+      "filename": "libclang-18.1.1-py2.py3-none-win_amd64.whl",
+      "sha256": "4dd2d3b82fab35e2bf9ca717d7b63ac990a3519c7e312f19fa8e86dcc712f7fb"
+    },
+    "lightgbm": {
+      "filename": "lightgbm-4.6.0-py3-none-win_amd64.whl",
+      "sha256": "37089ee95664b6550a7189d887dbf098e3eadab03537e411f52c63c121e3ba4b"
+    },
+    "markdown": {
+      "filename": "markdown-3.10.2-py3-none-any.whl",
+      "sha256": "e91464b71ae3ee7afd3017d9f358ef0baf158fd9a298db92f1d4761133824c36"
+    },
+    "markupsafe": {
+      "filename": "markupsafe-3.0.3-cp311-cp311-win_amd64.whl",
+      "sha256": "de8a88e63464af587c950061a5e6a67d3632e36df62b986892331d4620a35c01"
+    },
+    "matplotlib": {
+      "filename": "matplotlib-3.10.8-cp311-cp311-win_amd64.whl",
+      "sha256": "18821ace09c763ec93aef5eeff087ee493a24051936d7b9ebcad9662f66501f9"
+    },
+    "ml-dtypes": {
+      "filename": "ml_dtypes-0.3.2-cp311-cp311-win_amd64.whl",
+      "sha256": "6604877d567a29bfe7cc02969ae0f2425260e5335505cf5e7fefc3e5465f5655"
+    },
+    "mpmath": {
+      "filename": "mpmath-1.3.0-py3-none-any.whl",
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c"
+    },
+    "narwhals": {
+      "filename": "narwhals-2.23.0-py3-none-any.whl",
+      "sha256": "769e7b9ab102c93d8fa019f6b4cd1a657909b04a20bf6210e5a35aae06814ae9"
+    },
+    "networkx": {
+      "filename": "networkx-3.6.1-py3-none-any.whl",
+      "sha256": "d47fbf302e7d9cbbb9e2555a0d267983d2aa476bac30e90dfbe5669bd57f3762"
+    },
+    "numpy": {
+      "filename": "numpy-1.26.4-cp311-cp311-win_amd64.whl",
+      "sha256": "cd25bcecc4974d09257ffcd1f098ee778f7834c3ad767fe5db785be9a4aa9cb2"
+    },
+    "oauthlib": {
+      "filename": "oauthlib-3.3.1-py3-none-any.whl",
+      "sha256": "88119c938d2b8fb88561af5f6ee0eec8cc8d552b7bb1f712743136eb7523b7a1"
+    },
+    "opt-einsum": {
+      "filename": "opt_einsum-3.4.0-py3-none-any.whl",
+      "sha256": "69bb92469f86a1565195ece4ac0323943e83477171b91d24c35afe028a90d7cd"
+    },
+    "packaging": {
+      "filename": "packaging-26.0-py3-none-any.whl",
+      "sha256": "b36f1fef9334a5588b4166f8bcd26a14e521f2b55e6b9de3aaa80d3ff7a37529"
+    },
+    "pandas": {
+      "filename": "pandas-3.0.1-cp311-cp311-win_amd64.whl",
+      "sha256": "84f0904a69e7365f79a0c77d3cdfccbfb05bf87847e3a51a41e1426b0edb9c79"
+    },
+    "pillow": {
+      "filename": "pillow-12.1.1-cp311-cp311-win_amd64.whl",
+      "sha256": "fbfa2a7c10cc2623f412753cddf391c7f971c52ca40a3f65dc5039b2939e8563"
+    },
+    "pip": {
+      "filename": "pip-22.3-py3-none-any.whl",
+      "sha256": "1daab4b8d3b97d1d763caeb01a4640a2250a0ea899e257b1e44b9eded91e15ab"
+    },
+    "protobuf": {
+      "filename": "protobuf-4.25.8-cp310-abi3-win_amd64.whl",
+      "sha256": "bd551eb1fe1d7e92c1af1d75bdfa572eff1ab0e5bf1736716814cdccdb2360f9"
+    },
+    "pyasn1": {
+      "filename": "pyasn1-0.6.2-py3-none-any.whl",
+      "sha256": "1eb26d860996a18e9b6ed05e7aae0e9fc21619fcee6af91cca9bad4fbea224bf"
+    },
+    "pyasn1-modules": {
+      "filename": "pyasn1_modules-0.4.2-py3-none-any.whl",
+      "sha256": "29253a9207ce32b64c3ac6600edc75368f98473906e8fd1043bd6b5b1de2c14a"
+    },
+    "pycparser": {
+      "filename": "pycparser-3.0-py3-none-any.whl",
+      "sha256": "b727414169a36b7d524c1c3e31839a521725078d7b2ff038656844266160a992"
+    },
+    "pyparsing": {
+      "filename": "pyparsing-3.3.2-py3-none-any.whl",
+      "sha256": "850ba148bd908d7e2411587e247a1e4f0327839c40e2e5e6d05a007ecc69911d"
+    },
+    "python-dateutil": {
+      "filename": "python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427"
+    },
+    "pytorch-tabnet": {
+      "filename": "pytorch_tabnet-4.1.0-py3-none-any.whl",
+      "sha256": "70e8c9803f68f7cb26930d4cdb88857d1d98c745e0daf99d0f870fc70698515f"
+    },
+    "requests": {
+      "filename": "requests-2.32.5-py3-none-any.whl",
+      "sha256": "2462f94637a34fd532264295e186976db0f5d453d1cdd31473c85a6a161affb6"
+    },
+    "requests-oauthlib": {
+      "filename": "requests_oauthlib-2.0.0-py2.py3-none-any.whl",
+      "sha256": "7dd8a5c40426b779b0868c404bdef9768deccf22749cde15852df527e6269b36"
+    },
+    "rsa": {
+      "filename": "rsa-4.9.1-py3-none-any.whl",
+      "sha256": "68635866661c6836b8d39430f97a996acbd61bfa49406748ea243539fe239762"
+    },
+    "scikit-learn": {
+      "filename": "scikit_learn-1.8.0-cp311-cp311-win_amd64.whl",
+      "sha256": "c57b1b610bd1f40ba43970e11ce62821c2e6569e4d74023db19c6b26f246cb3b"
+    },
+    "scipy": {
+      "filename": "scipy-1.17.1-cp311-cp311-win_amd64.whl",
+      "sha256": "d30e57c72013c2a4fe441c2fcb8e77b14e152ad48b5464858e07e2ad9fbfceff"
+    },
+    "setuptools": {
+      "filename": "setuptools-65.5.0-py3-none-any.whl",
+      "sha256": "f62ea9da9ed6289bfe868cd6845968a2c854d1427f8548d52cae02a42b4f0356"
+    },
+    "six": {
+      "filename": "six-1.17.0-py2.py3-none-any.whl",
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
+    },
+    "sympy": {
+      "filename": "sympy-1.14.0-py3-none-any.whl",
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5"
+    },
+    "tensorboard": {
+      "filename": "tensorboard-2.15.2-py3-none-any.whl",
+      "sha256": "a6f6443728064d962caea6d34653e220e34ef8df764cb06a8212c17e1a8f0622"
+    },
+    "tensorboard-data-server": {
+      "filename": "tensorboard_data_server-0.7.2-py3-none-any.whl",
+      "sha256": "7e0610d205889588983836ec05dc098e80f97b7e7bbff7e994ebb78f578d0ddb"
+    },
+    "tensorflow": {
+      "filename": "tensorflow-2.15.1-cp311-cp311-win_amd64.whl",
+      "sha256": "a49f8755c74a89553294a99ab25aa87ab1cddbfa40fe58387e09f64f0578cedc"
+    },
+    "tensorflow-estimator": {
+      "filename": "tensorflow_estimator-2.15.0-py2.py3-none-any.whl",
+      "sha256": "aedf21eec7fb2dc91150fc91a1ce12bc44dbb72278a08b58e79ff87c9e28f153"
+    },
+    "tensorflow-intel": {
+      "filename": "tensorflow_intel-2.15.1-cp311-cp311-win_amd64.whl",
+      "sha256": "4f05059493f8203285ac5cea3b1955887a7903c1ca6f7a29e4b6ef912b1f934b"
+    },
+    "tensorflow-io-gcs-filesystem": {
+      "filename": "tensorflow_io_gcs_filesystem-0.31.0-cp311-cp311-win_amd64.whl",
+      "sha256": "4bb37d23f21c434687b11059cb7ffd094d52a7813368915ba1b7057e3c16e414"
+    },
+    "termcolor": {
+      "filename": "termcolor-3.3.0-py3-none-any.whl",
+      "sha256": "cf642efadaf0a8ebbbf4bc7a31cec2f9b5f21a9f726f4ccbb08192c9c26f43a5"
+    },
+    "threadpoolctl": {
+      "filename": "threadpoolctl-3.6.0-py3-none-any.whl",
+      "sha256": "43a0b8fd5a2928500110039e43a5eed8480b918967083ea48dc3ab9f13c4a7fb"
+    },
+    "torch": {
+      "filename": "torch-2.10.0-cp311-cp311-win_amd64.whl",
+      "sha256": "29b7009dba4b7a1c960260fc8ac85022c784250af43af9fb0ebafc9883782ebd"
+    },
+    "tqdm": {
+      "filename": "tqdm-4.67.3-py3-none-any.whl",
+      "sha256": "ee1e4c0e59148062281c49d80b25b67771a127c85fc9676d3be5f243206826bf"
+    },
+    "typing-extensions": {
+      "filename": "typing_extensions-4.15.0-py3-none-any.whl",
+      "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548"
+    },
+    "tzdata": {
+      "filename": "tzdata-2025.3-py2.py3-none-any.whl",
+      "sha256": "06a47e5700f3081aab02b2e513160914ff0694bce9947d6b76ebd6bf57cfc5d1"
+    },
+    "urllib3": {
+      "filename": "urllib3-2.6.3-py3-none-any.whl",
+      "sha256": "bf272323e553dfb2e87d9bfd225ca7b0f467b919d7bbd355436d3fd37cb0acd4"
+    },
+    "werkzeug": {
+      "filename": "werkzeug-3.1.6-py3-none-any.whl",
+      "sha256": "7ddf3357bb9564e407607f988f683d72038551200c704012bb9a4c523d42f131"
+    },
+    "wheel": {
+      "filename": "wheel-0.46.3-py3-none-any.whl",
+      "sha256": "4b399d56c9d9338230118d705d9737a2a468ccca63d5e813e2a4fc7815d8bc4d"
+    },
+    "wrapt": {
+      "filename": "wrapt-1.14.2-cp311-cp311-win_amd64.whl",
+      "sha256": "e9773691347205f7d11e7c4395561633285c8d1d691ebfc73ffd64f9072aa22e"
+    },
+    "xgboost": {
+      "filename": "xgboost-3.2.0-py3-none-win_amd64.whl",
+      "sha256": "0d169736fd836fc13646c7ab787167b3a8110351c2c6bc770c755ee1618f0442"
+    }
+  }
+}

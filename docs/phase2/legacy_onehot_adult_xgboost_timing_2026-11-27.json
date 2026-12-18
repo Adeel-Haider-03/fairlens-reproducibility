@@ -1,0 +1,383 @@
+{
+  "adapter_elapsed_seconds": 60.76666349999141,
+  "adapter_tree_memory": {
+    "adb_child_pid": 6028,
+    "adb_tree_peak": {
+      "poll": 117,
+      "processes": [
+        {
+          "creation_filetime_100ns": "134402764326171693",
+          "parent_pid": 17144,
+          "pid": 6028,
+          "resident_bytes": 3588096
+        },
+        {
+          "creation_filetime_100ns": "134402764326530556",
+          "parent_pid": 6028,
+          "pid": 30872,
+          "resident_bytes": 470577152
+        }
+      ],
+      "resident_bytes": 474165248
+    },
+    "failed_polls": 0,
+    "interval_seconds": 0.5,
+    "max_poll_gap_seconds": 0.5324890999909258,
+    "polls": 121,
+    "scope": "adapter interval, working sets read successively within each poll; shared pages can be counted more than once",
+    "unreadable_branches": 0,
+    "worker_pid": 17144,
+    "worker_tree_peak": {
+      "poll": 46,
+      "processes": [
+        {
+          "creation_filetime_100ns": "134402759374626054",
+          "parent_pid": null,
+          "pid": 17144,
+          "resident_bytes": 506478592
+        },
+        {
+          "creation_filetime_100ns": "134402764326171693",
+          "parent_pid": 17144,
+          "pid": 6028,
+          "resident_bytes": 4460544
+        },
+        {
+          "creation_filetime_100ns": "134402764326530556",
+          "parent_pid": 6028,
+          "pid": 30872,
+          "resident_bytes": 317382656
+        }
+      ],
+      "resident_bytes": 828321792
+    }
+  },
+  "adb_child_resources": {
+    "last_live_sample": {
+      "cpu_seconds": 0.015625,
+      "creation_filetime_100ns": "134402764326171693",
+      "native_lifetime_peak_private_commit_bytes": 868352,
+      "native_lifetime_peak_resident_bytes": 4460544,
+      "page_fault_count": 1156,
+      "pid": 6028,
+      "private_commit_bytes": 811008,
+      "resident_bytes": 3588096
+    },
+    "pid": 6028,
+    "sampling_error": null,
+    "status": "sampled"
+  },
+  "audit": {
+    "elapsed_seconds_by_stage": {
+      "adb": 56.29699000000255,
+      "baseline": 0.5185414000006858,
+      "ceo_fnr": 0.11131300000124611,
+      "ceo_fpr": 0.052988299998105504,
+      "ceo_weighted": 0.05538350000279024,
+      "historical_guard": 0.1386376000009477,
+      "reweighing": 0.37015010000322945
+    },
+    "family_methods": {
+      "baseline": "XGBoost",
+      "reweighing": "RW-XGBoost"
+    },
+    "majority_fallbacks": [],
+    "partition_id": "c5c4afe7efeb900cf2ca64b67b651eb14147c0ec81d3c2e407c8d6f4e27405aa",
+    "partition_rows": {
+      "test": 9769,
+      "train": 29305,
+      "validation": 9768
+    },
+    "predictor_fit_attempts": 3,
+    "predictor_fit_attempts_by_stage": {
+      "adb": 1,
+      "baseline": 1,
+      "ceo_fnr": 0,
+      "ceo_fpr": 0,
+      "ceo_weighted": 0,
+      "historical_guard": 0,
+      "reweighing": 1
+    },
+    "raw_prediction_stages": 6,
+    "reweighing_weight_role": "sample_weight",
+    "rng_seeds": {
+      "adb_training_seed": 1000,
+      "prediction_seed": 3000,
+      "split_seed": 2000,
+      "training_seed": 1000
+    },
+    "rung": "onehot",
+    "split_manifest_id": "e0b71db809a86c8c62212584bc1aaa67de366625a839edbc8491679d55685ccf",
+    "stage_statuses": {
+      "adb": "success",
+      "baseline": "success",
+      "ceo_fnr": "success",
+      "ceo_fpr": "success",
+      "ceo_weighted": "success",
+      "historical_guard": "success",
+      "reweighing": "success"
+    },
+    "status_counts": {
+      "success": 7
+    },
+    "weight_transform_seconds": 0.834974900004454
+  },
+  "binding": {
+    "accounting_sha256": "62e4776796906bcd862d380f84edd90898302f80eb5212e2fd335f94a6ab6862",
+    "archive_sha256": "9e50ffc5674db7b8a3a891026e80fb72f089809fa51a8e5e6e1ea36e568a6b72",
+    "dataset": "adult",
+    "environment_id": "fa7fe2a6ed71f2d9873130128810a4dec63a5e073a79ecca2496b8faa6b23c51",
+    "family": "XGBoost",
+    "family_recipe": {
+      "baseline_weights": null,
+      "classifier": "xgboost.XGBClassifier",
+      "constructor": {
+        "eval_metric": "logloss",
+        "n_estimators": 100,
+        "random_state": 1000,
+        "verbosity": 0
+      },
+      "constructor_n_jobs": "omitted",
+      "helper_sources_sha256": {
+        "scripts/legacy_compatibility.py": "0deb76530fa09afd13daaa5090f1ac0c4ef09bd696366dfcbbfcef34dc15c516",
+        "scripts/legacy_separated_rng.py": "698d96511f74678758fe6e842991d853747004017a10db33b7a2b01a0aa7a1bb"
+      },
+      "input_dtype": "float64",
+      "libraries": {
+        "xgboost": "3.2.0"
+      },
+      "reweighing_role": "sample_weight",
+      "reweighing_weights": "AIF360 training instance weights"
+    },
+    "family_recipe_id": "87da86326df79d2c0ad653704a3259166a4437d573565f88f839245e2675e9f5",
+    "ledger_sha256": "0f4b8763d9406ca2538c29db8c68e776eedd52d610043355cc1a7517c77d6fe3",
+    "legacy_seed": 42,
+    "manifest_id": "0b2a403dd197c243037a95715e35d2b2cd671bdc254fca455be4f06636b2f750",
+    "manifest_sha256": "c26db2024a4925ed2780a890931f6f5b1c61987a094d00657744d8ad956be293",
+    "matched_rf_report_sha256": "9947207eb3f12d01270ed774392c73b87511ece8f8ae7d47da646f9defd204fe",
+    "matched_tabnet_report_sha256": "366f17c955163e31af746232df79b46adc86b42bfc8f7105f843cd5d0c4f34d2",
+    "node_id": "2276b401a8e6b60c64214127fb0c0e73d2784258e582ad1fd73312799a2f4fec",
+    "onehot_evidence_sha256": "bb0ca6d11dd84c4aa89296ed0a279a8d4fba9504f948267b23b8238791cfcd5b",
+    "onehot_fixtures_sha256": "78a4c134298fe5fea123a27b666c15304505ba56837607855a2b845f57941753",
+    "operations": {
+      "adb": 1,
+      "baseline": 1,
+      "ceo_candidate_slots": 3,
+      "d18_baseline": 0,
+      "guard_refits": 0,
+      "reweighing_transforms": 1,
+      "reweighted": 1
+    },
+    "partition_id": "c5c4afe7efeb900cf2ca64b67b651eb14147c0ec81d3c2e407c8d6f4e27405aa",
+    "preparation_id": "2a0aabffe36e99f8d70275fd6033d4af65ce6f75ae987ea8f0216e047cf2aa0c",
+    "previous_preparation_id": "7082d3f4fea5bef59ae003be4d5f441038a27a1f43510867149c143bde4e50b8",
+    "provenance_id": "ad86ad3675c4e2de06c2a9c9afa62a7b79cdc6289d9c5c58cccf519545d77e25",
+    "purpose": "representative_pre_freeze_corrected_legacy_timing",
+    "rung": "onehot",
+    "rung_protocol_sha256": "9ec97d07ca2a80d47eb7d2993cee92de282ea47d88ab686e834fd3a5dc23ad10",
+    "seed_roles": {
+      "adb_training_seed": 1000,
+      "prediction_seed": 3000,
+      "split_seed": 2000,
+      "training_seed": 1000
+    },
+    "source_files_sha256": {
+      "research/__init__.py": "c1209671e8bc474ddf0ddd6bdba29e6db581a42986c13aaaef1480e74fa9b1ff",
+      "research/apply_policies.py": "6b6350261b3389f6dd1d85bebb29cfe8f0634a3c6455e9677afdd868694dd19e",
+      "research/artifacts.py": "43bb2f7803629d8cc60ec6be2d9857ef9249a1429476dd3c7cb7606116161f83",
+      "research/campaign.py": "6afcf7a998c560c17c54c4f2cdc6ed7e5e04c12746345415e6023da5c800cc8f",
+      "research/campaign_stages.py": "54e2119c749b80aea0baad18cdab9b162586aa20faa88bbe19edeab8feb32b76",
+      "research/configs/datasets/adult.yaml": "02e423efc0226b855017170515c6d522314dc1cc10e5006a6d9b6fba538b1060",
+      "research/configs/datasets/compas.yaml": "a9713aee3a47aecfd85c8a0451c908eaea738182c4adbf7557b768e12c9a9161",
+      "research/configs/datasets/german.yaml": "c0d19868ea7f9b45b3864601901bb046835a296e3185ce7659a881e87846d751",
+      "research/configs/datasets/taiwan.yaml": "32e04e3134039512d2cb8d8eb8e11882b94f3a9bb2089c9365e3a3a88a887bc1",
+      "research/configs/experiments/paper.yaml": "923aa19252e8d8d44f00c59a7f901fbe4ad5a329d83ca8215cfca7a98d29d930",
+      "research/configs/experiments/smoke.yaml": "f3f78429566de34dddad4279ed94889d7a724715ff6bf98c50210f34394da388",
+      "research/data.py": "0ee8a9440617705b691a8871d0e6271bb2f94edbb02be30f6d3364732813a2de",
+      "research/environment.py": "622e961afdbd7ed19a8784450f773402ec01315d014661d48037311d48ec149f",
+      "research/evaluation.py": "c04d3a585114fbe3b808fb6e9a3a33fd05dfd01721021878cc2fa9371a3db421",
+      "research/frozen.py": "4134642a19538ec351fc02e1da5d09f45bb3d811721a65424282b4095b178789",
+      "research/methods/__init__.py": "66c9ab9681f507db49685614eba7b0b786be5d84b3f34b6771bb8cd9ba3aba79",
+      "research/methods/aif_bridge.py": "5ac914f6644397e67d2cad950f194b9909f5626d008a9241f821ef05f5d661e5",
+      "research/methods/base.py": "a4ff0b9555f278aff8c07ae2a62949999f1a59f6861e2c30e8d77cc7cc7dbed6",
+      "research/methods/classical.py": "dd5082b95cc50b5ce675b8086e960fd9bc0439e9dcedd997f2fdae444d1928d9",
+      "research/methods/neural.py": "585f62403f6dfb9a011d60d9772abbeeaab9b37363f59e3c795503242c67133a",
+      "research/methods/postprocessing.py": "614869ede4f3102c37e5cce8a2d28942218082b284f04bc811a8e0fded2adbe3",
+      "research/methods/resampling.py": "5a817c275fc8b768a722c13dfa54bb58d33d04c71ce24bd96ec51c6e73d56aa8",
+      "research/policies.py": "4d4d8caffbea1e6a7c7a35252802c9a7d7346a9cad6acca7fc429b3db2d57f2e",
+      "research/prepare_data.py": "239ff1047c68c619dc4f4172b9ca40f073892910995b912ea1449c522a844c2c",
+      "research/preprocessing.py": "cd26b085ed90b6f5f103c47515554d4ebeaf4e37b046dc518a6f02244dd0a9c5",
+      "research/registry.py": "7d7c0d698eab45048e7a2bcfb330216b9dc0c5d77159aa9bbb354f44985ff2f7",
+      "research/run.py": "9b621fd2490d2131c129e1324a155266b4100c5a6a6a2b35ed6833bb80bee0d2",
+      "research/smoke.py": "13330652ea7f1a47f31c0d944c79ae54754ce58f6bff314d9779921f9144d6d0",
+      "research/splits.py": "721bc5dc06f2ed8bc0cd03bcd9fb13cb9a5b19c586417632ad07e79c9833cef8",
+      "scripts/check_favorable_labels.py": "805c3ac963d559b9a1ce82d3ada288b656aed271a2e0ef23bd80f66be8e7f864",
+      "scripts/check_joint_split.py": "32c6595b939a74d8c642f4c621cede6244ab8d0f419be58546fab2580cc60d54",
+      "scripts/check_onehot.py": "9216863adcd25b592cb8e95f1afe7e2f5e8df1f0837cf0562e60f55ef16fe66e",
+      "scripts/legacy_accounting.py": "9c74c543d1898b3a874a884d7bd8473ca4edd763cc1b1b6df8188dc539d45796",
+      "scripts/legacy_boosted_pilot_inputs.py": "183ab41172554f9f46addb6f5c78765e21e4715fe71daac3d4d1d2121d72d7d5",
+      "scripts/legacy_compatibility.py": "0deb76530fa09afd13daaa5090f1ac0c4ef09bd696366dfcbbfcef34dc15c516",
+      "scripts/legacy_favorable_labels.py": "9dceb1bea4236b26385f9ba21fb17038628ebebcbe800a3548eb8551d697f457",
+      "scripts/legacy_german_group.py": "9003ff3eeccc6f109481d018593524e09ca45b9f38450277f3869e4f292767fb",
+      "scripts/legacy_german_group_audit.py": "e7a9b4912465f7b61af3828167a4b835eb23e797cc04e9010aa4091a1c9acd9a",
+      "scripts/legacy_joint_split.py": "d01a7f7d544e9443f735f84629ce8d7ba47aeb616bf692636ce6d2b3ed9d50a4",
+      "scripts/legacy_joint_split_pipeline.py": "44975fc2fc2d4e2bd13d34dbaf75f0c3898dbc6b1366e8736fb7a498b3742350",
+      "scripts/legacy_onehot.py": "e4b71e0e6b4b980128ef249c0d503288e0e247987a74b1e05e7d80eff77ce22f",
+      "scripts/legacy_onehot_pilot_inputs.py": "970f7baa24ed4f2f02b00c4c661e05eae696390fcafbd1e324dcc77cae8576ef",
+      "scripts/legacy_onehot_pipeline.py": "6d43ab06db4c69011087764f223d671ff314badb83e65f1bd718f1c3c46453dd",
+      "scripts/legacy_partition_accounting.py": "4134389d12856a825e235f22826fa8ed3dd9ceb724a9acb2decee738dcb0691f",
+      "scripts/legacy_pilot_audit.py": "744fb6acf70aad6cb1a4495ac2f3afcfba23371d81d7769bc3ad7163eb79b937",
+      "scripts/legacy_rng_audit.py": "c56fdf746e85739e842e90bd445087a117761f2ec84a0bf2ba0552c09bb13e98",
+      "scripts/legacy_rung_protocol.py": "52312b314692b5f4939a25ed03fca958be5d7a49104c2d661b3d040ee83ace0f",
+      "scripts/legacy_separated_rng.py": "698d96511f74678758fe6e842991d853747004017a10db33b7a2b01a0aa7a1bb",
+      "scripts/legacy_single_protected.py": "facfea363c89901699174fd52484282495f74b51ee0781da8f787f4fdc5f2228",
+      "scripts/legacy_tabnet_pilot_inputs.py": "f22eaf743394595b7d14f70dad2eda4bf1b365d3740f507de44232767646c986",
+      "scripts/legacy_training_audit.py": "baf0e91af898df98c3e38c4f4b44c66f3bfedf00db004e1dbdc16aac7f45048f",
+      "scripts/legacy_training_preprocessing.py": "dc559cc6489cc098602e250e7abf73f097e16b03989187fc333576986e80c940",
+      "scripts/legacy_truthful_outputs.py": "acb97e066a09fa3b0538edda8f9f84b99466979a13cfd613ab94e57a1ebd6c96",
+      "scripts/pilot_tree_memory.py": "64bddaf082e5931ad49b1730b5011765e71bbf39e196b595d3b56c31e77174be",
+      "scripts/resource_monitor.py": "17c705e156cab2b260800e4850a014ae66b9e86673b6c968201f83b08bdfe5fd",
+      "scripts/run_boosted_pilot.py": "f3aeb32f2d21dde2ba656d6610b0d2e6d845a2d57e9cacee4c56095ce9bc5694",
+      "scripts/run_legacy_pilot.py": "dd19ce404901d6fe1c44df4412c5c07a8fae01e2290bd61ada484f2b625beaf3",
+      "scripts/run_measured_pilot.py": "617ad0e7d2ab5753ce84324f7313d6b49cc4d68e41cd7b3dd2193d084e6414ed",
+      "scripts/run_onehot_pilot.py": "def442b3a28b7bad6e0fb7918939bd68592bfa4de1a5fc0727a9b3d5caf4c39e",
+      "scripts/run_tabnet_pilot.py": "a116405c082c8d32c3993f01b137e90fcaeabf4dff75afe5229aeacfcd77eb28",
+      "scripts/summarize_measured_pilot.py": "2ac5a0d4acc84bb9a17df33cb9d893ca134f44d61229bd35f2f7fd4fc38a3224",
+      "scripts/validate_full_recipes.py": "f0d6d62e9623dcfa97cdcb4d2cfb83a0a2640b93d98cd89c0b76b354371a5aae",
+      "scripts/verify_boosted_pilot.py": "cbb754646477aacf7f061cefbc312b31c0572673e66ec88d9267c500df1d2c11",
+      "scripts/verify_onehot_pilot.py": "5a3ab883faefa35d587a064d4bac53c69177ff311c1b8c54c240e9ee61265e2a",
+      "scripts/verify_tabnet_pilot.py": "6f565c59380cd33d604af124040cfa1c7e0f2b0ac842db3e3a27564f59531029"
+    },
+    "split_file_sha256": "1bf08051fc9e7c45109bada11dcad07d9a6f8b62f647f8e2d8f046ecbe94a7dd",
+    "split_manifest_id": "e0b71db809a86c8c62212584bc1aaa67de366625a839edbc8491679d55685ccf",
+    "split_path": "data/prepared/foundation-smoke/splits/adult/s0.json",
+    "split_seed": 2000,
+    "thread_settings": {
+      "estimator_n_jobs": null,
+      "loky_max_cpu_count": 6,
+      "omp_num_threads": 6,
+      "xgboost_global_nthread": 0
+    },
+    "threads": 6
+  },
+  "boosted_runtime": {
+    "cuda_visible_devices": "-1",
+    "family": "XGBoost",
+    "library_version": "3.2.0",
+    "native_pools": [
+      {
+        "internal_api": "openblas",
+        "num_threads": 6,
+        "prefix": "libopenblas",
+        "user_api": "blas"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 6,
+        "prefix": "vcomp",
+        "user_api": "openmp"
+      },
+      {
+        "internal_api": "openblas",
+        "num_threads": 6,
+        "prefix": "libscipy_openblas",
+        "user_api": "blas"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 6,
+        "prefix": "libiomp",
+        "user_api": "openmp"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libiomp",
+        "user_api": "openmp"
+      }
+    ],
+    "thread_settings": {
+      "estimator_n_jobs": null,
+      "loky_max_cpu_count": 6,
+      "omp_num_threads": 6,
+      "xgboost_global_nthread": 0
+    }
+  },
+  "checksums": {
+    "metrics.json": "5f58c472d4d7379e16e588d54a368341af5b996fd31bebb8adbc30d3f0f6d1cc",
+    "predictions.npz": "742a503d2215901b72924872afac5e5285f4377290b7cb8234865205c069e6eb",
+    "run.log": "fcf6d7bcfefa78019d5475da438f1a1eb69893c8440888129a79917cdd63e0a7",
+    "stages.json": "923ad1b2e1bc6b89821fbba60a8b649657c6862d84c8db7bcd6fd90b1432f0c4"
+  },
+  "finished_at": "2026-11-27T18:08:14.035561+00:00",
+  "kind": "representative_boosted_onehot_legacy_timing",
+  "measured_workload_seconds": 552.1322620999999,
+  "memory_scope": "Worker native peak spans the process lifetime through the last worker snapshot. Adapter polls sum the working sets of the worker and its live descendants. Shared pages may count more than once and peaks between polls may be missed. The ADB launcher's last live counters are recorded separately.",
+  "outcome": {
+    "predictor_fit_attempts": 3,
+    "stage_status_counts": {
+      "success": 7
+    },
+    "status": "complete"
+  },
+  "payload_storage": {
+    "file_count": 4,
+    "logical_bytes": 985994
+  },
+  "protocol_frozen": false,
+  "report_id": "6cebb246d8b4f3cda56aad7c70d393b49186cf78de4c788ab0a71b2e4767a105",
+  "resources": {
+    "baseline": {
+      "cpu_seconds": 3.359375,
+      "creation_filetime_100ns": "134402759374626054",
+      "native_lifetime_peak_private_commit_bytes": 445935616,
+      "native_lifetime_peak_resident_bytes": 136482816,
+      "page_fault_count": 44853,
+      "pid": 17144,
+      "private_commit_bytes": 445935616,
+      "resident_bytes": 136482816
+    },
+    "cpu_seconds": 122.4375,
+    "elapsed_seconds": 552.1309292000078,
+    "errors": [],
+    "final": {
+      "cpu_seconds": 125.796875,
+      "creation_filetime_100ns": "134402759374626054",
+      "native_lifetime_peak_private_commit_bytes": 1154625536,
+      "native_lifetime_peak_resident_bytes": 719765504,
+      "page_fault_count": 19768846,
+      "pid": 17144,
+      "private_commit_bytes": 982274048,
+      "resident_bytes": 409567232
+    },
+    "host_after": {
+      "available_physical_bytes": 2021400576,
+      "memory_load_percent": 74,
+      "total_physical_bytes": 7951118336
+    },
+    "host_before": {
+      "available_physical_bytes": 839532544,
+      "memory_load_percent": 89,
+      "total_physical_bytes": 7951118336
+    },
+    "max_sample_gap_seconds": 1.0507388999976683,
+    "native_lifetime_peak_private_commit_bytes": 1154625536,
+    "native_lifetime_peak_resident_bytes": 719765504,
+    "native_peak_scope": "process lifetime through final self-snapshot, including imports/gates/retained allocations",
+    "requested_sample_interval_seconds": 0.2,
+    "sample_count": 2640,
+    "sampled_interval_peak_resident_bytes": 718643200,
+    "sampled_peak_scope": "interval maximum process RSS; sampled lower bound, not stage-exclusive memory",
+    "schema_version": 1,
+    "scope": "current worker process; child processes excluded",
+    "status": "passed"
+  },
+  "retained_storage": {
+    "file_count": 6,
+    "logical_bytes": 1014361
+  },
+  "schema_version": 1,
+  "started_at": "2026-11-27T17:59:01.903515+00:00",
+  "storage_scope": "Payload covers stages.json, predictions.npz, metrics.json and run.log. Total retained logical bytes also include request.json and measurement.json.",
+  "timing_scope": "Adapter time measures the one-hot task call. Workload time includes reference checks, booster runtime inspection, preparation, training, calibration, payload writes, checksums, in-worker replay and worker monitor shutdown. Final report serialization and independent replay follow this interval."
+}

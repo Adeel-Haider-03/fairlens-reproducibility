@@ -1,0 +1,11 @@
+{
+  "baseline_sha256": "0b4d35171b72be124c0f8c44b02fca5cf981c84c480a6e32b2a50719af337464",
+  "changed_files": [],
+  "completed_reference_files": 337,
+  "full_campaign_launched": false,
+  "gate_ledger_unchanged": true,
+  "membership_verified": true,
+  "notebook_sha256": "3e46a6744a11c251fbd4c08cf21874e5c5c1d5fc2190a642b41a2a10d4a9bc24",
+  "original_files": 609,
+  "status": "passed"
+}

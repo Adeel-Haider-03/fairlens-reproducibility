@@ -1,0 +1,791 @@
+{
+  "campaign_launched": false,
+  "code_and_config_sha256": {
+    "research/__init__.py": "c1209671e8bc474ddf0ddd6bdba29e6db581a42986c13aaaef1480e74fa9b1ff",
+    "research/apply_policies.py": "6b6350261b3389f6dd1d85bebb29cfe8f0634a3c6455e9677afdd868694dd19e",
+    "research/artifacts.py": "43bb2f7803629d8cc60ec6be2d9857ef9249a1429476dd3c7cb7606116161f83",
+    "research/campaign.py": "6afcf7a998c560c17c54c4f2cdc6ed7e5e04c12746345415e6023da5c800cc8f",
+    "research/campaign_stages.py": "54e2119c749b80aea0baad18cdab9b162586aa20faa88bbe19edeab8feb32b76",
+    "research/configs/datasets/adult.yaml": "02e423efc0226b855017170515c6d522314dc1cc10e5006a6d9b6fba538b1060",
+    "research/configs/datasets/compas.yaml": "a9713aee3a47aecfd85c8a0451c908eaea738182c4adbf7557b768e12c9a9161",
+    "research/configs/datasets/german.yaml": "c0d19868ea7f9b45b3864601901bb046835a296e3185ce7659a881e87846d751",
+    "research/configs/datasets/taiwan.yaml": "32e04e3134039512d2cb8d8eb8e11882b94f3a9bb2089c9365e3a3a88a887bc1",
+    "research/configs/experiments/paper.yaml": "923aa19252e8d8d44f00c59a7f901fbe4ad5a329d83ca8215cfca7a98d29d930",
+    "research/configs/experiments/smoke.yaml": "f3f78429566de34dddad4279ed94889d7a724715ff6bf98c50210f34394da388",
+    "research/data.py": "0ee8a9440617705b691a8871d0e6271bb2f94edbb02be30f6d3364732813a2de",
+    "research/environment.py": "622e961afdbd7ed19a8784450f773402ec01315d014661d48037311d48ec149f",
+    "research/evaluation.py": "c04d3a585114fbe3b808fb6e9a3a33fd05dfd01721021878cc2fa9371a3db421",
+    "research/frozen.py": "4134642a19538ec351fc02e1da5d09f45bb3d811721a65424282b4095b178789",
+    "research/methods/__init__.py": "66c9ab9681f507db49685614eba7b0b786be5d84b3f34b6771bb8cd9ba3aba79",
+    "research/methods/aif_bridge.py": "5ac914f6644397e67d2cad950f194b9909f5626d008a9241f821ef05f5d661e5",
+    "research/methods/base.py": "a4ff0b9555f278aff8c07ae2a62949999f1a59f6861e2c30e8d77cc7cc7dbed6",
+    "research/methods/classical.py": "dd5082b95cc50b5ce675b8086e960fd9bc0439e9dcedd997f2fdae444d1928d9",
+    "research/methods/neural.py": "585f62403f6dfb9a011d60d9772abbeeaab9b37363f59e3c795503242c67133a",
+    "research/methods/postprocessing.py": "614869ede4f3102c37e5cce8a2d28942218082b284f04bc811a8e0fded2adbe3",
+    "research/methods/resampling.py": "5a817c275fc8b768a722c13dfa54bb58d33d04c71ce24bd96ec51c6e73d56aa8",
+    "research/policies.py": "4d4d8caffbea1e6a7c7a35252802c9a7d7346a9cad6acca7fc429b3db2d57f2e",
+    "research/prepare_data.py": "239ff1047c68c619dc4f4172b9ca40f073892910995b912ea1449c522a844c2c",
+    "research/preprocessing.py": "cd26b085ed90b6f5f103c47515554d4ebeaf4e37b046dc518a6f02244dd0a9c5",
+    "research/registry.py": "7d7c0d698eab45048e7a2bcfb330216b9dc0c5d77159aa9bbb354f44985ff2f7",
+    "research/run.py": "9b621fd2490d2131c129e1324a155266b4100c5a6a6a2b35ed6833bb80bee0d2",
+    "research/smoke.py": "13330652ea7f1a47f31c0d944c79ae54754ce58f6bff314d9779921f9144d6d0",
+    "research/splits.py": "721bc5dc06f2ed8bc0cd03bcd9fb13cb9a5b19c586417632ad07e79c9833cef8"
+  },
+  "cross_machine_validated": false,
+  "environment_id": "fa7fe2a6ed71f2d9873130128810a4dec63a5e073a79ecca2496b8faa6b23c51",
+  "kind": "full_recipes",
+  "retained_numerical_failures": [],
+  "rows": {
+    "test": 128,
+    "train": 1024,
+    "validation": 128
+  },
+  "runs": [
+    {
+      "checksums": {
+        "config.json": "3845327aa4cd3ec0979dd83b948806514381ec8af449e8865725381252885c15",
+        "diagnostics.json": "0a5ea89d8d5415b6286e0cf9c64784f214797023bae18c9d54c2ad69e3d863da",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "11dec81e959db071dbec3387bea2ec6ca7c3bdbb1b8672c5135b7ec23f19a044",
+        "resolved_params.json": "fd606aabfdf736c5c73c256677af3a3775e007e6b06317d424487365d0c46378",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 2.2239754000001994,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\066bdd94062008a61d9db0124dd1ac9f1ac1c55a9d876987eb805ebb32dfbbab",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "066bdd94062008a61d9db0124dd1ac9f1ac1c55a9d876987eb805ebb32dfbbab",
+      "status": "success",
+      "system": "B-LR",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "102f74e3620d89c2edcdb890b130b64daa22624d6b385933748f51cf5b1c37dd",
+        "diagnostics.json": "402f397b8a3c979c3b5a9ff0475ecb428c900e0bd26092e11d29b6b79c37a1b5",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "829d29bd2caade8c19a1c5b2c04ebe498112392679c574c9a7a71ad767a74d80",
+        "resolved_params.json": "f68be58c9083eb8fc658411badbf0083c197e29e503f286a40e53a8cbe0acfb3",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 2.11966300000131,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\b89068efa6af4046dfc7e48b50b4b7589324744ae2b216e1b87f40ecfc715367",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "b89068efa6af4046dfc7e48b50b4b7589324744ae2b216e1b87f40ecfc715367",
+      "status": "success",
+      "system": "RW-LR",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "79a0319abfdadc32a3d04a42fe3ae3b05f2a3e64bf3e436f64dd8bb563399eef",
+        "diagnostics.json": "ce159ea65b09524deecd396a3672f1210aa469e559d206a83a89e4ab7a667582",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "2fea2ddf968e24d636b2c5a4692cab7a1532f49c0821d8111856d78dd7209d9f",
+        "resolved_params.json": "90bfbf2a9b303afa436485488ed6488cc34a4a53252baed053dc195965ab7035",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 3.848137699998915,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\0c3241eb0c27a01777d4c0a8d74cba4ecffb13728d43842f9cd06b80534cb42e",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "0c3241eb0c27a01777d4c0a8d74cba4ecffb13728d43842f9cd06b80534cb42e",
+      "status": "success",
+      "system": "B-RF",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "cce69477708bcc1d5e67ac7d1c6b896ef5b1c3426a484d091d2941a398dc141f",
+        "diagnostics.json": "cfc2a216f8ef85e4831ff02a5ba5d1f89bf3886786ca7d95209eb0cc0ddae475",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "8e46aad7315b82c52e60cb7b3be8b6a394945c2337530d5e0e52b11f7fd6613c",
+        "resolved_params.json": "6ea45d2563d0d5753d9ec09200635a2ffb37da22807d5ed71d23c0ed077b68b1",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 3.823202300000048,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\85b33f42151ab2a7e090c940ef652b327dfb92532f69266fc818263580e794fd",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "85b33f42151ab2a7e090c940ef652b327dfb92532f69266fc818263580e794fd",
+      "status": "success",
+      "system": "RW-RF",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "06d21b23b8ce637661ce2a294eb4d0d0d4603551fd3aba84d648a98237ab6bb8",
+        "diagnostics.json": "ce159ea65b09524deecd396a3672f1210aa469e559d206a83a89e4ab7a667582",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "58a18cb624883520235473dad7626fd42b18d0f895fd3a92b230d4565c7e6361",
+        "resolved_params.json": "8dd24a453ff4de6f121de45dbc3c338d2c525aeb0e7dc3e324bc6ac4e29740fa",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 2.2699372000006406,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\1ce55832b888d07f9b5a1034f8978455d14d37606921cd14947dc891e4cbf2e8",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "1ce55832b888d07f9b5a1034f8978455d14d37606921cd14947dc891e4cbf2e8",
+      "status": "success",
+      "system": "B-XGBoost",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "9c86dfe5d76b2e695cc8e7346117a8bc5ea7ce12fca79aa576ea860766dc6fe0",
+        "diagnostics.json": "27395380522550385519631c09ff0409f35b8798c246fb41cd213056c2cede6a",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "10736dad4f07fa71f2125143d1686746d1f79cc8a70f8093cfb218d1941d0bcf",
+        "resolved_params.json": "6c9f89f3e40f0287a1e5c97e92906af84805ba2fc0079b1f825ca639b8d9f5f8",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 2.346794900000532,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\74fe83e30d8d19bd21115b9380315c6e42964072217aae48a804eefea1ee5428",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "74fe83e30d8d19bd21115b9380315c6e42964072217aae48a804eefea1ee5428",
+      "status": "success",
+      "system": "RW-XGBoost",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "ca6b417f09bc80aa84fc5068424b0e9113d8c6942a87f577578dcec950e9e598",
+        "diagnostics.json": "bc8f7e229fb414308390968e338fffb4775a1b93c0d1a43602936c6718f8ca10",
+        "logs.txt": "4d266f92a48d3f16b8b0ff3be79d51360103fb8ea2788c39153b849cfb844a29",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "df653e40344a599bdcd9dab490f4c9e3466fc56580d2abc9ff7c0115f20775e2",
+        "resolved_params.json": "5b650050b7fe03c7962fa1b7c09bac4b113df52ca747bfe8fc0bff854741cc3a",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 2.4018558000007033,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\4a04d4b1c799f73128839688956dfd35c59b79d1b4e830d11b0edd5a377c326f",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "4a04d4b1c799f73128839688956dfd35c59b79d1b4e830d11b0edd5a377c326f",
+      "status": "success",
+      "system": "B-LightGBM",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "6edc080dea447c7db6e8f96a2637d3ee568cdba551429169648d9336087afe06",
+        "diagnostics.json": "a63cf22671639f76f3ded970d4ddb3b1f34c78ea58d9aa8457a9a74ccba52f14",
+        "logs.txt": "cc839885d78dd2414788df5bacdf4ffd74cfc3bbbc4c0d9fc3e378cb0ac3ca0b",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "19afd0c892b6ed11465c4fa5f9db52ddd55b02d8db20dd4b99d2b5a2192ee845",
+        "resolved_params.json": "f89ebf5989dea0eeb4e76d74876eb58c36ed6242be52797164cd689a76081580",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 2.6540432999991026,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\e5f66d86a3e515ab92a869fec90d9dddddbc33339c4797bdc30a21d83dc9f270",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "e5f66d86a3e515ab92a869fec90d9dddddbc33339c4797bdc30a21d83dc9f270",
+      "status": "success",
+      "system": "RW-LightGBM",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "13f452636eeb9a165553c78b4b7db5ad8eac7c8ee247568496ad5418bfdf0a00",
+        "diagnostics.json": "2487254df469b05fdaad163c22c39c82668e83677a84f09a1ac6e793ffcb0626",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "8c434b7c01401fc20e60baa4c54a0a358dd9599bf63f9ddad63fba83d085ccb0",
+        "resolved_params.json": "44165eecfa8dacea59a29d4c20515ce81375683fdd5b733b3ee2c8bacf7e5de5",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 6.509029599999849,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\c1cf8d6e6f8968ec3635ebb39d1d39e4d3251f54117bc0ecfbb964829da4d6eb",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "c1cf8d6e6f8968ec3635ebb39d1d39e4d3251f54117bc0ecfbb964829da4d6eb",
+      "status": "success",
+      "system": "B-TabNet",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "fe2a8527807b8787f4034f952f9dca807226123979617ca021e61e39d3ee1e57",
+        "diagnostics.json": "b2a1916d6025805ff984b22b8bc9e6bb97e1f40befce710d4f21de6a92f3e86f",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "57d04c0bb639c3ccc265b66affb30fe350c1c385d633609de9b386af09622d2e",
+        "resolved_params.json": "fba4f12c66c9062d9d32e8e9bb94df122bd68547d062c594c86a988b59c80f11",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 4.506544699999722,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\a376fbfd0d03d88965ab9a18e561b030f3e82594fd1b30eb5b0b430ea68e0bd5",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "a376fbfd0d03d88965ab9a18e561b030f3e82594fd1b30eb5b0b430ea68e0bd5",
+      "status": "success",
+      "system": "RW-TabNet",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "59ea91867b6dcd5c486d106c1b48abe8a2e9a224aa97c19f0dd3014994427581",
+        "diagnostics.json": "cc9ae1b492cc51b734907f9ec50df62a36d23f0ea3d0e7f5350c6113cf88306a",
+        "logs.txt": "6d651e442b7ec768ed946a2485457adc3e885774c53cfeab5afa4c92dfd4a97c",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "75e106400b4d7ecbe0aa499a327821e6b73fe96833ea64e6e2ba367742becc23",
+        "resolved_params.json": "85274939629e6f961930afd85acea4a2e5d2309575f401e0cc0bb0b7bec4f137",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 1.243791599999895,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\1d8845fa9f573bebbc91fd3760c52196096ad2a96f1cc37ce807bdf82618d9c4",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "1d8845fa9f573bebbc91fd3760c52196096ad2a96f1cc37ce807bdf82618d9c4",
+      "status": "success",
+      "system": "NN",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "248ca0ab5a6167dd21cf1f0b01a50d97cd26cbcc31cb417a28f4746552c99a9f",
+        "diagnostics.json": "8c4392784aefaac8e0a87a412293b81f241517e07a2cb346c1ad0e14466aaa82",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "9c4f655433926202e247b80f5b76da6398881dd6647aafb68d4c489ebb575625",
+        "resolved_params.json": "1dd286aa3011957a6c315db4eca69f541d57e6a1d97a669f4b5bc3d927823303",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 0.8574731999997312,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\9caeb9d2c928a725994b79ef4c5b0a457bd3f8f180d442adbd7eeae288846e1b",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "9caeb9d2c928a725994b79ef4c5b0a457bd3f8f180d442adbd7eeae288846e1b",
+      "status": "success",
+      "system": "ADB",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "f1bbf71be1635c2619758757803cd895356552138d30feaaa5818153aff375b2",
+        "diagnostics.json": "cfb713b8bb964fb89ab002cda6f233c52cddd322fa62d56e98329a4bf15b1a02",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "3b887b32e00ae4277c49e60409c5ee9beb6d1f7872a5df54c9750d930564c5c8",
+        "resolved_params.json": "1dd286aa3011957a6c315db4eca69f541d57e6a1d97a669f4b5bc3d927823303",
+        "training.npz": "01dbc39aa0c12feb0310d2ae72e2c3df735ea45f5988b370132b841836f5f337"
+      },
+      "elapsed_seconds": 0.8469325000005483,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\1876f168b99fc604987848ebb5a9f0a556acd44585fc5af9a99a114a2b130e5b",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "1876f168b99fc604987848ebb5a9f0a556acd44585fc5af9a99a114a2b130e5b",
+      "status": "success",
+      "system": "URS-ADB",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "a37e68a8c297c57d47de08f83ba25eeec69ef8bb9d21bbcac3f3f4df2e917bb9",
+        "diagnostics.json": "fb38d90a506a8908b8d739a14d3c4d879a299f73a3ccfdf11aca4f76cf900fc1",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "97482de4904d85c4519864403deec279f93b239c13c9b7a62309fab27148f574",
+        "resolved_params.json": "1dd286aa3011957a6c315db4eca69f541d57e6a1d97a669f4b5bc3d927823303",
+        "training.npz": "ec60086a0222074d6cf2ecf908999c18febac8c5d8b948deede4d9eb4785bd29"
+      },
+      "elapsed_seconds": 0.8630573999998887,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\e73d33867fb8a94f558d09d378e37fc9b0d80b10da3f237ee1edd2a15a06d5de",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "e73d33867fb8a94f558d09d378e37fc9b0d80b10da3f237ee1edd2a15a06d5de",
+      "status": "success",
+      "system": "RRS-ADB",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "7cc759fa05419e6785b81a2af4177de8b4f8a1d87b5c5abe9cbfe40a42ee0197",
+        "diagnostics.json": "9045c86c042c3353fc308a883ee5a09afcf984f313c0dc89b86b1dd7c8f8bed6",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "dddaad888c13efb4366aac17f8c650719bbd579d5672c926f577b1b46b7345c9",
+        "resolved_params.json": "d57f50deb2fbc7452387252e6957b545dd7d280d3cf36d552e411abaf8056ef5",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 2.801879699998608,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\39b82e314cc28d1eed21ca7e29a215401f3036e9eed5573d5e6ccf0863947917",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "39b82e314cc28d1eed21ca7e29a215401f3036e9eed5573d5e6ccf0863947917",
+      "status": "success",
+      "system": "EG-LR",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "53e1d40f7c3ef505ec8fc6f3b4b01efeff06b113a2372620466d5eb94af98c49",
+        "diagnostics.json": "1e224b33720d743224991cfbf13f990be5e1513fa314527fd6df62bd50a825c0",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "7e5788f92848c32070dc124f53911c9b392f97c7aba7a18c37e3f52a168c6e25",
+        "resolved_params.json": "cc70eb61e80da8ee5f9c900ea93f61b7952904f477c27d3893bfabd087092ccf",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 53.69060349999927,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\e158b8f330d272c75c53426f95a06a9fd5070e4ffb1aaa89ea646d1439c4183f",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "e158b8f330d272c75c53426f95a06a9fd5070e4ffb1aaa89ea646d1439c4183f",
+      "status": "success",
+      "system": "EG-RF",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "214ec450d02ce9b29ce68318e5dce6bac95708af8df4770d5db01a513cd3bc31",
+        "diagnostics.json": "582f369ad591fca1faa33b37ce3427177d83e81cbae8f39746cbcf6b441098fb",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "b83f75e76ebb1df72934dec59191fd0ed4890dec50e069426c094f7829701215",
+        "resolved_params.json": "84f6cfa3465bd3aa6e3dc468be870b897a06e793c16955b27476ebe9fc7349ed",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 1.106486099999529,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\666e089fbe13f4767cadb22cfb8fccb5a627748b7a70df833447a908467d526c",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "666e089fbe13f4767cadb22cfb8fccb5a627748b7a70df833447a908467d526c",
+      "status": "success",
+      "system": "ADB",
+      "weight": 0.01
+    },
+    {
+      "checksums": {
+        "config.json": "b13841d7dd46e3c6feb68d95702916c6f55fe1c87c091b91c663ea9c10ad8005",
+        "diagnostics.json": "2b6d0f88148f7324da614c79b38c411ae2c8061714ddecd2fe8b04f63881c7ed",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "2d84acb8f4de70b6332aa815ca3eeaba7163d0ffe1b2dcd84e9ee061b539d9c3",
+        "resolved_params.json": "e2e4cb369c37c0d3d4baee22707916c4ecff0fa96c492395827dc7a2b4018a42",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 0.966067600000315,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\418c942b0373b1c0dc4993221baf8ac6749914cecbdb37af3cb9b3b8aa9d1d18",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "418c942b0373b1c0dc4993221baf8ac6749914cecbdb37af3cb9b3b8aa9d1d18",
+      "status": "success",
+      "system": "ADB",
+      "weight": 0.5
+    },
+    {
+      "checksums": {
+        "config.json": "1fa761f959a5bb2c8d448169e73b570fec5e63b5778007dbef2d9645a46fbe07",
+        "diagnostics.json": "3fc389b4a2df7c41730b8889dd8c07d37c3565d749d935a80a111d095bdb5736",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "c93a33bbc5e15b265214a8d1ce7851d2de0ef946205e2a267967acb5bfb93ca6",
+        "resolved_params.json": "6f9cf2bc4c5cb4ed7755b774eb1b4eb7aaf4d0e5509b022475f0d87377628df0",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 0.8908534000001964,
+      "epochs": 50,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\6893daebafa6ee7ea9e4b4e14e829e17ba945c37eec953a74d598dc5f7acebf3",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "6893daebafa6ee7ea9e4b4e14e829e17ba945c37eec953a74d598dc5f7acebf3",
+      "status": "success",
+      "system": "ADB",
+      "weight": 1.0
+    },
+    {
+      "checksums": {
+        "config.json": "d5eeec43d164588fa60d9099320423270829e750afadaa4e10b23e762f11390f",
+        "diagnostics.json": "40bd3f3a88724dd27908235f630620d32809b6142e2a4ea12b810594d74cdaa8",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "45306e0d0e49818ff4577d2ee1dba1610b2f7785fc73f003a3628c7025a1e468",
+        "resolved_params.json": "56b21311432abebbd9a7d231ec089f21160750e2ffb22f77c0b3023c9816595d",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 1.4648784999990312,
+      "epochs": 150,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\d83a9a063c00dd1d80b2a63fbc56ec4919cffe01e797eaacb01df96953143e13",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "d83a9a063c00dd1d80b2a63fbc56ec4919cffe01e797eaacb01df96953143e13",
+      "status": "success",
+      "system": "ADB",
+      "weight": 0.01
+    },
+    {
+      "checksums": {
+        "config.json": "e384182a3a1447048f27f9c0a992e46ea861dd7899ab7283aade731affdebc8b",
+        "diagnostics.json": "9471beea5b7ff681afd42a3674be65985beb24ecba069a4c2f34a9a835892a72",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "ba5f66e880e59628a01230a4093fb8efa1855a2ab75f4b16767181d9ec2974d5",
+        "resolved_params.json": "50d15e29ba2f4e7fc25802f58c7bc4aa86a9bfd1cba8245506f7cc32f72eeb75",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 1.4516731000003347,
+      "epochs": 150,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\4aa37e3fa07033ff56b96e865263ef9f8ba12b2dc8220dcb5c06e41e3b2cefca",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "4aa37e3fa07033ff56b96e865263ef9f8ba12b2dc8220dcb5c06e41e3b2cefca",
+      "status": "success",
+      "system": "ADB",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "45431b8eb3cbc86897d9e3deda46395c8aa5ffbf11192d74920389c2a973436f",
+        "diagnostics.json": "9b6b8a4bbe9b0ff24189df2e8644c0e5eeca47eec3f9e054f47f7c758ac69671",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "48ab3a157da777cf756436af0e5fd50d45f6233cb0d845085b46fd9b0fc7a763",
+        "resolved_params.json": "0c9ce11f6512a94f1ddea1adf6cb5af0ccb1b107892ed7047f75e12c6e02f2ce",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 1.4326708000007784,
+      "epochs": 150,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\a6fba4c69258aeca3f7f315282f294b31d1f330fb7e16aa796b2e0efa39b5908",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "a6fba4c69258aeca3f7f315282f294b31d1f330fb7e16aa796b2e0efa39b5908",
+      "status": "success",
+      "system": "ADB",
+      "weight": 0.5
+    },
+    {
+      "checksums": {
+        "config.json": "f06e5babf01f3c0ca86f5df9f362706858591310a56afe19fb39c77170ee27fa",
+        "diagnostics.json": "17dd9c5c9f4d0ef7632e07a5b14e8db046e87c75880a30940d0899ab00ec062e",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "d00e90e4e914758cf4c270869281b9dd18d8a0feb15a5777e11b88500531a87e",
+        "resolved_params.json": "8a01115c2ccf983d98cb88e33dbb0fcef81df6369a5a834c3c729f58b0bf5cdf",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 1.4239419999994425,
+      "epochs": 150,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\7833be245817def88fd98158331c20c0cf960c3c367c2d6cc89a1ad628436dfa",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "7833be245817def88fd98158331c20c0cf960c3c367c2d6cc89a1ad628436dfa",
+      "status": "success",
+      "system": "ADB",
+      "weight": 1.0
+    },
+    {
+      "checksums": {
+        "config.json": "f9fa05fbb3e3a55e95aac367f0da6ef0231722b1883b9e10e95c3bcb7f5bccce",
+        "diagnostics.json": "252d5d0ae61793fe98c3ff018ab517b6747debc23efbc38a5920dfceabc78443",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "332b0670aad4cce59e467db0ae9861a32d1ff5cd92fb0754e08aad591e316b0a",
+        "resolved_params.json": "40f33052b5f04eb72c0ce21fa58d0871015c84e5c4505e2005c1f339e1465d44",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 0.9578364999997575,
+      "epochs": 150,
+      "nonunit_audit": false,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\b21db8e5e891de676f6291b8eeb1e0949617f94ff4895781812b1921140d8f1c",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "b21db8e5e891de676f6291b8eeb1e0949617f94ff4895781812b1921140d8f1c",
+      "status": "success",
+      "system": "NN",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "2c27c6665aff3ce5697d668c15a955fc403ba6ad01085e2ae60a0da2d89e4b9c",
+        "diagnostics.json": "d7b3cdf753a6948a99e490611b779d139e85f4ae313ab4c6590e6fd932b2a21d",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "predictions.npz": "9c4f655433926202e247b80f5b76da6398881dd6647aafb68d4c489ebb575625",
+        "resolved_params.json": "1dd286aa3011957a6c315db4eca69f541d57e6a1d97a669f4b5bc3d927823303",
+        "training.npz": "972357cbae84dcdf279b8b1df7a8427b1ae2a4100aeb9c44432e687c6ff71557"
+      },
+      "elapsed_seconds": 0.8957110999999713,
+      "epochs": 50,
+      "nonunit_audit": true,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\d243705cc8abcf1d90aa7c92901972bf5fee0c01ad3d7d3d619493f86b287203",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "d243705cc8abcf1d90aa7c92901972bf5fee0c01ad3d7d3d619493f86b287203",
+      "status": "success",
+      "system": "ADB",
+      "weight": 0.1
+    },
+    {
+      "checksums": {
+        "config.json": "5600e1035c76273bc137f1fc857b525d04ccdf3ae204f4fe210c75b6eb73209b",
+        "diagnostics.json": "dce7d1799efecb777ed391a83fc40db4be2aa0a86b24c2def4a3a51692c696e6",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "7fdeff5e0270e2445ffbb6fb3a9a86c18595004f6f0fb7b8d42501b8a319833c",
+        "predictions.npz": "a1c92578d13d823264018e2de7c433dbf76da3bb990f38a70c7702181d94c403",
+        "resolved_params.json": "3f06687f502a38a4afeb6603b6dcc13cf0cecba78ad76435bd6050620e95acf8",
+        "training.npz": "6e094894d72833dcd263e4b9839035ad37c381b727b285b902f374ec7f707dd8"
+      },
+      "elapsed_seconds": 0.24036439999872528,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\2c0557d7ff7b671952e628213445aa2749adba2e91d58e71e22bf86c0b2f1d3f",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "2c0557d7ff7b671952e628213445aa2749adba2e91d58e71e22bf86c0b2f1d3f",
+      "status": "success",
+      "system": "CEO(B-LR)"
+    },
+    {
+      "checksums": {
+        "config.json": "53935afa17faceb6d2fc21b0332c7da9da3dc494a39d3f89adc96c7fb6fef371",
+        "diagnostics.json": "6ce0486490702baf2b42ef2b81060edc8f82b62f5523e3fa9dc359db3ec81cd7",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "88aea7e2adcb7d015e37fc0b0d2b7a6094e97e8a9b462e30ea1e9365c97a9279",
+        "predictions.npz": "d59b03f5e3f46ac05266ad492d66a3758208f029b390511a042e39f64469c16a",
+        "resolved_params.json": "435e4591ddebe0b232edbe6de30cf2b6b249a70dcabee4955343084b4b142f5f",
+        "training.npz": "6e094894d72833dcd263e4b9839035ad37c381b727b285b902f374ec7f707dd8"
+      },
+      "elapsed_seconds": 0.44237129999964964,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\313de239f2b6fd1e5c09463b137ea6ad1a563b2de87390794b4cd5e4c47ee80e",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "313de239f2b6fd1e5c09463b137ea6ad1a563b2de87390794b4cd5e4c47ee80e",
+      "status": "success",
+      "system": "TO(B-LR)"
+    },
+    {
+      "checksums": {
+        "config.json": "23e8d6e0358796512ec80d1b6b4c0a150c979cc6ceeb884758a9d80d48131701",
+        "diagnostics.json": "541e7e27cd3144d3b918d06771ffe3edb4255b322d7882ebf3aaabef1c312fc1",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "4b64e47b87e0fbd683817f04aba7c04504d74c9c294255d8b998da9ed0b3265a",
+        "predictions.npz": "3d440734e16d59b74a8caff5a1129d023e4be10b48e620962eda07189236f3f6",
+        "resolved_params.json": "3604945095f035496ef8433368a5c8986551998f685097b3141a98346526394d",
+        "training.npz": "6e094894d72833dcd263e4b9839035ad37c381b727b285b902f374ec7f707dd8"
+      },
+      "elapsed_seconds": 0.1905572999985452,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\319e008d22deec068acd8107ac4e809cc2c5817844dd6af5ebacdf97967a2fcd",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "319e008d22deec068acd8107ac4e809cc2c5817844dd6af5ebacdf97967a2fcd",
+      "status": "success",
+      "system": "CEO(RW-LR)"
+    },
+    {
+      "checksums": {
+        "config.json": "8c000e4239f1ae4317f1ee7410a1b52f8ebe20212b0fd72a7360b3e550599e61",
+        "diagnostics.json": "c4a63211a84ba78c9aae1c5ff4f76399be116856cff1009bf34c27ea77ceaec6",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "b38552e5db52fe5e8537d0b066aaab18d59ae83e343bf4672f4dd75c5ab797bf",
+        "predictions.npz": "b1606b97d882d389faf9e7f6375d5561d96af69ae84dd4203a163408540744e5",
+        "resolved_params.json": "72392324dfb5c9d4680ba2981b22ae874a8f84ea5eab08208f3d45702efa4a79",
+        "training.npz": "6e094894d72833dcd263e4b9839035ad37c381b727b285b902f374ec7f707dd8"
+      },
+      "elapsed_seconds": 0.29621490000135964,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\14d513b3b08b19f59c617a147edd582a9b8575cacf7c38f4c31971d0e56a1e47",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "14d513b3b08b19f59c617a147edd582a9b8575cacf7c38f4c31971d0e56a1e47",
+      "status": "success",
+      "system": "TO(RW-LR)"
+    },
+    {
+      "checksums": {
+        "config.json": "f7c8cbfb8d094a9cfeb059aa707adefda33aea9068f8e17c1d8dac9481e0cb10",
+        "diagnostics.json": "6e92069e90d7dddf7a8a9c29ee85ddf674b6e8d8c9d29cda1eed22a2bfb1222e",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "7d7134c120937f3e9dedb2eeea5a483e4102e76c2572faee3ae5160bdfabf51a",
+        "predictions.npz": "38adc5733ca46fbd29da66326f8193195f6b80d22b17f8d06c1c68bd48580b26",
+        "resolved_params.json": "7b788c5a88e3a3b199313c7ce8b545da2342819a6c88eb477ad17413c28ef0b0",
+        "training.npz": "6e094894d72833dcd263e4b9839035ad37c381b727b285b902f374ec7f707dd8"
+      },
+      "elapsed_seconds": 0.18767440000010538,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\9df8ed3a1700bc00300a63eeefb8d165599ce5e04b47284c095c787b70f2bb85",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "9df8ed3a1700bc00300a63eeefb8d165599ce5e04b47284c095c787b70f2bb85",
+      "status": "success",
+      "system": "CEO(B-RF)"
+    },
+    {
+      "checksums": {
+        "config.json": "fcd8f8bfb509ce0278991dc1375244142062c20e54b9ce152034d4cf78734afa",
+        "diagnostics.json": "8cd26f8f13176a23bf290069938a26f2b41a6e58bf0373c3a1de432169ccd051",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "26e2565351f6d0d9b6f46cfacbc4027e4a3b1cf6358d69931475b4f634c132ba",
+        "predictions.npz": "7a8d844dfd2302bcfee22859b704e1a7ef706927b269cb28890b7971cdc8870a",
+        "resolved_params.json": "a145d9a2f40d07222b6ca9e6310bce88d7b5fa5f29eb0e2e9a7f841283912265",
+        "training.npz": "6e094894d72833dcd263e4b9839035ad37c381b727b285b902f374ec7f707dd8"
+      },
+      "elapsed_seconds": 0.30343639999955485,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\63af6f66beb38d37ce8fe4b1e6fc9815809ec220ba135fde1f6656d6aca8c55d",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "63af6f66beb38d37ce8fe4b1e6fc9815809ec220ba135fde1f6656d6aca8c55d",
+      "status": "success",
+      "system": "TO(B-RF)"
+    },
+    {
+      "checksums": {
+        "config.json": "6c295bd5aeb7e213ed2ed78ca7f429f0ebf0212aeb8a246030823af24f36e7f9",
+        "diagnostics.json": "5eba494d0356fe05501558cddbf6a4fb093d2181114bdc80fa85af6f0b073521",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "a0267e4f154c2aefb41d25074f40c619e14a03e4d6b425f0a8faf852429da295",
+        "predictions.npz": "3c26bace1bdfddb8b55f0deed16350fd10509a3ea4fbfda7c73445cadc84ea04",
+        "resolved_params.json": "d4bc465f51fa6ff354ccab9892231694494b6b61c08ae72c753af9a76edff070",
+        "training.npz": "6e094894d72833dcd263e4b9839035ad37c381b727b285b902f374ec7f707dd8"
+      },
+      "elapsed_seconds": 0.1943675999991683,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\306d9aaf14b0a2aa589c6fd8b177c62d332654d953a052acd954c6293241d93e",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "306d9aaf14b0a2aa589c6fd8b177c62d332654d953a052acd954c6293241d93e",
+      "status": "success",
+      "system": "CEO(RW-RF)"
+    },
+    {
+      "checksums": {
+        "config.json": "b7e3516056de46812a459a577708648097bcdbe0d47a86197fe1da108adcdda9",
+        "diagnostics.json": "228214213b3b12fb792f9be7e780cb020599dea3e93c7462aca09b6d63ac2e10",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "d209e4801c3742598164b78a51367c7bfa13a635345969124e49cf2e421f43c7",
+        "predictions.npz": "8fbcaff69949e08b823e126ed28a3b3a33750b446dfb2bad8af62de485a81603",
+        "resolved_params.json": "f3ebb0c02ceeeaffd443dbd4b8e3d5beefdc13d869291ceaac5106d228115f33",
+        "training.npz": "6e094894d72833dcd263e4b9839035ad37c381b727b285b902f374ec7f707dd8"
+      },
+      "elapsed_seconds": 0.30369640000026266,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\e0005b0cfa29ac51ba3a1c52ecf878ffdaeb1e39f8d4706885bbf2b867f66470",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "e0005b0cfa29ac51ba3a1c52ecf878ffdaeb1e39f8d4706885bbf2b867f66470",
+      "status": "success",
+      "system": "TO(RW-RF)"
+    },
+    {
+      "checksums": {
+        "config.json": "dff9105e0e5dc1591f28610d8ee4b495486b97c3ca97303b4caa12d37f2b8ea4",
+        "diagnostics.json": "e8ab43c06dd9a1f37241a0c5d942ee8e7e54ff3ddd16144bb43992ac3d86beca",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "7b1dad765438af285fcc5bba0eea77e3b3b272f674fb18e4731760e15bae5b30",
+        "predictions.npz": "a6ef357556d4b0b9d8fb747ada5e17d0bd22a4512b1c9aa95fce3deb7a9c017a",
+        "resolved_params.json": "f388c06ffe2916e8427881be3eccd32692ce00a9a7d95af9e1146cc2a5f20c7d",
+        "training.npz": "6e094894d72833dcd263e4b9839035ad37c381b727b285b902f374ec7f707dd8"
+      },
+      "elapsed_seconds": 0.18590869999934512,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\795edf10d9dc71a51d40182546ade7604d2ce8cdf33fae400e4f82bfbbbe424a",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "795edf10d9dc71a51d40182546ade7604d2ce8cdf33fae400e4f82bfbbbe424a",
+      "status": "success",
+      "system": "CEO(NN)"
+    },
+    {
+      "checksums": {
+        "config.json": "0f1a2e4f30cb17854a4738f0d4f94c01e69ae3bd2e24034beaa06dfc08ac0d35",
+        "diagnostics.json": "699dcce06ad2391be4cea724007bfec8df4de052850f17e570b10e33b571928d",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "28b5fe25efb7d939d67fa790b7767b3f7393cb10771a1b7846d45c77991a72ff",
+        "predictions.npz": "57f50fa5ec791df8f30913d5b8b4bd8352ce48bedcc34e8f027debbf2fa8bc8f",
+        "resolved_params.json": "6382bf9e72a5f0a0740fb68f484b4564bd6998067541567e308970b8f5b3eb43",
+        "training.npz": "6e094894d72833dcd263e4b9839035ad37c381b727b285b902f374ec7f707dd8"
+      },
+      "elapsed_seconds": 0.2942170000005717,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\048754a6f46fd553b0fc14ae929c1c9051471032fd3db55d4296153e9e15153e",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "048754a6f46fd553b0fc14ae929c1c9051471032fd3db55d4296153e9e15153e",
+      "status": "success",
+      "system": "TO(NN)"
+    },
+    {
+      "checksums": {
+        "config.json": "5779aa0f8d8991b9cc67f51aa207618862c15a5cf7aef5d191bd8e6f175a265a",
+        "diagnostics.json": "36e9abac50c6297c71d64550c0c1523ba27171a180ee1f1bac7228fd92a88b64",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "618907b070862ed8073fa74b78e520568b7000d0ba3121881986f1856a90c2fc",
+        "predictions.npz": "7192ad86b910967eeaffe225eaec57f571084ed46e2e7f0d44e85e30c3b582fe",
+        "resolved_params.json": "beb40bf61647ca78b3b212e7fb7cacd8535e0d656ab123a145ba21ac22c4951d",
+        "training.npz": "6e094894d72833dcd263e4b9839035ad37c381b727b285b902f374ec7f707dd8"
+      },
+      "elapsed_seconds": 0.1782041999995272,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\66c892210cbe75ca339e44b4e9a9b371863271c31aa846ae7226daeceb26c097",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "66c892210cbe75ca339e44b4e9a9b371863271c31aa846ae7226daeceb26c097",
+      "status": "success",
+      "system": "CEO(ADB)"
+    },
+    {
+      "checksums": {
+        "config.json": "1aa27b07bde776f0525aad28d99112d3d78a8fe80e599f1a075864234d35f30b",
+        "diagnostics.json": "256b9ef4c623e472ff0ca2df3812cfe33137776dbf5c91ae80241a2cc18931cc",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "metrics.json": "b592f4980fd5d996a3a6fc9ad7d901f6cfbe685ec5ef9157963dc1ae30dd9ecd",
+        "predictions.npz": "2cada60c72b60317e485021698d7519675221368a944351bbff98fbaeb4cee11",
+        "resolved_params.json": "f861932b7e9d1829a44a4ae6b945a8a10485831d092199f4a01b8dc477a091a3",
+        "training.npz": "6e094894d72833dcd263e4b9839035ad37c381b727b285b902f374ec7f707dd8"
+      },
+      "elapsed_seconds": 0.2928219999994326,
+      "path": "D:\\FairLearn\\artifacts\\full-recipes-eg-contract\\f22787618c0d1eed698f885fa05d01adb02d178022779f9d8c560dfd2dd63039",
+      "peak_memory_bytes": null,
+      "peak_memory_reason": "Not measured by this stage runner",
+      "run_id": "f22787618c0d1eed698f885fa05d01adb02d178022779f9d8c560dfd2dd63039",
+      "status": "success",
+      "system": "TO(ADB)"
+    }
+  ],
+  "runtime_pilot": false,
+  "schema_version": 1,
+  "status": "passed",
+  "unexpected_failures": [],
+  "validator_sha256": "f0d6d62e9623dcfa97cdcb4d2cfb83a0a2640b93d98cd89c0b76b354371a5aae"
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "experiment_id": "phase1-smoke-v1",
+  "purpose": "correctness_smoke",
+  "datasets": ["german", "adult"],
+  "split_seed": 2000,
+  "training_seed": 1000,
+  "prediction_seed": 3000,
+  "sampler_seed": 5000,
+  "bootstrap_seed": 4000,
+  "threads": 6,
+  "encoding": "onehot",
+  "include_protected": true,
+  "split_manifest_root": "data/prepared/foundation-smoke/splits",
+  "artifact_root": "artifacts/phase1-smoke",
+  "methods": [
+    {"id": "B-LR", "family": "LR", "method": "baseline"},
+    {"id": "RW-LR", "family": "LR", "method": "reweighing"},
+    {"id": "B-RF", "family": "RF", "method": "baseline"},
+    {"id": "RW-RF", "family": "RF", "method": "reweighing"},
+    {"id": "NN", "family": "NN", "method": "neural", "params": {"num_epochs": 2}},
+    {"id": "ADB", "family": "ADB", "method": "neural", "params": {"num_epochs": 2}},
+    {"id": "EG-LR", "family": "LR", "method": "eg", "params": {"reduction": {"max_iter": 5}}},
+    {"id": "EG-RF", "family": "RF", "method": "eg", "params": {"reduction": {"max_iter": 5}}},
+    {"id": "URS-ADB", "family": "ADB", "method": "uniform_resampling", "params": {"num_epochs": 2}},
+    {"id": "RRS-ADB", "family": "ADB", "method": "weighted_resampling", "params": {"num_epochs": 2}}
+  ],
+  "postprocessor_parents": ["B-LR", "RW-LR", "B-RF", "RW-RF", "NN", "ADB"],
+  "postprocessors": ["CEO", "TO"]
+}

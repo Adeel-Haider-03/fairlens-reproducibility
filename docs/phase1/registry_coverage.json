@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "planning_only": true,
+  "protocol_frozen": false,
+  "bootstrap_seed": 4000,
+  "deterministic_lr_reuse": false,
+  "fit_count_note": "Nominal requests, not independent stochastic LR fits or runtime estimates; EG internal fits excluded",
+  "node_count": 33068,
+  "by_kind": {
+    "fit": 6484,
+    "legacy_fit": 20,
+    "legacy_task": 580,
+    "policy": 3820,
+    "postprocess_fit": 7028,
+    "prediction": 15136
+  },
+  "by_experiment": {
+    "A": {
+      "fit": 1920,
+      "legacy_fit": 0,
+      "legacy_task": 0,
+      "policy": 1200,
+      "postprocess_fit": 1800,
+      "prediction": 3720
+    },
+    "B": {
+      "fit": 640,
+      "legacy_fit": 0,
+      "legacy_task": 0,
+      "policy": 400,
+      "postprocess_fit": 600,
+      "prediction": 1240
+    },
+    "C": {
+      "fit": 2000,
+      "legacy_fit": 0,
+      "legacy_task": 0,
+      "policy": 2000,
+      "postprocess_fit": 3200,
+      "prediction": 5200
+    },
+    "D": {
+      "fit": 1920,
+      "legacy_fit": 0,
+      "legacy_task": 0,
+      "policy": 600,
+      "postprocess_fit": 1440,
+      "prediction": 3360
+    },
+    "P": {
+      "fit": 0,
+      "legacy_fit": 0,
+      "legacy_task": 0,
+      "policy": 0,
+      "postprocess_fit": 0,
+      "prediction": 1680
+    },
+    "F": {
+      "fit": 400,
+      "legacy_fit": 0,
+      "legacy_task": 0,
+      "policy": 0,
+      "postprocess_fit": 640,
+      "prediction": 1040
+    },
+    "G": {
+      "fit": 192,
+      "legacy_fit": 0,
+      "legacy_task": 0,
+      "policy": 60,
+      "postprocess_fit": 144,
+      "prediction": 336
+    },
+    "L": {
+      "fit": 0,
+      "legacy_fit": 0,
+      "legacy_task": 580,
+      "policy": 0,
+      "postprocess_fit": 0,
+      "prediction": 0
+    },
+    "L_D18": {
+      "fit": 0,
+      "legacy_fit": 20,
+      "legacy_task": 0,
+      "policy": 0,
+      "postprocess_fit": 0,
+      "prediction": 0
+    }
+  },
+  "a_to_d_nominal_parent_fits": 6036,
+  "a_to_d_without_d17": 5484,
+  "a_to_d_core_postprocessor_fits": 5904,
+  "additional_f_parent_fits": 320,
+  "additional_g_parent_fits": 128,
+  "legacy_d18_baseline_fits": 20,
+  "registry_sha256": "a59ade2dc9241c0235b80ab3cdf0bb43671eea25b7fac17ed1736a8dc2f76d15",
+  "nodes_file": "nodes-a59ade2dc9241c02.jsonl"
+}

@@ -1,0 +1,30 @@
+{
+  "end_to_end_fixture": "Synthetic adverse-outcome data with actual RF, reweighted RF, archived ADB worker, three raw CEO fits and the validation-only guard.",
+  "kind": "track_l_favorable_label_fixture_checks",
+  "module_hashes": {
+    "test_check_favorable_labels": "c3dd740ce4c5c449725c611ddd4a1be77236eb420534f159a2ecc26943a00ccb",
+    "test_legacy_accounting": "6afac802b239c438f0aba5761521ebb74f3e2189c08c936e5925a8503e8afe5e",
+    "test_legacy_balancing": "3cd545f1df9a2f9ab121e52fdebfff8ffd04a5e5ed5d6a46b8e293ee285b42e0",
+    "test_legacy_compatibility": "aa8f951901d9f435a8223f9b73894451dcaef6508cb85e68e1b8e8a648097737",
+    "test_legacy_favorable_audit": "b5247fafc232fe7e3eb5487c354a2b0739cda27256b81901b0289dab31412fbe",
+    "test_legacy_favorable_labels": "568a829b81a3e50e9e062921e0fef7f8b345a414d48dc1e695bc2a7d580100b3",
+    "test_legacy_favorable_pipeline": "1333c583511dbc293c8730930ba91d0e8754cb43f2aa2774e7bf9cd311b86a7f",
+    "test_legacy_partitions": "ecfb8f4e658c8eab556dcfe1ef15ba562da29a6720d04f61167bf08c66ff1a66",
+    "test_legacy_pilot_audit": "c75b3fef32a52b642d7a08802db7378516f8c86af38313d935469f2dc44251cf",
+    "test_legacy_rung_protocol": "018b2c60789c027e683001c767b966f86f55ffae004b3ca5af2668e7fbb331d5",
+    "test_registry": "1219ab06443a9124c9d2cad1608cedce69640d0a0bc16226fafaddc53a5f16ae",
+    "test_run_legacy_pilot": "1d51aacfe108dde94aba4234df829dd9b88d228366aacf61e4ef4ae3d4f354bf"
+  },
+  "preparation_report_sha256": "8fb0467f430fb6aa29e5d5d837797934050f0235b86a2ebb2c3ab8240ff23875",
+  "report_id": "228809c29467d25188bb7bb4db281a3af01979313965acff7afff4f863b5156b",
+  "research_dataset_predictor_fits": 0,
+  "rung_source_hashes": {
+    "check_favorable_labels": "805c3ac963d559b9a1ce82d3ada288b656aed271a2e0ef23bd80f66be8e7f864",
+    "legacy_favorable_audit": "3205864eca017e87c87840d91b3fc6de858fb1e3f2691e47d5b4f80c47eff8a4",
+    "legacy_favorable_labels": "9dceb1bea4236b26385f9ba21fb17038628ebebcbe800a3548eb8551d697f457"
+  },
+  "skipped": 0,
+  "tests_passed": 70,
+  "transcript": "artifacts/phase2-favorable-label-fixtures/tests.txt",
+  "transcript_sha256": "fabfdb441b6e6afafa72ce22647fe6366671d5669e3eee7854b717e2e9596078"
+}

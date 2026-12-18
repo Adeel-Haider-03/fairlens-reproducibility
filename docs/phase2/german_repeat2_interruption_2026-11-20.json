@@ -1,0 +1,18 @@
+{
+  "controller_exit_record_present": false,
+  "evidence": "The former terminal session was unavailable. No final sidecars or selected stage directories existed at inspection. The precise cause and resource consumption are unknown.",
+  "existing_selected_stage_directories": 0,
+  "kind": "interrupted_pilot_controller",
+  "last_log_entry": "TensorFlow import warning",
+  "manifest_id": "0b2a403dd197c243037a95715e35d2b2cd671bdc254fca455be4f06636b2f750",
+  "measurement_directory": "artifacts/phase2-measurements-eg-contract/german-r2-575d035c8387",
+  "recovery": "New measured worker for the same explicit selection. Retain the unfinished controller directory separately.",
+  "retained_files_sha256": {
+    "request.json": "57eb2eb753c3c7bb001d2e4c20a37e529d804dcf709ec31b9fbb4768f49184b7",
+    "worker.log": "03d241cd123e71ba551cefa48a18cd9bd9bc4e6b51f6a1a409db08f145daf400"
+  },
+  "selected_stage_count": 61,
+  "status": "incomplete",
+  "store_lease_present": false,
+  "worker_measurement_present": false
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "track_l_stage_interruption",
+  "failure_class": "infrastructure",
+  "binding_id": "ba8ed55125c60759678ba61126e1bb9fa9025bb902ff60e5605583cc3631afc2",
+  "previous_run_id": "dd20b7bfa8fc11df132198e1ce6f2274bc5b02fa4d62dbb31d172971368f4fbe",
+  "previous_status_sha256": "c06cf11de2596bc82f2671f6d9de8bbbc9cd3c8e0bfa6a9d7e22d503e9bca02e",
+  "stage": "adb",
+  "stage_run_id": "bfd8c169cd1f5f7730a06b95fa192f703627a898ac0742e3cdbda1808d110f50",
+  "task": {
+    "dataset": "taiwan",
+    "family": "LightGBM",
+    "rung": "joint_60_20_20_split",
+    "legacy_seed": 45
+  },
+  "recorded_error": {
+    "type": "NotADirectoryError",
+    "windows_error": 267,
+    "temporary_file": "worker.log",
+    "adb_elapsed_seconds": 4064.6571217000164,
+    "process_tree_max_poll_gap_seconds": 4038.6346532999887
+  },
+  "power_events": {
+    "source": "Laptop A Windows System log, Microsoft-Windows-Kernel-Power 42 and Microsoft-Windows-Power-Troubleshooter 1",
+    "sleep_reason": "Battery",
+    "sleep_utc": "2026-12-14T05:32:09.1025462Z",
+    "wake_utc": "2026-12-14T06:39:27.4050458Z"
+  },
+  "reason": "The ADB worker returned no usable predictions following a Windows temporary-file error. Battery-triggered sleep overlapped this attempt and the monitoring gap. The precise cause of the file error is unknown.",
+  "reuse": ["baseline", "reweighing"],
+  "retry": ["adb", "ceo_fnr", "ceo_fpr", "ceo_weighted", "historical_guard"]
+}

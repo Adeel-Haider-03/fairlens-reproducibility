@@ -1,0 +1,5 @@
+# Validated local data/preprocessing/split foundation only.
+# This is NOT the full research environment lock (Phase 1 still requires it).
+numpy==1.26.4
+pandas==3.0.1
+scikit-learn==1.8.0

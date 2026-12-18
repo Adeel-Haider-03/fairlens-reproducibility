@@ -1,0 +1,156 @@
+{
+  "binding": {
+    "freeze_status": "not_frozen",
+    "gates": {
+      "path": "docs/phase2/campaign-gates-eg-contract.json",
+      "sha256": "0431942aaff4fc2f2935f942bfd6264988a5bc1777dfe5c5b2737ce70eaa51d8"
+    },
+    "manifest": {
+      "path": "data/prepared/campaign/manifest-0b2a403dd197c243.json",
+      "sha256": "c26db2024a4925ed2780a890931f6f5b1c61987a094d00657744d8ad956be293"
+    },
+    "manifest_id": "0b2a403dd197c243037a95715e35d2b2cd671bdc254fca455be4f06636b2f750",
+    "verified_gate_evidence": [
+      "full_recipes",
+      "reference_environment"
+    ]
+  },
+  "digest_encoding": "UTF-8 compact JSON object sorted by POSIX path, with each value the SHA-256 hex digest of the raw file.",
+  "fit_calls": 0,
+  "frozen_regression": {
+    "file_count": 250,
+    "stages_verified": 31,
+    "store_relative_path_hash_map_sha256": "6eaf0354c62b40bf9a80c004db8c8e4c05e492346be73c4d17b505c428104612",
+    "summary": {
+      "path": "artifacts/phase2-eg-contract/summary-589971439590a18f.json",
+      "sha256": "cce63f8a064ebb04066b9982605f59f575bf0aeea3f8e376c1cb1d4a8f098155"
+    }
+  },
+  "historical_compas_attempts": {
+    "diagnostic": {
+      "path": "artifacts/phase2-probability-diagnostic/851e944548ff6b4fab1e0f172a00cc3f4ac27f1b335e2429caf93f7abf704c44",
+      "payload_sha256": {
+        "config.json": "78ef58106806f73e97233cfc4fd6c4ce9117dca5b5dfb4be9b99d803b0872093",
+        "failure.json": "c8dbe7a26a5823b94157f165a2631752a87fc4597a84b514cc577c50a0808a95",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "run_id": "851e944548ff6b4fab1e0f172a00cc3f4ac27f1b335e2429caf93f7abf704c44",
+      "status": "failed",
+      "status_sha256": "7ed20973018b87f438b5922984fa6c0ed34cdac3aeb6f83efea1332b3a8f887b"
+    },
+    "original_failure": {
+      "path": "artifacts/phase2-pilot/e8e1e8f72cb3240fb350858c2d7973d8fd0c4e746dc678deafb03a6c4b3aa882",
+      "payload_sha256": {
+        "config.json": "c922fb598617588720ff13ecb81d5f701fa1e340380e88d5edd23779021d7389",
+        "failure.json": "2db979230bc06940d4d533c7a88f62338eb556a7b3b97e23ad839137dc2d834b",
+        "logs.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "run_id": "e8e1e8f72cb3240fb350858c2d7973d8fd0c4e746dc678deafb03a6c4b3aa882",
+      "status": "failed",
+      "status_sha256": "5e567886b06b3e3fe320f295df5753c6b74a14016b2cec9c94d654a8a0bfd509"
+    }
+  },
+  "historical_files": {
+    "completed_reference_inventory": {
+      "exact_directory_file_memberships": {
+        "artifacts/full-recipes": 333
+      },
+      "individual_files": [
+        "data/prepared/campaign/manifest-61dbdf39bc035559.json",
+        "docs/phase1/campaign-gates.json",
+        "docs/phase1/environment-e73d630ffcd54022.json",
+        "docs/phase1/full-recipes-e68eb285569a3a1d.json"
+      ],
+      "sorted_path_hash_map_sha256": "082923d4a0f61d501d949bcd2353e46c4aead544073f54e1137194aa2b589dd4",
+      "verified_files": 337
+    },
+    "original_inventory": {
+      "exact_directory_file_memberships": {
+        "artifacts/phase1-policies": 227,
+        "artifacts/phase1-smoke": 381
+      },
+      "individual_files": [
+        "notebook/Image_Dataset.ipynb"
+      ],
+      "sorted_path_hash_map_sha256": "6fd131b65f92029b4d8e9aa9fe0215c65f481d788d17a4f81dc68183ad63a8a4",
+      "verified_files": 609
+    }
+  },
+  "inputs": {
+    "diagnostic_record": {
+      "path": "docs/phase2/eg_probability_diagnostic_2026-11-19.json",
+      "sha256": "9f2d0abc24799e839a573e43780302aa8cc096b425a5d664a338c821a53afe73"
+    },
+    "phase1_inventory": {
+      "path": "docs/phase1/checkpoint_preservation_before.json",
+      "sha256": "6ae8bd2424a387c0e35bc397cf12c76326dbb09c53635e4577340497953a4b38"
+    },
+    "phase2_inventory": {
+      "path": "docs/phase2/preservation_before.json",
+      "sha256": "0b4d35171b72be124c0f8c44b02fca5cf981c84c480a6e32b2a50719af337464"
+    },
+    "prior_checkpoint": {
+      "path": "docs/phase2/checkpoint_integrity_2026-11-20.json",
+      "sha256": "dccfa2eff5c6443841e663d771774365538be4dfa0af645d9846d13cfc3a6295"
+    },
+    "prior_inventory_check": {
+      "path": "docs/phase2/preservation_german_checkpoint_2026-11-19.json",
+      "sha256": "9db6b6383bc2629e7571042fe3ba07e379dc944c5b16ac004dcbf3eab7bf51c6"
+    },
+    "regression_record": {
+      "path": "docs/phase2/eg_probability_regression_2026-11-20.json",
+      "sha256": "0ce194f6175a87ebea69c687d23816cefcbce17a28ca4584fc057ca13053af28"
+    }
+  },
+  "kind": "compas_corrected_source_checkpoint_preservation",
+  "legacy_archive": {
+    "archive": {
+      "path": "D:/FairLearn-archives/fairlens-pre-research-2026-11-16.zip",
+      "sha256": "9e50ffc5674db7b8a3a891026e80fb72f089809fa51a8e5e6e1ea36e568a6b72"
+    },
+    "archive_bytes": 13518076,
+    "embedded_manifest_matches_sidecar": true,
+    "inventory": {
+      "path": "D:/FairLearn-archives/fairlens-pre-research-2026-11-16.manifest.json",
+      "sha256": "788051d5954e4de9c2068693c87fa2cfcb4e4dc44fa3f78adcb692c7b60ea0c7"
+    },
+    "payload_members_verified": 65,
+    "record": {
+      "path": "docs/phase0/implementation_start_2026-11-16.md",
+      "sha256": "aa79836b8ea2f66a4ef4de9ef020271708181b7339b3d954f86eacb95a5e5851"
+    }
+  },
+  "notebook": {
+    "path": "notebook/Image_Dataset.ipynb",
+    "sha256": "3e46a6744a11c251fbd4c08cf21874e5c5c1d5fc2190a642b41a2a10d4a9bc24"
+  },
+  "schema_version": 1,
+  "scope": "SHA-256 and file-membership checks after the three corrected-source COMPAS workers. The regression digest covers only its already-existing summary and 31 stage directories. Scientific outputs and campaign gates are verified here only to the extent listed.",
+  "source_archives": [
+    {
+      "archive": {
+        "path": "artifacts/source-snapshots/reference-1674edcd56ad922a.zip",
+        "sha256": "363f8ff8e28d7c2be34c4f96c8f7b7db6ecf5ed6aae608ea3ed38f40e8cee60b"
+      },
+      "archive_bytes": 4449327,
+      "inventory": {
+        "path": "docs/phase2/reference_source_snapshot_2026-11-19.json",
+        "sha256": "c7d4fdd020c7fed9646409575739892b4f3b1cee1c76807847bea04db4c0a947"
+      },
+      "members_verified": 72
+    },
+    {
+      "archive": {
+        "path": "artifacts/source-snapshots/reference-ad86ad3675c4e2de.zip",
+        "sha256": "4f5b9f8bf3313c5efaeddbc04e50360b1770480ad56d7eeb54548a4f13ad4346"
+      },
+      "archive_bytes": 4469481,
+      "inventory": {
+        "path": "docs/phase2/corrected_source_snapshot_2026-11-20.json",
+        "sha256": "a64fa146db04b8cc8144ecb6e2447d863536de588e8229d9cb4f6872b71c6596"
+      },
+      "members_verified": 77
+    }
+  ],
+  "status": "passed"
+}

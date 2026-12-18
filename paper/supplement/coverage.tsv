@@ -1,0 +1,297 @@
+dataset	design	system	planned	completed	failed_fits	blocked_fits	failed	blocked	distinct_score_vectors	distinct_decision_vectors	training_seed_insensitivity_verified	source
+german	A	ADB	30	30	0	0	0	0	30	30	False	german-a-c2-9208894fbcabc48c.json
+german	B	ADB	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	B-LR	30	30	0	0	0	0	1	1	True	german-a-c1-lr-4d23cea7fe9ed8aa.json
+german	B	B-LR	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	B-LightGBM	30	30	0	0	0	0	1	1	False	german-a-c1-lightgbm-7d38dd4414115f2d.json
+german	B	B-LightGBM	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	B-RF	30	30	0	0	0	0	30	30	False	german-a-c1-rf-700d8e8cc020142f.json
+german	B	B-RF	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	B-TabNet	30	30	0	0	0	0	30	30	False	german-a-c1-tabnet-349ccc96a61b6c90.json
+german	B	B-TabNet	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	B-XGBoost	30	30	0	0	0	0	1	1	False	german-a-c1-xgboost-e338bc298cc8248e.json
+german	B	B-XGBoost	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	CEO(ADB)	30	29	1	0	0	1	29	28	False	german-a-c5-ceo-adb-ef65e2679508f3c6.json
+german	B	CEO(ADB)	10	3	7	0	0	7				german-b-1f7abbc7b2cfe2f4.json
+german	A	CEO(B-LR)	30	30	0	0	0	0	1	1	True	german-a-c5-ceo-b-lr-4c5def081c59372c.json
+german	B	CEO(B-LR)	10	7	3	0	0	3				german-b-1f7abbc7b2cfe2f4.json
+german	A	CEO(B-RF)	30	13	17	0	0	17	13	13	False	german-a-c5-ceo-b-rf-786336c7045864d7.json
+german	B	CEO(B-RF)	10	3	7	0	0	7				german-b-1f7abbc7b2cfe2f4.json
+german	A	CEO(NN)	30	30	0	0	0	0	30	29	False	german-a-c5-ceo-nn-ed335f15db2dcf7d.json
+german	B	CEO(NN)	10	8	2	0	0	2				german-b-1f7abbc7b2cfe2f4.json
+german	A	CEO(RW-LR)	30	30	0	0	0	0	1	1	True	german-a-c5-ceo-rw-lr-101d43dc5e4ebb08.json
+german	B	CEO(RW-LR)	10	7	3	0	0	3				german-b-1f7abbc7b2cfe2f4.json
+german	A	CEO(RW-RF)	30	16	14	0	0	14	16	15	False	german-a-c5-ceo-rw-rf-a10f2678e429265e.json
+german	B	CEO(RW-RF)	10	5	5	0	0	5				german-b-1f7abbc7b2cfe2f4.json
+german	A	EG-LR	30	30	0	0	0	0	1	1	True	german-a-c4-eg-lr-b-f47940a1c7b67a3b.json
+german	B	EG-LR	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	EG-RF	30	30	0	0	0	0	30	30	False	german-a-c4-eg-rf-b-110a0220046691ff.json
+german	B	EG-RF	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	Guard-LR[0]	30	30	0	0	0	0	26	25	False	german-a-s1-guard-0-5109d38c053f9680.json
+german	B	Guard-LR[0]	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	Guard-LR[100]	30	30	0	0	0	0	1	1	True	german-a-s1-guard-100-801d554439f9c5ef.json
+german	B	Guard-LR[100]	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	Guard-LR[25]	30	30	0	0	0	0	26	25	False	german-a-s1-guard-25-4fc70bdf99462cda.json
+german	B	Guard-LR[25]	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	Guard-LR[50]	30	30	0	0	0	0	1	1	True	german-a-s1-guard-50-28834f2983f906af.json
+german	B	Guard-LR[50]	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	Guard[0]	30	30	0	0	0	0	30	29	False	german-a-c7-guard-0-ceo-65709cc7aa784c64.json
+german	B	Guard[0]	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	Guard[100]	30	30	0	0	0	0	30	30	False	german-a-c7-guard-100-ceo-54f4fde698204d11.json
+german	B	Guard[100]	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	Guard[25]	30	30	0	0	0	0	30	29	False	german-a-c7-guard-25-ceo-13b3cdf0af8768ca.json
+german	B	Guard[25]	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	Guard[50]	30	30	0	0	0	0	30	30	False	german-a-c7-guard-50-ceo-106ceb23868cc7b3.json
+german	B	Guard[50]	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	Legacy adaptive CEO	30	30	0	0	0	0	30	30	False	german-a-s2-adaptive-ceo-09eabbad0fdecc4b.json
+german	B	Legacy adaptive CEO	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	NN	30	30	0	0	0	0	30	30	False	german-a-c2-9208894fbcabc48c.json
+german	B	NN	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	RRS-ADB	30	30	0	0	0	0	30	30	False	german-a-c3-rrs-adb-16e039ce9349c19a.json
+german	B	RRS-ADB	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	RW-LR	30	30	0	0	0	0	1	1	True	german-a-c1-lr-4d23cea7fe9ed8aa.json
+german	B	RW-LR	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	RW-LightGBM	30	30	0	0	0	0	1	1	False	german-a-c1-lightgbm-7d38dd4414115f2d.json
+german	B	RW-LightGBM	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	RW-RF	30	30	0	0	0	0	30	30	False	german-a-c1-rf-700d8e8cc020142f.json
+german	B	RW-RF	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	RW-TabNet	30	30	0	0	0	0	30	30	False	german-a-c1-tabnet-349ccc96a61b6c90.json
+german	B	RW-TabNet	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	RW-XGBoost	30	30	0	0	0	0	1	1	False	german-a-c1-xgboost-e338bc298cc8248e.json
+german	B	RW-XGBoost	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	TO(ADB)	30	30	0	0	0	0	30	30	False	german-a-c5-to-adb-88ffc71cc0a1a22d.json
+german	B	TO(ADB)	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	TO(B-LR)	30	30	0	0	0	0	1	1	True	german-a-c5-to-b-lr-cac57a348607fb3e.json
+german	B	TO(B-LR)	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	TO(B-RF)	30	30	0	0	0	0	30	30	False	german-a-c5-to-b-rf-37f4b3416c2aac90.json
+german	B	TO(B-RF)	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	TO(NN)	30	30	0	0	0	0	30	30	False	german-a-c5-to-nn-db9a964459fa18b0.json
+german	B	TO(NN)	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	TO(RW-LR)	30	30	0	0	0	0	1	1	True	german-a-c5-to-rw-lr-f3adfee9bd947ef2.json
+german	B	TO(RW-LR)	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	TO(RW-RF)	30	30	0	0	0	0	30	30	False	german-a-c5-to-rw-rf-3101f06498c95764.json
+german	B	TO(RW-RF)	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+german	A	URS-ADB	30	30	0	0	0	0	30	30	False	german-a-c3-rrs-urs-bbc8977ac84a28cd.json
+german	B	URS-ADB	10	10	0	0	0	0				german-b-1f7abbc7b2cfe2f4.json
+compas	A	ADB	30	30	0	0	0	0	30	30	False	compas-a-c2-7d56c6d5f8bae063.json
+compas	B	ADB	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	B-LR	30	30	0	0	0	0	1	1	True	compas-a-c1-lr-bfb91f63cc28a3cb.json
+compas	B	B-LR	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	B-LightGBM	30	30	0	0	0	0	1	1	False	compas-a-c1-lightgbm-5f3f08661fe8eac8.json
+compas	B	B-LightGBM	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	B-RF	30	30	0	0	0	0	30	30	False	compas-a-c1-rf-a597a4ee8fd70df3.json
+compas	B	B-RF	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	B-TabNet	30	30	0	0	0	0	30	30	False	compas-a-c1-tabnet-4144689b46ae3419.json
+compas	B	B-TabNet	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	B-XGBoost	30	30	0	0	0	0	1	1	False	compas-a-c1-xgboost-5b4e8d7be2ef4e26.json
+compas	B	B-XGBoost	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	CEO(ADB)	30	30	0	0	0	0	30	30	False	compas-a-c5-ceo-adb-1c36cb65746ec98e.json
+compas	B	CEO(ADB)	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	CEO(B-LR)	30	30	0	0	0	0	1	1	True	compas-a-c5-ceo-b-lr-22cbb05fdf2ee974.json
+compas	B	CEO(B-LR)	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	CEO(B-RF)	30	30	0	0	0	0	30	30	False	compas-a-c5-ceo-b-rf-35b2df326f7494c5.json
+compas	B	CEO(B-RF)	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	CEO(NN)	30	30	0	0	0	0	30	30	False	compas-a-c5-ceo-nn-31ec58b4d8f97564.json
+compas	B	CEO(NN)	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	CEO(RW-LR)	30	30	0	0	0	0	1	1	True	compas-a-c5-ceo-rw-lr-8d5ba709636d4f8f.json
+compas	B	CEO(RW-LR)	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	CEO(RW-RF)	30	30	0	0	0	0	30	30	False	compas-a-c5-ceo-rw-rf-4fb46d938d1f6ad7.json
+compas	B	CEO(RW-RF)	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	EG-LR	30	30	0	0	0	0	1	1	True	compas-a-c4-eg-lr-b-25bcb62e8f47a276.json
+compas	B	EG-LR	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	EG-RF	30	30	0	0	0	0	30	30	False	compas-a-c4-eg-rf-b-ec9de36240a89066.json
+compas	B	EG-RF	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	Guard-LR[0]	30	30	0	0	0	0	30	30	False	compas-a-s1-guard-0-88b9df81d6565816.json
+compas	B	Guard-LR[0]	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	Guard-LR[100]	30	30	0	0	0	0	30	30	False	compas-a-s1-guard-100-0b9581b46377fb4e.json
+compas	B	Guard-LR[100]	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	Guard-LR[25]	30	30	0	0	0	0	30	30	False	compas-a-s1-guard-25-0abdd78e26e3fcab.json
+compas	B	Guard-LR[25]	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	Guard-LR[50]	30	30	0	0	0	0	30	30	False	compas-a-s1-guard-50-668cda40a7765c5f.json
+compas	B	Guard-LR[50]	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	Guard[0]	30	30	0	0	0	0	30	30	False	compas-a-c7-guard-0-ceo-9f1f25353b90e98f.json
+compas	B	Guard[0]	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	Guard[100]	30	30	0	0	0	0	30	30	False	compas-a-c7-guard-100-ceo-3c1aa005a8ee6b10.json
+compas	B	Guard[100]	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	Guard[25]	30	30	0	0	0	0	30	30	False	compas-a-c7-guard-25-ceo-2058cf94493c83ed.json
+compas	B	Guard[25]	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	Guard[50]	30	30	0	0	0	0	30	30	False	compas-a-c7-guard-50-ceo-1d62899b9ca9df7b.json
+compas	B	Guard[50]	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	Legacy adaptive CEO	30	30	0	0	0	0	30	30	False	compas-a-s2-adaptive-ceo-b43c592c3e68d6dc.json
+compas	B	Legacy adaptive CEO	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	NN	30	30	0	0	0	0	30	30	False	compas-a-c2-7d56c6d5f8bae063.json
+compas	B	NN	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	RRS-ADB	30	30	0	0	0	0	30	30	False	compas-a-c3-rrs-adb-e08a07cf7e8634ba.json
+compas	B	RRS-ADB	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	RW-LR	30	30	0	0	0	0	1	1	True	compas-a-c1-lr-bfb91f63cc28a3cb.json
+compas	B	RW-LR	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	RW-LightGBM	30	30	0	0	0	0	1	1	False	compas-a-c1-lightgbm-5f3f08661fe8eac8.json
+compas	B	RW-LightGBM	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	RW-RF	30	30	0	0	0	0	30	30	False	compas-a-c1-rf-a597a4ee8fd70df3.json
+compas	B	RW-RF	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	RW-TabNet	30	30	0	0	0	0	30	30	False	compas-a-c1-tabnet-4144689b46ae3419.json
+compas	B	RW-TabNet	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	RW-XGBoost	30	30	0	0	0	0	1	1	False	compas-a-c1-xgboost-5b4e8d7be2ef4e26.json
+compas	B	RW-XGBoost	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	TO(ADB)	30	30	0	0	0	0	30	30	False	compas-a-c5-to-adb-eebdb380cf10db5d.json
+compas	B	TO(ADB)	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	TO(B-LR)	30	30	0	0	0	0	1	1	True	compas-a-c5-to-b-lr-3a41bb489be90eac.json
+compas	B	TO(B-LR)	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	TO(B-RF)	30	30	0	0	0	0	30	30	False	compas-a-c5-to-b-rf-c2a9add791f838f1.json
+compas	B	TO(B-RF)	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	TO(NN)	30	30	0	0	0	0	30	30	False	compas-a-c5-to-nn-e5def55a0a479d67.json
+compas	B	TO(NN)	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	TO(RW-LR)	30	30	0	0	0	0	1	1	True	compas-a-c5-to-rw-lr-34fe48a5eacc13fb.json
+compas	B	TO(RW-LR)	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	TO(RW-RF)	30	30	0	0	0	0	30	30	False	compas-a-c5-to-rw-rf-5ecd3abb4d81abfb.json
+compas	B	TO(RW-RF)	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+compas	A	URS-ADB	30	30	0	0	0	0	30	30	False	compas-a-c3-rrs-urs-314415acce927225.json
+compas	B	URS-ADB	10	10	0	0	0	0				compas-b-61962fd45c5f6ab1.json
+taiwan	A	ADB	30	30	0	0	0	0	30	30	False	taiwan-a-c2-24aa52331003e59c.json
+taiwan	B	ADB	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	B-LR	30	30	0	0	0	0	1	1	True	taiwan-a-c1-lr-871be82f987a4af3.json
+taiwan	B	B-LR	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	B-LightGBM	30	30	0	0	0	0	1	1	False	taiwan-a-c1-lightgbm-cbd242b8783e8a1a.json
+taiwan	B	B-LightGBM	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	B-RF	30	30	0	0	0	0	30	30	False	taiwan-a-c1-rf-df000edad72e9c38.json
+taiwan	B	B-RF	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	B-TabNet	30	30	0	0	0	0	30	30	False	taiwan-a-c1-tabnet-20bff05805b8440f.json
+taiwan	B	B-TabNet	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	B-XGBoost	30	30	0	0	0	0	1	1	False	taiwan-a-c1-xgboost-85fbeb4ec45005a5.json
+taiwan	B	B-XGBoost	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	CEO(ADB)	30	30	0	0	0	0	30	30	False	taiwan-a-c5-ceo-adb-86982a47add64d0c.json
+taiwan	B	CEO(ADB)	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	CEO(B-LR)	30	30	0	0	0	0	1	1	True	taiwan-a-c5-ceo-b-lr-f2abd6276a70f4a6.json
+taiwan	B	CEO(B-LR)	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	CEO(B-RF)	30	30	0	0	0	0	30	30	False	taiwan-a-c5-ceo-b-rf-d536d0037dc49c3b.json
+taiwan	B	CEO(B-RF)	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	CEO(NN)	30	30	0	0	0	0	30	30	False	taiwan-a-c5-ceo-nn-8bc907784e31337b.json
+taiwan	B	CEO(NN)	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	CEO(RW-LR)	30	30	0	0	0	0	1	1	True	taiwan-a-c5-ceo-rw-lr-f833f133b6ee1d87.json
+taiwan	B	CEO(RW-LR)	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	CEO(RW-RF)	30	30	0	0	0	0	30	30	False	taiwan-a-c5-ceo-rw-rf-f8ae12d14e586cd1.json
+taiwan	B	CEO(RW-RF)	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	EG-LR	30	30	0	0	0	0	1	1	True	taiwan-a-c4-eg-lr-b-a3acd802090a1793.json
+taiwan	B	EG-LR	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	EG-RF	30	30	0	0	0	0	30	30	False	taiwan-a-c4-eg-rf-b-cb28352b8a3d9b56.json
+taiwan	B	EG-RF	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	Guard-LR[0]	30	30	0	0	0	0	30	30	False	taiwan-a-s1-guard-0-93aa5c68214b093e.json
+taiwan	B	Guard-LR[0]	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	Guard-LR[100]	30	30	0	0	0	0	30	30	False	taiwan-a-s1-guard-100-afca8682cd4d6615.json
+taiwan	B	Guard-LR[100]	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	Guard-LR[25]	30	30	0	0	0	0	30	30	False	taiwan-a-s1-guard-25-a373a44f26396734.json
+taiwan	B	Guard-LR[25]	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	Guard-LR[50]	30	30	0	0	0	0	30	30	False	taiwan-a-s1-guard-50-34f7706cd9716122.json
+taiwan	B	Guard-LR[50]	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	Guard[0]	30	30	0	0	0	0	30	30	False	taiwan-a-c7-guard-0-ceo-9d13f357106e0b67.json
+taiwan	B	Guard[0]	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	Guard[100]	30	30	0	0	0	0	30	30	False	taiwan-a-c7-guard-100-ceo-daa99bb22a061494.json
+taiwan	B	Guard[100]	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	Guard[25]	30	30	0	0	0	0	30	30	False	taiwan-a-c7-guard-25-ceo-ed9d793a566dcac8.json
+taiwan	B	Guard[25]	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	Guard[50]	30	30	0	0	0	0	30	30	False	taiwan-a-c7-guard-50-ceo-ad13ae329800c61c.json
+taiwan	B	Guard[50]	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	Legacy adaptive CEO	30	30	0	0	0	0	30	30	False	taiwan-a-s2-adaptive-ceo-76d21af589d8cdb7.json
+taiwan	B	Legacy adaptive CEO	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	NN	30	30	0	0	0	0	30	30	False	taiwan-a-c2-24aa52331003e59c.json
+taiwan	B	NN	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	RRS-ADB	30	30	0	0	0	0	30	30	False	taiwan-a-c3-rrs-adb-3105a4fada788b04.json
+taiwan	B	RRS-ADB	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	RW-LR	30	30	0	0	0	0	1	1	True	taiwan-a-c1-lr-871be82f987a4af3.json
+taiwan	B	RW-LR	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	RW-LightGBM	30	30	0	0	0	0	1	1	False	taiwan-a-c1-lightgbm-cbd242b8783e8a1a.json
+taiwan	B	RW-LightGBM	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	RW-RF	30	30	0	0	0	0	30	30	False	taiwan-a-c1-rf-df000edad72e9c38.json
+taiwan	B	RW-RF	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	RW-TabNet	30	30	0	0	0	0	30	30	False	taiwan-a-c1-tabnet-20bff05805b8440f.json
+taiwan	B	RW-TabNet	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	RW-XGBoost	30	30	0	0	0	0	1	1	False	taiwan-a-c1-xgboost-85fbeb4ec45005a5.json
+taiwan	B	RW-XGBoost	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	TO(ADB)	30	30	0	0	0	0	30	30	False	taiwan-a-c5-to-adb-ec90c45f11ff1dec.json
+taiwan	B	TO(ADB)	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	TO(B-LR)	30	30	0	0	0	0	1	1	True	taiwan-a-c5-to-b-lr-e6307d37defb70af.json
+taiwan	B	TO(B-LR)	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	TO(B-RF)	30	30	0	0	0	0	30	30	False	taiwan-a-c5-to-b-rf-6b76a4002fd88511.json
+taiwan	B	TO(B-RF)	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	TO(NN)	30	30	0	0	0	0	30	30	False	taiwan-a-c5-to-nn-1ebb1dc92afff058.json
+taiwan	B	TO(NN)	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	TO(RW-LR)	30	30	0	0	0	0	1	1	True	taiwan-a-c5-to-rw-lr-f3af48f36e48d3fb.json
+taiwan	B	TO(RW-LR)	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	TO(RW-RF)	30	30	0	0	0	0	30	30	False	taiwan-a-c5-to-rw-rf-ac505831d99f688d.json
+taiwan	B	TO(RW-RF)	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+taiwan	A	URS-ADB	30	30	0	0	0	0	30	30	False	taiwan-a-c3-rrs-urs-8463d786e074d299.json
+taiwan	B	URS-ADB	10	10	0	0	0	0				taiwan-b-21348a69e55b9fbb.json
+adult	A	ADB	30	30	0	0	0	0	30	30	False	adult-a-c2-244c63c5a60d43d7.json
+adult	B	ADB	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	B-LR	30	30	0	0	0	0	1	1	True	adult-a-c1-lr-b8b48233c59b80ad.json
+adult	B	B-LR	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	B-LightGBM	30	30	0	0	0	0	1	1	False	adult-a-c1-lightgbm-a70203d5e58a3549.json
+adult	B	B-LightGBM	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	B-RF	30	30	0	0	0	0	30	30	False	adult-a-c1-rf-ea1b1202c4ddc166.json
+adult	B	B-RF	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	B-TabNet	30	30	0	0	0	0	30	30	False	adult-a-c1-tabnet-a5f3ff133c067463.json
+adult	B	B-TabNet	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	B-XGBoost	30	30	0	0	0	0	1	1	False	adult-a-c1-xgboost-cb525de5bd029a89.json
+adult	B	B-XGBoost	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	CEO(ADB)	30	30	0	0	0	0	30	30	False	adult-a-c5-ceo-adb-c17277b81138763d.json
+adult	B	CEO(ADB)	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	CEO(B-LR)	30	30	0	0	0	0	1	1	True	adult-a-c5-ceo-b-lr-dd54ecf7d485a65f.json
+adult	B	CEO(B-LR)	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	CEO(B-RF)	30	30	0	0	0	0	30	30	False	adult-a-c5-ceo-b-rf-caffcbb4e44489f4.json
+adult	B	CEO(B-RF)	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	CEO(NN)	30	30	0	0	0	0	30	30	False	adult-a-c5-ceo-nn-3f279a8df6db4a4a.json
+adult	B	CEO(NN)	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	CEO(RW-LR)	30	30	0	0	0	0	1	1	True	adult-a-c5-ceo-rw-lr-014df5d06bcdc7e0.json
+adult	B	CEO(RW-LR)	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	CEO(RW-RF)	30	30	0	0	0	0	30	30	False	adult-a-c5-ceo-rw-rf-ca73e3e1adfe0b2b.json
+adult	B	CEO(RW-RF)	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	EG-LR	30	30	0	0	0	0	1	1	True	adult-a-c4-eg-lr-b-1bf40725bd689656.json
+adult	B	EG-LR	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	EG-RF	30	30	0	0	0	0	30	30	False	adult-a-c4-eg-rf-b-fc11fc7cb5b3a3a2.json
+adult	B	EG-RF	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	Guard-LR[0]	30	30	0	0	0	0	30	30	False	adult-a-s1-guard-0-d20affca3014f672.json
+adult	B	Guard-LR[0]	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	Guard-LR[100]	30	30	0	0	0	0	30	30	False	adult-a-s1-guard-100-e6a6b9c689ccb87a.json
+adult	B	Guard-LR[100]	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	Guard-LR[25]	30	30	0	0	0	0	30	30	False	adult-a-s1-guard-25-210607bc78d75af9.json
+adult	B	Guard-LR[25]	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	Guard-LR[50]	30	30	0	0	0	0	30	30	False	adult-a-s1-guard-50-344d3e86eafb27f8.json
+adult	B	Guard-LR[50]	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	Guard[0]	30	30	0	0	0	0	30	30	False	adult-a-c7-guard-0-ceo-496c8848e30c95a5.json
+adult	B	Guard[0]	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	Guard[100]	30	30	0	0	0	0	30	30	False	adult-a-c7-guard-100-ceo-dbe259bf3203b844.json
+adult	B	Guard[100]	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	Guard[25]	30	30	0	0	0	0	30	30	False	adult-a-c7-guard-25-ceo-a72dc9f2ae721e7b.json
+adult	B	Guard[25]	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	Guard[50]	30	30	0	0	0	0	30	30	False	adult-a-c7-guard-50-ceo-a6af69e9715f14be.json
+adult	B	Guard[50]	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	Legacy adaptive CEO	30	30	0	0	0	0	30	30	False	adult-a-s2-adaptive-ceo-c286198edbcd3e27.json
+adult	B	Legacy adaptive CEO	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	NN	30	30	0	0	0	0	30	30	False	adult-a-c2-244c63c5a60d43d7.json
+adult	B	NN	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	RRS-ADB	30	30	0	0	0	0	30	30	False	adult-a-c3-rrs-adb-ef30214df85d943d.json
+adult	B	RRS-ADB	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	RW-LR	30	30	0	0	0	0	1	1	True	adult-a-c1-lr-b8b48233c59b80ad.json
+adult	B	RW-LR	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	RW-LightGBM	30	30	0	0	0	0	1	1	False	adult-a-c1-lightgbm-a70203d5e58a3549.json
+adult	B	RW-LightGBM	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	RW-RF	30	30	0	0	0	0	30	30	False	adult-a-c1-rf-ea1b1202c4ddc166.json
+adult	B	RW-RF	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	RW-TabNet	30	30	0	0	0	0	30	30	False	adult-a-c1-tabnet-a5f3ff133c067463.json
+adult	B	RW-TabNet	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	RW-XGBoost	30	30	0	0	0	0	1	1	False	adult-a-c1-xgboost-cb525de5bd029a89.json
+adult	B	RW-XGBoost	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	TO(ADB)	30	30	0	0	0	0	30	30	False	adult-a-c5-to-adb-01d8ec9bde1d533d.json
+adult	B	TO(ADB)	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	TO(B-LR)	30	30	0	0	0	0	1	1	True	adult-a-c5-to-b-lr-cc4eed5829d7b203.json
+adult	B	TO(B-LR)	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	TO(B-RF)	30	30	0	0	0	0	30	30	False	adult-a-c5-to-b-rf-71f09b0244df1bc3.json
+adult	B	TO(B-RF)	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	TO(NN)	30	30	0	0	0	0	30	30	False	adult-a-c5-to-nn-51cecc14da725eb7.json
+adult	B	TO(NN)	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	TO(RW-LR)	30	30	0	0	0	0	1	1	True	adult-a-c5-to-rw-lr-ae0a094a4a2c099d.json
+adult	B	TO(RW-LR)	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	TO(RW-RF)	30	30	0	0	0	0	30	30	False	adult-a-c5-to-rw-rf-f53877f5e5baa02c.json
+adult	B	TO(RW-RF)	10	10	0	0	0	0				adult-b-376496fb603676b9.json
+adult	A	URS-ADB	30	30	0	0	0	0	30	30	False	adult-a-c3-rrs-urs-cc74e8979d39f01e.json
+adult	B	URS-ADB	10	10	0	0	0	0				adult-b-376496fb603676b9.json

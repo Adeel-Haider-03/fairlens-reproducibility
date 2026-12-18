@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "protocol_version": "v3.1-planning",
+  "protocol_frozen": false,
+  "environment_lock": null,
+  "environment_block": "cpu-reference-pending-lock",
+  "g_total_repetitions": 3,
+  "guard_experiments": ["A", "B", "C", "D", "G"],
+  "adaptive_score_transform": "legacy_clip_0.001_0.999",
+  "bootstrap_seed": 4000,
+  "deterministic_lr_reuse": false
+}

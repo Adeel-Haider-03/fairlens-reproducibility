@@ -1,0 +1,126 @@
+{
+  "all_groups_match_baseline": true,
+  "baseline": {
+    "path": "docs/phase2/german_preservation_before_2026-11-20.json",
+    "sha256": "5390b87a35c455a9e15a4619384d5a6d7296281bf868906b3503422c5daf6a0c"
+  },
+  "completed_german_workers": [
+    {
+      "controller_returncode": 0,
+      "exit": {
+        "path": "artifacts/phase2-measurements-eg-contract/german-r0-12dc21b6a9c5/exit.json",
+        "sha256": "80d186ccaf26ebaeb1ca161dd433cd97dda5e8e91df77ce3e0a2fd5a9d3b6e64"
+      },
+      "repeat_id": 0,
+      "scientific_outcomes": {
+        "failed": 2,
+        "success": 70
+      },
+      "stage_count": 72,
+      "summary": {
+        "path": "artifacts/phase2-eg-contract/summary-519e15a21f245dec.json",
+        "sha256": "4fb941951724931bb36e45564435a2b849c98cd2f4d4db72393631cec65b4892"
+      },
+      "worker_path": "artifacts/phase2-measurements-eg-contract/german-r0-12dc21b6a9c5"
+    },
+    {
+      "controller_returncode": 0,
+      "exit": {
+        "path": "artifacts/phase2-measurements-eg-contract/german-r1-8062c5fdf95c/exit.json",
+        "sha256": "ae1828b03cb02d36a5279fe188dcab7c4e64521b0668bdcd72738d5576ac77b4"
+      },
+      "repeat_id": 1,
+      "scientific_outcomes": {
+        "failed": 2,
+        "success": 59
+      },
+      "stage_count": 61,
+      "summary": {
+        "path": "artifacts/phase2-eg-contract/summary-13eaafa3ec2b6314.json",
+        "sha256": "49b958e0bfbe976a94026fab1f00a7563577ab0d56290d4297f83768b35d2fc1"
+      },
+      "worker_path": "artifacts/phase2-measurements-eg-contract/german-r1-8062c5fdf95c"
+    },
+    {
+      "controller_returncode": 0,
+      "exit": {
+        "path": "artifacts/phase2-measurements-eg-contract/german-r2-4ae36b979d28/exit.json",
+        "sha256": "3605e4aad77857b49142b789a8043e8bfc1472844f83c584e9adfcc194b160eb"
+      },
+      "repeat_id": 2,
+      "scientific_outcomes": {
+        "failed": 2,
+        "success": 59
+      },
+      "stage_count": 61,
+      "summary": {
+        "path": "artifacts/phase2-eg-contract/summary-2d7d29bb607ed2c2.json",
+        "sha256": "59c0774a06c7b5494f8fe4cff1549c3645482348c74ffc1c418e857ac651dbb2"
+      },
+      "worker_path": "artifacts/phase2-measurements-eg-contract/german-r2-4ae36b979d28"
+    }
+  ],
+  "digest_recipe": "Map each regular file by repository-relative POSIX path to its lowercase SHA-256 hex digest. Hash json.dumps(mapping,sort_keys=True,separators=(',',':')).encode('utf-8') with SHA-256. Count unique paths.",
+  "interrupted_controller": {
+    "preserved_files_sha256": {
+      "request.json": "57eb2eb753c3c7bb001d2e4c20a37e529d804dcf709ec31b9fbb4768f49184b7",
+      "worker.log": "03d241cd123e71ba551cefa48a18cd9bd9bc4e6b51f6a1a409db08f145daf400"
+    },
+    "record": {
+      "path": "docs/phase2/german_repeat2_interruption_2026-11-20.json",
+      "sha256": "fc9462897f384f0a24d3251b02e967d22f4dcc8d4ef856b3c5fc927c0f64f68c"
+    },
+    "recovery_request_matches": true,
+    "scientific_stage_directories_at_interruption": 0,
+    "status": "incomplete",
+    "worker_path": "artifacts/phase2-measurements-eg-contract/german-r2-575d035c8387"
+  },
+  "inventory_checks": {
+    "combined": {
+      "file_count": 5268,
+      "sha256": "9179ba67f2806a5adfc01ea37bec9bbc79f14a29aeab5aea8447e58cf2a160ab"
+    },
+    "measurement": {
+      "file_count": 36,
+      "sha256": "2e762ec3bc04cbfda09d03a0a4b3daaba4120fd9f5c9e3aa2fefdc7c846e402f"
+    },
+    "reports": {
+      "file_count": 13,
+      "sha256": "a6dff1026b936edebfdefab65b9ceeb62c0b17ae5777bb2509df39e134db839a"
+    },
+    "scientific": {
+      "file_count": 5219,
+      "sha256": "4786c23b78f719f5c1bf338cfb2b79474e23ce86bbb3c66007daffa163d793ec"
+    }
+  },
+  "kind": "german_checkpoint_preservation",
+  "manifest": {
+    "manifest_id": "0b2a403dd197c243037a95715e35d2b2cd671bdc254fca455be4f06636b2f750",
+    "path": "data/prepared/campaign/manifest-0b2a403dd197c243.json",
+    "sha256": "c26db2024a4925ed2780a890931f6f5b1c61987a094d00657744d8ad956be293"
+  },
+  "original_gate_ledger": {
+    "freeze_status": "not_frozen",
+    "path": "docs/phase2/campaign-gates-eg-contract.json",
+    "sha256": "0431942aaff4fc2f2935f942bfd6264988a5bc1777dfe5c5b2737ce70eaa51d8",
+    "verified_evidence": {
+      "full_recipes": {
+        "path": "docs/phase1/full-recipes-61453c34ec464939.json",
+        "sha256": "040aab58f313a4b64838a193af1a531470ebfd170a833d7d064c3ccec06bd397"
+      },
+      "reference_environment": {
+        "path": "docs/phase1/environment-e73d630ffcd54022.json",
+        "sha256": "8aeeef8bf610fc48ef70c2288278f4e474537c961b7dfb14cbcfeb6932c653f6"
+      }
+    }
+  },
+  "schema_version": 1,
+  "scope": "The prior summary, stage, measurement and report files enumerated in the baseline; the original execution ledger; and the German worker records.",
+  "status": "passed",
+  "unique_scientific_stage_directories": 611,
+  "unique_stages_by_dataset": {
+    "adult": 194,
+    "compas": 223,
+    "taiwan": 194
+  }
+}

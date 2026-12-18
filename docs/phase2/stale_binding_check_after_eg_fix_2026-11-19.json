@@ -1,0 +1,14 @@
+{
+  "changed_source_files": {
+    "research/methods/classical.py": {
+      "current": "dd5082b95cc50b5ce675b8086e960fd9bc0439e9dcedd997f2fdae444d1928d9",
+      "old": "979f16b27498b1485387428793a026a1660924ac40f58abce08a86c9ec01b5ac"
+    }
+  },
+  "gate_ledger_sha256": "49b68cb5e1009240a0e18dabf375ba1f680429cd26942c8b66caf7d7c08f3c69",
+  "handler_calls": 0,
+  "old_manifest_id": "61dbdf39bc035559e76018f4a3f7c8f6fa5376e5265a3c0793a793624ebca50d",
+  "rejection": "Current code/environment differs from bound manifest; bind a new plan",
+  "status": "passed",
+  "store_created": false
+}

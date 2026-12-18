@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "dataset_id": "german",
+  "protocol_status": "supervisor recommendations approved; protocol not frozen",
+  "raw_file": "german_credit.csv",
+  "raw_sha256": "d5b1da93d68c0c2690ba13c5e266b80b7a876fe29191947f7c08e8bec81acd5b",
+  "expected_rows": 1000,
+  "expected_columns": [
+    "status_existing_account",
+    "duration_month",
+    "credit_history",
+    "purpose",
+    "credit_amount",
+    "savings_account",
+    "employment_since",
+    "installment_rate",
+    "personal_status_sex",
+    "other_debtors",
+    "residence_since",
+    "property",
+    "other_installment_plans",
+    "housing",
+    "number_existing_credits",
+    "job",
+    "people_liable",
+    "telephone",
+    "foreign_worker",
+    "age_binary",
+    "credit_risk"
+  ],
+  "cache_evidence": "backend/cache/69410e05-7f4b-4756-87b0-cf2428c61e77/results.json",
+  "feature_columns": [
+    "status_existing_account",
+    "duration_month",
+    "credit_history",
+    "purpose",
+    "credit_amount",
+    "savings_account",
+    "employment_since",
+    "installment_rate",
+    "personal_status_sex",
+    "other_debtors",
+    "residence_since",
+    "property",
+    "other_installment_plans",
+    "housing",
+    "number_existing_credits",
+    "job",
+    "people_liable",
+    "telephone",
+    "foreign_worker"
+  ],
+  "numeric_features": [
+    "duration_month",
+    "credit_amount",
+    "installment_rate",
+    "residence_since",
+    "number_existing_credits",
+    "people_liable"
+  ],
+  "categorical_features": [
+    "status_existing_account",
+    "credit_history",
+    "purpose",
+    "savings_account",
+    "employment_since",
+    "personal_status_sex",
+    "other_debtors",
+    "property",
+    "other_installment_plans",
+    "housing",
+    "job",
+    "telephone",
+    "foreign_worker"
+  ],
+  "target": {
+    "column": "credit_risk",
+    "allowed_values": [
+      "0",
+      "1"
+    ],
+    "favorable_values": [
+      "0"
+    ],
+    "favorable_meaning": "good credit risk (UCI source class 1, local class 0)"
+  },
+  "protected": {
+    "column": "age_binary",
+    "allowed_values": [
+      "0",
+      "1"
+    ],
+    "reference_values": [
+      "1"
+    ],
+    "reference_meaning": "age > 25 from aligned UCI source",
+    "controlled_rule": {
+      "source_column": "age",
+      "operator": ">",
+      "threshold": 25
+    },
+    "legacy_rule": {
+      "source_column": "age",
+      "operator": ">=",
+      "threshold": 25
+    },
+    "source_label_to_local": {
+      "1": "0",
+      "2": "1"
+    }
+  },
+  "protected_source_columns": [
+    "age",
+    "age_binary"
+  ],
+  "missing_tokens": [
+    "",
+    "?"
+  ],
+  "missing_label_or_group_policy": "drop with recorded sample IDs; never impute",
+  "unknown_label_or_group_policy": "fail explicitly",
+  "excluded_columns": [],
+  "source_page": "https://archive.ics.uci.edu/dataset/144/statlog+german+credit+data",
+  "source_licence": "CC BY 4.0 (UCI dataset page, checked 2026-11-16)",
+  "source_files": [
+    {
+      "file": "german.data",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/statlog/german/german.data",
+      "sha256": "b21f3d81db8071257d5ff1deaeba1fd4303b62712e6fcc9715c7a86202cb5871"
+    }
+  ],
+  "entity_policy": "unique source row after 19-feature alignment"
+}

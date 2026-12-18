@@ -1,0 +1,130 @@
+{
+  "attempt_directory": "artifacts/track-l-v1",
+  "binding_report_id": "5d2b12695018d432ff59b4ea5414e4c76cc6206eeef861d7d9fd13eb848c525a",
+  "datasets": {
+    "adult": {
+      "aliased_memberships": 20,
+      "below_support_raw_ceo": 0,
+      "blocked_stages": 0,
+      "d18_pairs": 20,
+      "failed_stages": 0,
+      "guard_fallbacks": 0,
+      "majority_fallbacks": 0,
+      "out_of_range_mix_rates": 0,
+      "predictor_attempts": 440,
+      "raw_ceo_success": 420,
+      "selected_out_of_range": 0,
+      "stages": 1000,
+      "successful_stages": 1000,
+      "tasks": 160
+    },
+    "compas": {
+      "aliased_memberships": 20,
+      "below_support_raw_ceo": 0,
+      "blocked_stages": 0,
+      "d18_pairs": 0,
+      "failed_stages": 0,
+      "guard_fallbacks": 4,
+      "majority_fallbacks": 0,
+      "out_of_range_mix_rates": 100,
+      "predictor_attempts": 420,
+      "raw_ceo_success": 420,
+      "selected_out_of_range": 0,
+      "stages": 980,
+      "successful_stages": 980,
+      "tasks": 140
+    },
+    "german": {
+      "aliased_memberships": 0,
+      "below_support_raw_ceo": 480,
+      "blocked_stages": 0,
+      "d18_pairs": 0,
+      "failed_stages": 0,
+      "guard_fallbacks": 160,
+      "majority_fallbacks": 0,
+      "out_of_range_mix_rates": 232,
+      "predictor_attempts": 480,
+      "raw_ceo_success": 480,
+      "selected_out_of_range": 0,
+      "stages": 1120,
+      "successful_stages": 1120,
+      "tasks": 160
+    },
+    "taiwan": {
+      "aliased_memberships": 20,
+      "below_support_raw_ceo": 0,
+      "blocked_stages": 4,
+      "d18_pairs": 0,
+      "failed_stages": 1,
+      "guard_fallbacks": 0,
+      "majority_fallbacks": 0,
+      "out_of_range_mix_rates": 27,
+      "predictor_attempts": 420,
+      "raw_ceo_success": 417,
+      "selected_out_of_range": 0,
+      "stages": 980,
+      "successful_stages": 975,
+      "tasks": 140
+    }
+  },
+  "interruption": {
+    "path": "legacy_interruption_2026-12-14.json",
+    "sha256": "83a9fc314387269db23dea721c860883aa363123ac85ec2eca0a77afe1ae4e86"
+  },
+  "inventory_rule": "research.artifacts.canonical_hash of the mapping from original attempt directory name to SHA-256 of status.json bytes.",
+  "kind": "track_l_d18_initial_execution",
+  "overall": {
+    "aliased_memberships": 60,
+    "below_support_raw_ceo": 480,
+    "blocked_stages": 4,
+    "d18_pairs": 20,
+    "failed_stages": 1,
+    "guard_fallbacks": 164,
+    "majority_fallbacks": 0,
+    "out_of_range_mix_rates": 359,
+    "predictor_attempts": 1760,
+    "raw_ceo_success": 1737,
+    "selected_out_of_range": 0,
+    "stages": 4080,
+    "successful_stages": 4075,
+    "tasks": 600
+  },
+  "schema_version": 1,
+  "scope": "All five legacy seeds, one record per distinct original task. Excludes any later infrastructure recovery. An ADB attempt counts a subprocess launch. Out-of-range counts refer to raw candidates with a mixing rate outside [0, 1].",
+  "session_sha256": "c5c0071008d8f6f479eeafb0800ab00a70a75c1b0ac86d7bb60167e4dd4983bf",
+  "status_inventory_sha256": "9cb5ab4163b7112ccbad22ef7ac58110f6ba8fab9c41a4e7659e8b4c437b5624",
+  "task_resources": {
+    "elapsed_seconds": 24580.517600400068,
+    "logical_bytes": 345393765,
+    "maximum_sampled_process_tree_bytes": 1633689600,
+    "scope": "Sum of task timers including the interrupted worker, excluding shared launch, verification and idle intervals between batches. Samples can miss peaks or double count shared pages.",
+    "unreadable_descendant_observations": 62
+  },
+  "verification": {
+    "date": "2026-12-14",
+    "command_from_repository_root": ".\\.venvs\\fairlens-reference\\Scripts\\python.exe -B -m scripts.run_legacy --verify --require-complete",
+    "exit_code": 0,
+    "selected_tasks": 600,
+    "new_tasks": 0,
+    "selected_outstanding": 0,
+    "verified_tasks": 600,
+    "outstanding_tasks": 0,
+    "outstanding_predictor_requests": 0,
+    "new_predictor_attempts": 0,
+    "recorded_predictor_attempts": 1760,
+    "predictor_statuses": {
+      "success": 1759,
+      "failed": 1
+    },
+    "stage_statuses": {
+      "success": 4075,
+      "failed": 1,
+      "blocked": 4
+    },
+    "raw_ceo_statuses": {
+      "success": 1737,
+      "blocked": 3
+    },
+    "majority_fallbacks": 0
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "digest_recipe": "Map each regular file by repository-relative POSIX path to its lowercase SHA-256 hex digest. Hash json.dumps(mapping,sort_keys=True,separators=(',',':')).encode('utf-8') with SHA-256. Count unique paths.",
+  "gate_ledger": {
+    "freeze_status": "not_frozen",
+    "path": "docs/phase2/campaign-gates-eg-contract.json",
+    "sha256": "0431942aaff4fc2f2935f942bfd6264988a5bc1777dfe5c5b2737ce70eaa51d8"
+  },
+  "inventory_checks": {
+    "combined": {
+      "file_count": 5268,
+      "sha256": "9179ba67f2806a5adfc01ea37bec9bbc79f14a29aeab5aea8447e58cf2a160ab"
+    },
+    "measurement": {
+      "file_count": 36,
+      "sha256": "2e762ec3bc04cbfda09d03a0a4b3daaba4120fd9f5c9e3aa2fefdc7c846e402f"
+    },
+    "reports": {
+      "file_count": 13,
+      "sha256": "a6dff1026b936edebfdefab65b9ceeb62c0b17ae5777bb2509df39e134db839a"
+    },
+    "scientific": {
+      "file_count": 5219,
+      "sha256": "4786c23b78f719f5c1bf338cfb2b79474e23ce86bbb3c66007daffa163d793ec"
+    }
+  },
+  "kind": "pre_german_checkpoint_preservation_baseline",
+  "manifest": {
+    "manifest_id": "0b2a403dd197c243037a95715e35d2b2cd671bdc254fca455be4f06636b2f750",
+    "path": "data/prepared/campaign/manifest-0b2a403dd197c243.json",
+    "sha256": "c26db2024a4925ed2780a890931f6f5b1c61987a094d00657744d8ad956be293"
+  },
+  "measurement_directory_paths": [
+    "artifacts/phase2-measurements-eg-contract/compas-r0-27a11a8a5123",
+    "artifacts/phase2-measurements-eg-contract/compas-r1-6ab59213a574",
+    "artifacts/phase2-measurements-eg-contract/compas-r2-e01449b4a187",
+    "artifacts/phase2-measurements-eg-contract/taiwan-r0-ac9a0010e509",
+    "artifacts/phase2-measurements-eg-contract/taiwan-r1-0858389d6f6c",
+    "artifacts/phase2-measurements-eg-contract/taiwan-r2-adffc2f72e2f",
+    "artifacts/phase2-measurements-eg-contract/adult-r0-e401fff026bc",
+    "artifacts/phase2-measurements-eg-contract/adult-r1-5a386c068021",
+    "artifacts/phase2-measurements-eg-contract/adult-r2-8308f3517125"
+  ],
+  "measurement_selection": "All regular files recursively in each listed measurement directory.",
+  "report_paths": [
+    "docs/phase2/compas_pilot_eg_contract_2026-11-20.json",
+    "docs/phase2/compas_pilot_tests_2026-11-20.json",
+    "docs/phase2/compas_preservation_2026-11-20.json",
+    "docs/phase2/compas_repeatability_eg_contract_2026-11-20.json",
+    "docs/phase2/cumulative_pilot_after_taiwan_2026-11-20.json",
+    "docs/phase2/cumulative_repeatability_after_taiwan_2026-11-20.json",
+    "docs/phase2/taiwan_preservation_2026-11-20.json",
+    "docs/phase2/eg_probability_regression_2026-11-20.json",
+    "docs/phase2/eg_regression_runner_tests_2026-11-20.json",
+    "docs/phase2/adult_preservation_before_2026-11-20.json",
+    "docs/phase2/adult_preservation_2026-11-20.json",
+    "docs/phase2/cumulative_pilot_after_adult_2026-11-20.json",
+    "docs/phase2/cumulative_repeatability_after_adult_2026-11-20.json"
+  ],
+  "schema_version": 1,
+  "scientific_selection": "The ten listed summaries and all files recursively in their distinct runs[].run_id directories in the same store. Shared stage directories count once.",
+  "scientific_summary_paths": [
+    "artifacts/phase2-eg-contract/summary-589971439590a18f.json",
+    "artifacts/phase2-eg-contract/summary-b3ba1e596557d0d2.json",
+    "artifacts/phase2-eg-contract/summary-298f9e14656aac30.json",
+    "artifacts/phase2-eg-contract/summary-998f382b7536db04.json",
+    "artifacts/phase2-eg-contract/summary-da496894b4b5a086.json",
+    "artifacts/phase2-eg-contract/summary-23bc5c96a00850a2.json",
+    "artifacts/phase2-eg-contract/summary-879ec0c613650da1.json",
+    "artifacts/phase2-eg-contract/summary-fb25ca451eb0e884.json",
+    "artifacts/phase2-eg-contract/summary-525ae6d04dc3f9d1.json",
+    "artifacts/phase2-eg-contract/summary-6b7b60fd781af4f0.json"
+  ],
+  "scope": "Corrected-source COMPAS, Taiwan and Adult scientific outputs, all nine measured workers, and the listed reports prior to German scientific stage execution.",
+  "status": "captured",
+  "unique_scientific_stage_directories": 611,
+  "unique_stages_by_dataset": {
+    "adult": 194,
+    "compas": 223,
+    "taiwan": 194
+  }
+}

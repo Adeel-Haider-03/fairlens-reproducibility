@@ -1,0 +1,26 @@
+{
+  "kind": "compas_checkpoint_tool_tests",
+  "scientific_model_fits": 0,
+  "skipped": 0,
+  "source_sha256": {
+    "scripts/resource_monitor.py": "17c705e156cab2b260800e4850a014ae66b9e86673b6c968201f83b08bdfe5fd",
+    "scripts/run_measured_pilot.py": "778af254af94baf374f65a5998b437e38557da5c948be2077de3e5c82d562b78",
+    "scripts/summarize_measured_pilot.py": "4b1a7e0bf42761269c20c9f4b84468a577d8dc2f056c0e7cc51b5e9da0cfdb4f",
+    "scripts/validate_eg_probability_regression.py": "61584b13665b9c56a7a60ea9089b5d4b04e36f4352c8353c0177598c004c7f23",
+    "scripts/verify_repeatability.py": "002c677e409f239bfd4abc951db4b9d85e722419b8540d50177d72760baea353",
+    "tests/test_eg_probability_regression.py": "09e4628bbc57b177cb324442df430e54b9329c6ddb1809bc4a6488f634c7fffc",
+    "tests/test_measured_pilot.py": "eb339f11a1fc08fa6f583675c1a94f554afd6c72da63487157e2b1d058afebc5",
+    "tests/test_pilot_summary.py": "a59392fc533dd2b86ec6c4da86616c845165b3e5ede2dca718a3988831f1ba4c",
+    "tests/test_repeatability.py": "b73ab830ae627836897ccf4583932036377e57ce90ef569c91d0e76a685ad3a6",
+    "tests/test_resource_monitor.py": "7ae7a7030dbefaefa96e29277d63589bf2388b10fc7f571f7a4bddaf2885343b"
+  },
+  "status": "passed",
+  "test_modules": [
+    "tests.test_resource_monitor",
+    "tests.test_measured_pilot",
+    "tests.test_pilot_summary",
+    "tests.test_repeatability",
+    "tests.test_eg_probability_regression"
+  ],
+  "tests_run": 50
+}

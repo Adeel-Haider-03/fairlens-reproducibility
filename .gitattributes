@@ -1,0 +1,19 @@
+# Campaign registration uses SHA-256 of the original bytes. Some inputs have
+# mixed line endings. Preserve their exact form on every Git client.
+/PLAN.md -text whitespace=cr-at-eol
+/research/** -text
+/scripts/** -text
+/tests/** -text
+/docs/phase0/** -text
+/docs/phase1/** -text
+/docs/phase2/** -text
+/data/raw/SHA256SUMS.txt -text
+/data/prepared/** -text
+/backend/** -text
+# Linked evidence hashes and figure input checks require exact report bytes.
+/paper/tables/*.json -text
+/paper/tables/*.tsv -text
+# Aggregate-only replay checks the generated Markdown byte for byte.
+/paper/tables/*.md -text
+# Empty final fields must preserve their TSV delimiters.
+/paper/supplement/*.tsv -text whitespace=-blank-at-eol

@@ -1,0 +1,12 @@
+{
+  "log_path": "D:\\FairLearn\\.checkpoint-pilot-summary-tests.log",
+  "log_sha256": "10aeb47a55785dcc6c96341c60668510e1be9ed6d2883141bc67f900810a0e74",
+  "note": "Lightweight integrity fixtures; no model fits. Supplements the prior171-test complete suite.",
+  "source_sha256": {
+    "scripts/summarize_measured_pilot.py": "34212b1282262b7a1f355a72a127c95f330968509fda663a6a496655aa122028",
+    "tests/test_pilot_summary.py": "3c26646f6bcc43778a56763ccd4990388bc7c86394b6ad8d0d2b7247430da2de"
+  },
+  "status": "passed",
+  "test_elapsed_seconds": 2.205,
+  "tests_run": 11
+}

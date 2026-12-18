@@ -1,0 +1,33 @@
+{
+  "evidence": {
+    "full_recipes": {
+      "path": "../phase1/full-recipes-61453c34ec464939.json",
+      "sha256": "040aab58f313a4b64838a193af1a531470ebfd170a833d7d064c3ccec06bd397"
+    },
+    "reference_environment": {
+      "path": "../phase1/environment-e73d630ffcd54022.json",
+      "sha256": "8aeeef8bf610fc48ef70c2288278f4e474537c961b7dfb14cbcfeb6932c653f6"
+    },
+    "runtime_memory_storage_pilot": {
+      "path": "bootstrap_2026-11-21/runtime_memory_storage_pilot.json",
+      "sha256": "d66392016645211c8e1f3c0dcf613a971aaff83922dfddd124ee4b763a2d9028"
+    },
+    "same_configuration_repeatability": {
+      "path": "four_dataset_repeatability_eg_contract_2026-11-20.json",
+      "sha256": "942e7720a1d846a9368aab6baf02c145a1038a201906e82a2a0fd6e0705e4acf"
+    },
+    "statistics_fixtures": {
+      "path": "bootstrap_2026-11-21/statistics_fixtures.json",
+      "sha256": "d7dd74b0c8ae0b80b494bdbacfcc1fcf5e6604c4a6c78b45155bcf5de2a010c9"
+    }
+  },
+  "freeze": {
+    "status": "not_frozen"
+  },
+  "note": "Reference-machine statistics fixtures and representative resource pilot passed. Review, cross-machine, legacy, analysis-plan and freeze requirements remain open.",
+  "previous_ledger": {
+    "path": "campaign-gates-after-g.json",
+    "sha256": "d107964f277c92e9dc023ed20cac473ee6501946e2951cfb3fc42421ddf2c56a"
+  },
+  "schema_version": 1
+}

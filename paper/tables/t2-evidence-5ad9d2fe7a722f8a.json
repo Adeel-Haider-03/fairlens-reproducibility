@@ -1,0 +1,277 @@
+{
+  "analysis_snapshot": {
+    "path": "docs/phase2/analysis-snapshot-v1.1-2026-12-04.zip",
+    "sha256": "1751b64056f9be665461d9756c003dee6cb80c6da4a9b7ab6a9f60a390db1aa5"
+  },
+  "analysis_version": "1.1",
+  "bootstrap": {
+    "changes": "matched",
+    "conditioning": "finite datasets, specified partitions and training randomness",
+    "d18": "matched",
+    "direction": "later minus earlier, D18 balanced minus unbalanced",
+    "interval": "exploratory pointwise percentile",
+    "level": 0.95,
+    "replicates": 10000,
+    "resampling_unit": "legacy index",
+    "rng": "NumPy PCG64",
+    "seed": 4000,
+    "systems": "single"
+  },
+  "comparison": {
+    "comparison": "Reconstructed historical test estimate minus source at four decimals. Status refers to numerical agreement of the mean. EOD is the signed TPR gap per paper equation 3.",
+    "counts": {
+      "fyp": {
+        "discrepancy": 144,
+        "match": 240,
+        "unavailable": 0
+      },
+      "paper": {
+        "discrepancy": 96,
+        "match": 0,
+        "unavailable": 24
+      }
+    },
+    "fyp": {
+      "aggregation": "Archived backend/fairness_engine.py lines 349-414 rounds each seed to four decimals. backend/main.py lines 47-84, 440-441 and 496-508 averages defined values and reports the population SD, both rounded to four decimals. Rounded_once shows the alternative of rounding only the full-precision mean.",
+      "archive": "fairlens-pre-research-2026-11-16.zip",
+      "caches": {
+        "adult": {
+          "member": "working-copy/backend/cache/7c91f8ba-5f30-4cc1-86be-206664521ff1/results.json",
+          "sha256": "3ec6c0b9c6e2eaf7ce292ff241475b98a93746bac30c1307c00782e32bdf50bd"
+        },
+        "compas": {
+          "member": "working-copy/backend/cache/0f48a5f4-2a21-4c44-918a-3cffe7e01468/results.json",
+          "sha256": "09bcb83ba23e8f6346358412a94345238b435a53eb3cceecd162fb3935162cfb"
+        },
+        "german": {
+          "member": "working-copy/backend/cache/69410e05-7f4b-4756-87b0-cf2428c61e77/results.json",
+          "sha256": "9b3fe19db97c28cc6c00dba602961d8e4b1aa855871e4d2e7b75058434d66444"
+        },
+        "taiwan": {
+          "member": "working-copy/backend/cache/ed463cdb-437f-4376-8572-1b563c33eb48/results.json",
+          "sha256": "21bb2c22288c81dd6fdfa8c561f96fc2e141a96dc65c47e195aba378713fa1af"
+        }
+      },
+      "rounding_changes": 26,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "sha256": "9e50ffc5674db7b8a3a891026e80fb72f089809fa51a8e5e6e1ea36e568a6b72",
+      "stages": {
+        "original": "baseline",
+        "reweigh": "reweighing",
+        "reweigh_adb": "adb",
+        "reweigh_adb_ceo": "historical_guard"
+      }
+    },
+    "paper": {
+      "doi": "10.1109/TENSYMP63728.2025.11145004",
+      "pdf_page": 6,
+      "pdf_sha256": "b3e7c26db4ec3f731c0a02aa229fbfe2c18c6060497e9384f4372ce976f6ce52",
+      "scope": "Table II Adult. The RF row printed as '4 Original' is indexed as Original. The source aggregation is unspecified. Compare the five-index mean rounded once. No numerical match establishes procedural identity or the cause of a discrepancy.",
+      "sha256": "74dd5d2085fd00fbb300add9127ebd28e7007aebe04e133e47680d3f1d725d65",
+      "stages": {
+        "Original": "baseline",
+        "Reweigh": "reweighing",
+        "Reweigh + ADB": "adb",
+        "Reweigh + ADB + CEO": "historical_guard",
+        "SMOTE": "smote"
+      },
+      "table": "II",
+      "transcription": "docs/phase2/t2_table_ii_2026-12-14.tsv"
+    }
+  },
+  "environment_id": "fa7fe2a6ed71f2d9873130128810a4dec63a5e073a79ecca2496b8faa6b23c51",
+  "files": {
+    "assignments": {
+      "path": "experiment-t2-assignments.tsv",
+      "rows": 4500,
+      "sha256": "833168ad2b0fa6916ddfb8c3a5eeaca5a83b87037a25c2213675299572b7822f"
+    },
+    "changes": {
+      "path": "experiment-t2-changes.tsv",
+      "rows": 5488,
+      "sha256": "3b7c6a25f503f8db6d4a196231632663e77b19e5209f5ec01eaa4992f75031ff"
+    },
+    "d18": {
+      "path": "experiment-t2-d18.tsv",
+      "rows": 320,
+      "sha256": "bce44b89b04dbe16d9e4c292bca3f7ba18593f53e1cb746d32e585a41e52ed03"
+    },
+    "sources": {
+      "path": "experiment-t2-sources.tsv",
+      "rows": 504,
+      "sha256": "b0ecc4d330ce1b2a78ff766c3e7d735b15e499191b3bd5f0b0702fbd3fce1d8f"
+    },
+    "systems": {
+      "path": "experiment-t2.tsv",
+      "rows": 72000,
+      "sha256": "017946cb0ec5dd24e42c4d46d2a4752f70c577dcfd7daac6b88b817773f08cfd"
+    }
+  },
+  "gates_sha256": "b815e49f2c3bd9080607f10981ca8c76bbe4c9a0c477dad2b52915b423643941",
+  "inputs": {
+    "attempt_history": {
+      "initial_predictor_attempts": 1760,
+      "initial_stage_statuses": {
+        "blocked": 4,
+        "failed": 1,
+        "success": 4075
+      },
+      "recovery_predictor_attempts": 1,
+      "total_predictor_attempts": 1761
+    },
+    "binding_report_id": "5d2b12695018d432ff59b4ea5414e4c76cc6206eeef861d7d9fd13eb848c525a",
+    "bindings": {
+      "path": "legacy_bindings_2026-12-13.json",
+      "sha256": "80df99661d19b26265f9dddb9198157d1996fce9b206578ea96d0ec40bf89f39"
+    },
+    "completion": {
+      "path": "legacy_completion_2026-12-14.json",
+      "sha256": "e13ee1f3f204c4e5a1042b760ef2fa5d7961b3edbc4221cff9626c5a04e79c90"
+    },
+    "datasets": {
+      "adult": {
+        "aliased_memberships": 20,
+        "below_support_raw_ceo": 0,
+        "d18_pairs": 20,
+        "guard_decisions": 140,
+        "guard_fallbacks": 0,
+        "out_of_range_mix_rates": 0,
+        "raw_ceo_success": 420,
+        "selected_out_of_range": 0,
+        "successful_predictor_requests": 440,
+        "successful_stages": 1000,
+        "tasks": 160
+      },
+      "compas": {
+        "aliased_memberships": 20,
+        "below_support_raw_ceo": 0,
+        "d18_pairs": 0,
+        "guard_decisions": 140,
+        "guard_fallbacks": 4,
+        "out_of_range_mix_rates": 100,
+        "raw_ceo_success": 420,
+        "selected_out_of_range": 0,
+        "successful_predictor_requests": 420,
+        "successful_stages": 980,
+        "tasks": 140
+      },
+      "german": {
+        "aliased_memberships": 0,
+        "below_support_raw_ceo": 480,
+        "d18_pairs": 0,
+        "guard_decisions": 160,
+        "guard_fallbacks": 160,
+        "out_of_range_mix_rates": 232,
+        "raw_ceo_success": 480,
+        "selected_out_of_range": 0,
+        "successful_predictor_requests": 480,
+        "successful_stages": 1120,
+        "tasks": 160
+      },
+      "taiwan": {
+        "aliased_memberships": 20,
+        "below_support_raw_ceo": 0,
+        "d18_pairs": 0,
+        "guard_decisions": 140,
+        "guard_fallbacks": 0,
+        "out_of_range_mix_rates": 28,
+        "raw_ceo_success": 420,
+        "selected_out_of_range": 0,
+        "successful_predictor_requests": 420,
+        "successful_stages": 980,
+        "tasks": 140
+      }
+    },
+    "initial_execution": {
+      "attempt_directory": "artifacts/track-l-v1",
+      "path": "legacy_execution_2026-12-14.json",
+      "sha256": "3d7131b2a75e763939615068fc93c8683ca8a87920e8991fdfb217fe3d0d8ac5",
+      "status_inventory_sha256": "9cb5ab4163b7112ccbad22ef7ac58110f6ba8fab9c41a4e7659e8b4c437b5624"
+    },
+    "interruption": {
+      "path": "legacy_interruption_2026-12-14.json",
+      "sha256": "83a9fc314387269db23dea721c860883aa363123ac85ec2eca0a77afe1ae4e86"
+    },
+    "overall": {
+      "aliased_memberships": 60,
+      "below_support_raw_ceo": 480,
+      "d18_pairs": 20,
+      "guard_decisions": 580,
+      "guard_fallbacks": 164,
+      "out_of_range_mix_rates": 360,
+      "outstanding_predictor_requests": 0,
+      "raw_ceo_success": 1740,
+      "selected_out_of_range": 0,
+      "successful_predictor_requests": 1760,
+      "successful_stages": 4080,
+      "tasks": 600,
+      "unresolved_stages": 0
+    },
+    "protocol": {
+      "path": "legacy_rung_protocol_2026-11-23.json",
+      "sha256": "9ec97d07ca2a80d47eb7d2993cee92de282ea47d88ab686e834fd3a5dc23ad10"
+    },
+    "recovery": {
+      "additional_predictor_attempts": 1,
+      "attempt_directory": "artifacts/track-l-recovery-v1",
+      "binding_id": "ba8ed55125c60759678ba61126e1bb9fa9025bb902ff60e5605583cc3631afc2",
+      "guard_selection": "ceo_fpr",
+      "lineage_sha256": "636dfcacdabf1d7758a38881bdc878803aa4885ef5f25898e93b4d8876dbbf5f",
+      "original_attempt_id": "dd20b7bfa8fc11df132198e1ce6f2274bc5b02fa4d62dbb31d172971368f4fbe",
+      "recovered_stage_statuses": {
+        "adb": "success",
+        "ceo_fnr": "success",
+        "ceo_fpr": "success",
+        "ceo_weighted": "success",
+        "historical_guard": "success"
+      },
+      "recovery_attempt_id": "aae761984b4bba8d9fa674110f5b457e30897504b7f9d4d56bc6c332d0997e7d",
+      "stage_attempt_ids": {
+        "adb": "aae761984b4bba8d9fa674110f5b457e30897504b7f9d4d56bc6c332d0997e7d",
+        "baseline": "dd20b7bfa8fc11df132198e1ce6f2274bc5b02fa4d62dbb31d172971368f4fbe",
+        "ceo_fnr": "aae761984b4bba8d9fa674110f5b457e30897504b7f9d4d56bc6c332d0997e7d",
+        "ceo_fpr": "aae761984b4bba8d9fa674110f5b457e30897504b7f9d4d56bc6c332d0997e7d",
+        "ceo_weighted": "aae761984b4bba8d9fa674110f5b457e30897504b7f9d4d56bc6c332d0997e7d",
+        "historical_guard": "aae761984b4bba8d9fa674110f5b457e30897504b7f9d4d56bc6c332d0997e7d",
+        "reweighing": "dd20b7bfa8fc11df132198e1ce6f2274bc5b02fa4d62dbb31d172971368f4fbe"
+      },
+      "status_sha256": "f36e8d428af16d8be90183e48c5621ca4def0f64e50f3ed0eab25afbe601da6a",
+      "task": {
+        "dataset": "taiwan",
+        "family": "LightGBM",
+        "legacy_seed": 45,
+        "rung": "joint_60_20_20_split"
+      }
+    },
+    "session_sha256": "c5c0071008d8f6f479eeafb0800ab00a70a75c1b0ac86d7bb60167e4dd4983bf",
+    "stage_memberships": 4500,
+    "test_metrics_recomputed": 3500
+  },
+  "manifest_id": "0b2a403dd197c243037a95715e35d2b2cd671bdc254fca455be4f06636b2f750",
+  "reason": "First implementation of the registered Track L and D18 analyses for all datasets and families.",
+  "renderer_sha256": "f6b2c2a4e0b1fab2070f2b54c8df36c1001a1e7715fff9d08f352538503f9596",
+  "report_code_sha256": {
+    "scripts/experiment_t2.py": "c493dafc3f5798ec39b2a7b5550a603f920ed9b9bae0ab27c5735d7c00af9953",
+    "scripts/legacy_accounting.py": "9c74c543d1898b3a874a884d7bd8473ca4edd763cc1b1b6df8188dc539d45796",
+    "scripts/legacy_attempts.py": "149235afc918dceb7f5d8a3230556d4bf939179414ccdc4b2cc6fa8273a5e774",
+    "scripts/legacy_balancing.py": "de21488e5d1a1f7c272f7c98a99d19ea26faccdef49328cec6a75112e3673a59",
+    "scripts/legacy_partition_accounting.py": "4134389d12856a825e235f22826fa8ed3dd9ceb724a9acb2decee738dcb0691f",
+    "scripts/legacy_pilot_audit.py": "744fb6acf70aad6cb1a4495ac2f3afcfba23371d81d7769bc3ad7163eb79b937",
+    "scripts/reproduce.py": "f29afce0440ee10dc0e29a0f36636e2f4c7d4ea290dbd5fa8be02f259d7ffaf6",
+    "scripts/run_legacy.py": "7ead12dcc3f859887c3522c1511a736402ed09792f8f28091b7026d03bda9c59",
+    "scripts/run_measured_pilot.py": "617ad0e7d2ab5753ce84324f7313d6b49cc4d68e41cd7b3dd2193d084e6414ed",
+    "scripts/seed_statistics.py": "71e17fe7cf863721d94896aceb670a897d160660e484abcb64be9d631ccc373d",
+    "scripts/t2_inputs.py": "6ee94f5996714902141fd7a9e391c9dac5afa2ab9b857647d6ba08a9959fb445",
+    "scripts/t2_sources.py": "d493e3c47e9392e9f5722f6e66c27834d6c0d3e79bd8c84d045dfb6ec2534a56",
+    "scripts/t2_statistics.py": "004de52bbccd1e4ff288760d5c47ea62e0b21800f19397a00e3f2105e43d765c",
+    "scripts/verify_analysis_snapshot.py": "1432cc3eed6a9ded3b87253735ce082d0f6955c4e2397e25897cc02cdde58a96"
+  },
+  "report_version": 1,
+  "table": "T2"
+}

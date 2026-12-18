@@ -1,0 +1,13 @@
+{
+  "verified_stages": 44,
+  "successful_stages": 40,
+  "retained_failures": 4,
+  "checks": [
+    "file checksums",
+    "sample/label/group alignment",
+    "fit partition isolation",
+    "metrics recomputed from raw predictions",
+    "actual parent scores",
+    "matched D17 draws"
+  ]
+}

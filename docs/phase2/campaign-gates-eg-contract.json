@@ -1,0 +1,17 @@
+{
+  "evidence": {
+    "full_recipes": {
+      "path": "../phase1/full-recipes-61453c34ec464939.json",
+      "sha256": "040aab58f313a4b64838a193af1a531470ebfd170a833d7d064c3ccec06bd397"
+    },
+    "reference_environment": {
+      "path": "../phase1/environment-e73d630ffcd54022.json",
+      "sha256": "8aeeef8bf610fc48ef70c2288278f4e474537c961b7dfb14cbcfeb6932c653f6"
+    }
+  },
+  "freeze": {
+    "status": "not_frozen"
+  },
+  "note": "Corrected EG probability-contract source. Only environment and full recipes passed; G, cross-machine, measured full pilot, statistics, independent review, legacy accounting, analysis plan and protocol freeze remain open. Prior-source reports are preserved separately.",
+  "schema_version": 1
+}

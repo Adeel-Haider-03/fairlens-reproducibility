@@ -1,0 +1,11 @@
+{
+  "elapsed_seconds": 0.594,
+  "execution_record": "Subagent targeted unittest run, result recorded in this chat; no standalone log was written.",
+  "files_sha256": {
+    "scripts/validate_eg_probability_regression.py": "61584b13665b9c56a7a60ea9089b5d4b04e36f4352c8353c0177598c004c7f23",
+    "tests/test_eg_probability_regression.py": "09e4628bbc57b177cb324442df430e54b9329c6ddb1809bc4a6488f634c7fffc"
+  },
+  "scope": "Static target-selection and frozen-array integrity fixtures; no model fits.",
+  "status": "passed",
+  "tests_run": 11
+}
