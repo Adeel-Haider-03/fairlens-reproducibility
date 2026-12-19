@@ -18,7 +18,9 @@ class ExperimentConfigurations(unittest.TestCase):
     def setUp(self):
         directory = TemporaryDirectory()
         self.addCleanup(directory.cleanup)
-        self.temp = Path(directory.name)
+        # Mirror ROOT, which is based on __file__.resolve(). On Windows the
+        # temporary directory can otherwise contain a short-path alias.
+        self.temp = Path(directory.name).resolve()
 
     def resolve(self, label, **filters):
         return self.campaign.resolve(configs.ROOT / "configs" / f"{label}.json", filters, expected=label)

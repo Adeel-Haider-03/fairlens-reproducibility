@@ -19,7 +19,7 @@ class PortableAnalysisTests(TestCase):
     def setUp(self):
         self.temp = TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
-        self.work = Path(self.temp.name)
+        self.work = Path(self.temp.name).resolve()
         self.raw = self.work / "artifacts"
         self.out = self.work / "new"
         self.archive = self.work / "original.zip"

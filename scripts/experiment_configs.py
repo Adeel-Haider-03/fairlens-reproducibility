@@ -214,7 +214,8 @@ def write_plan(plan, output):
     if output.suffix.lower() != ".json":
         raise ValueError("Choose a new .json file")
     target = output.resolve()
-    if target.is_relative_to(ROOT) and not target.is_relative_to(ROOT / "rebuilt"):
+    root = ROOT.resolve()
+    if target.is_relative_to(root) and not target.is_relative_to(root / "rebuilt"):
         raise ValueError("Inside the repository, write plans under rebuilt/")
     payload = json.dumps(plan, ensure_ascii=False, allow_nan=False, sort_keys=True, indent=2) + "\n"
     output.parent.mkdir(parents=True, exist_ok=True)
