@@ -18,6 +18,7 @@ The 18 December 2026 release contains the tabular study, aggregate reports, figu
 | 6 December | [Controlled campaign completed](phase2/campaign_completion_2026-12-06.json) | 32,468 terminal stages on the reference laptop, including failures and blocked stages. |
 | 15 December | [Local rebuild](phase2/change_control_2026-12-14_reproduce_entry_point.md) and [change of reproduction requirement](phase2/change_control_2026-12-15_independent_reproduction.md) | A rebuild from saved fits allowed verified cache reuse. The project withdrew the second-student retraining requirement. |
 | 18 December | Public evidence edition | The public history was replaced to omit reviewer correspondence. Remaining changes cover reporting, verification and documentation. The original estimated values and figures are unchanged. |
+| 19 December | [Verification from saved predictions](VERIFICATION.md) | All published estimates and intervals were recalculated from saved predictions without cached estimates. No numerical result changed. No model was retrained. |
 
 A coauthor reviewed all four dataset mappings and [declared independence from creating those mappings](phase2/independent_data_review_protocol-v1.json). This role is distinct from external review and independent retraining. Supervisor review remains open. No independent full reproduction is claimed.
 

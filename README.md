@@ -1,6 +1,6 @@
 # FairLens reproducibility study
 
-[Release v1.1.0](https://github.com/Adeel-Haider-03/fairlens-reproducibility/releases/tag/v1.1.0) · [Verification runs](https://github.com/Adeel-Haider-03/fairlens-reproducibility/actions/workflows/verify.yml)
+[Verification from saved predictions](docs/VERIFICATION.md) · [Public checks on GitHub](https://github.com/Adeel-Haider-03/fairlens-reproducibility/actions/workflows/verify.yml?query=branch%3Amain)
 
 [Results](paper/README.md) · [Reproduction guide](docs/REPRODUCE.md) · [Per-run results](paper/runs/README.md) · [Experiment configurations](configs/README.md) · [Claims](paper/claim_evidence.csv) · [Supplement](paper/supplement.md) · [Provenance](docs/PUBLICATION.md)
 
@@ -10,7 +10,13 @@ In a [controlled test of AIF360 0.6.1](paper/tables/experiment-t3.md), changing 
 
 This repository contains the research code, per-run measurements and aggregate evidence. The [original FairLens application](https://github.com/Adeel-Haider-03/Fairlens) has its own repository. See the [historical source notes](backend/README.md) for the version under study.
 
-## Verify the public release
+## Verification completed on 19 December 2026
+
+We recalculated the estimates and bootstrap intervals from saved predictions without loading previously published estimates. **All 21 analyses completed and no numerical results changed.** The comparison covered 499 current table files, 27 figures and five supplementary files. All figures matched byte for byte. Differences in the other files were confined to code fingerprints and references to regenerated reports.
+
+This check used a separate installation on the original computer. It required restricted predictions and did not retrain the models. The [verification report](docs/VERIFICATION.md) explains how three interrupted analyses resumed and links to the [machine-readable record](docs/phase2/saved-prediction-verification-2026-12-19.json).
+
+## Reproduce the public tables and figures
 
 Use **Windows AMD64 and CPython 3.11.0**. Follow [setup](docs/REPRODUCE.md#1-environment) to install the 74 hash-locked packages and set `$python`. From the repository root in PowerShell, **one command regenerates the displayed results**. It needs no datasets or private files. Choose a new output folder or omit `--keep rebuilt/public` to verify in temporary storage.
 
@@ -24,11 +30,11 @@ Use **Windows AMD64 and CPython 3.11.0**. Follow [setup](docs/REPRODUCE.md#1-env
 | Configurations and runs | [Eight configurations](configs/README.md) cover the registered experiments. The [run files](paper/runs/README.md) preserve the disposition of every stage, including failures. The [calculation checks](docs/RUN_CHECKS.md) compare selected A and B estimates with the underlying per-run measurements. |
 | Tables and figures | The replay verifies 219 JSON reports and five historical TSVs, then regenerates 238 Markdown pages and 37 TSVs. All **499 current table files**, **27 figures** and **five supplementary exports** must match byte for byte. |
 
-The command also rebuilds five supplementary exports. It uses released estimates for the tables and figures. A separate [saved-prediction analysis](docs/REPRODUCE.md#7-rebuild-every-table-from-raw-results) recalculates the estimates and bootstrap intervals with restricted data. Neither path trains a model. Commands embedded in table pages refer to the original environment.
+The public command uses the released estimates. Commands embedded in individual table pages refer to the original analysis environment and may require restricted inputs.
 
 | To go further | Start here |
 | --- | --- |
-| Check the 59 automated claims and see the open supervisor review | [Evidence checks](docs/REPRODUCE.md#2-verify-the-released-results) |
+| Run the 60 automated evidence checks and see the open supervisor review | [Evidence checks](docs/REPRODUCE.md#2-verify-the-released-results) |
 | Review each reproducibility requirement and its limits | [Review checklist](docs/REPRODUCIBILITY.md) |
 | Regenerate the datasets and 40 splits, check T1, run tests or exercise models on synthetic data | [Public steps 3–6](docs/REPRODUCE.md#3-data) |
 | Check 77,808 historical summary rows against the five exported values per row | [Historical arithmetic check](docs/reviews/2026-12-17/check_historical.py) |
@@ -100,12 +106,12 @@ The team recorded an **internal protocol freeze** on 4 December 2026, before con
 
 - The [dataset reviewer](docs/phase2/independent_data_review_protocol-v1.json) was a coauthor who declared independence from creating the original mappings. The [worksheet](docs/phase2/manual-data-review.md) specifies that scope.
 - Controlled training ran on one laptop. A [shared synthetic fixture](docs/phase2/cross_machine_2026-12-04.json) differed on 6 of 37 stages on a second laptop. The [15 December decision](docs/phase2/change_control_2026-12-15_independent_reproduction.md) withdrew the second-student requirement. Independent retraining and a complete external reproduction remain unverified.
-- The [15 December rebuild](docs/phase2/change_control_2026-12-14_reproduce_entry_point.md) used saved fits and allowed verified cache reuse. We cannot establish how many bootstraps were recomputed.
+- The [15 December rebuild](docs/phase2/change_control_2026-12-14_reproduce_entry_point.md) allowed cached estimates. The [19 December verification](docs/VERIFICATION.md) separately recalculated the bootstrap intervals from saved predictions.
 - The 95% intervals are pointwise and exploratory. Test sets overlap across splits. We ran no confirmatory tests or multiplicity adjustment.
 - Baseline and reweighted XGBoost and LightGBM produced identical scores and decisions across the 30 tested seeds per dataset. [Those observations](paper/tables/experiment-a-f1.md#repeated-and-fixed-values) do not establish invariance to other seeds.
 - The [COMPAS screening-date restriction](paper/tables/compas-d21.md) reversed at least one mean difference in 7 of 39 A comparisons and 1 of 39 B comparisons. German Credit had only 38 younger people in its 200-row test set.
 
-**Review status · 18 December 2026.** The tabular experiments are complete. Supervisor and external review are pending before manuscript preparation. [Questions for review](docs/reviewer-guide-2026-12-18.md)
+**Review status as of 19 December 2026.** The tabular experiments and the verification from saved predictions are complete. Supervisor and external review remain open. [Questions for review](docs/reviewer-guide-2026-12-18.md)
 
 ## Citation and licensing
 

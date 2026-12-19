@@ -5,12 +5,13 @@
 Start in a short, writable path on Windows. Keep the same PowerShell session for the public checks. If a command fails, resolve it before continuing.
 
 ```powershell
-git clone --branch v1.1.0 --depth 1 https://github.com/Adeel-Haider-03/fairlens-reproducibility.git
-if ($LASTEXITCODE -ne 0) { throw 'Could not clone the release' }
+git clone --branch main --depth 1 https://github.com/Adeel-Haider-03/fairlens-reproducibility.git
+if ($LASTEXITCODE -ne 0) { throw 'Could not clone the research repository' }
 Set-Location -LiteralPath fairlens-reproducibility
+git rev-parse HEAD
 ```
 
-If you already have the release, start at its root.
+Record the printed commit for your run. If you already have this checkout, start at its root. The [19 December verification report](VERIFICATION.md) identifies the exact analysis revision and explains the differences between the public and restricted checks.
 
 | Goal | Steps | Inputs |
 | --- | --- | --- |
@@ -74,7 +75,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Evidence check failed' }
 See the [eight experiment configurations](../configs/README.md) for seed grids, model settings, dependencies and a one-cell example. The [per-run results guide](../paper/runs/README.md) explains the whole-partition measurements, recovery records, unavailable scores and separate repeatability records.
 
 - Expect `verification_scope` of `public-redacted` and `files_verified` of `10`. Ten files match the original registered digests. The public [study plan](../PLAN.md) and [v1.1 snapshot](phase2/analysis-snapshot-v1.1-public.zip) omit correspondence. The verifier checks the public plan separately. See the [publication note](PUBLICATION.md) and [original freeze ledger](phase2/campaign-gates-protocol-v1.json). The internal freeze record is dated 4 December. The public Git history starts with the redacted release on 18 December.
-- The [claim register](../paper/claim_evidence.csv) has 60 rows. Expect `59/59 evidence checks passed. 1 open item skipped.` The checks cover 33 excerpts, six JSON lookups, seven inventory checks and 13 calculations. Ten claims are classified as derived. Supervisor review is open. The checks cannot validate the interpretation of a claim.
+- The [claim register](../paper/claim_evidence.csv) has 61 rows. Expect `60/60 evidence checks passed. 1 open item skipped.` The checks cover 33 excerpts, seven JSON lookups, seven inventory checks and 13 calculations. Ten claims are classified as derived. OUT-13 checks the published verification record. The checks cannot validate the interpretation of a claim. Supervisor review remains open.
 - Aggregate replay checks **219 current JSON reports and five T2 TSVs** as inputs, regenerates **238 Markdown pages and 37 TSVs**, and redraws **27 figures**. All 499 current table files, including those 224 inputs, and all 27 figures must match byte for byte. One superseded German Credit JSON is excluded. Add `--keep rebuilt/public` to the aggregate command to retain the replay in a new directory.
 - Aggregate replay also regenerates and compares the five [supplementary TSVs](../paper/supplement.md) byte for byte. Run `& $python -B -m scripts.supplement` to repeat that check alone. For a separate calculation of 77,808 historical summaries from individual index values, run `& $python -B docs/reviews/2026-12-17/check_historical.py` without Python optimization flags.
 
@@ -136,6 +137,8 @@ Expect `passed`, `37`, `0` and `0` for an outcome like the [registered fixture](
 
 ### Portable analysis of saved predictions
 
+The [19 December verification](VERIFICATION.md) completed all 21 analyses in a separate installation on the original computer. Three analyses resumed after interruption. The published record preserves their individual jobs. The following procedure starts a new analysis in an empty destination.
+
 Start from **this public release**, complete steps 1, 3 and 4, and arrange [access to the restricted inputs](REPRODUCIBILITY.md#access-to-saved-predictions). The directory named `artifacts` must contain `campaign`, `track-l-v1`, `track-l-recovery-v1` and `full-recipes-eg-contract`. Keep its contents read-only. Point the two variables below to the original stores and preservation archive. No private plan or reviewer correspondence is needed.
 
 ```powershell
@@ -179,7 +182,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Missing or changed raw rebuild inputs' }
 
 Expect `files_verified` of `11` and `freeze` of `frozen` in the internal check. Preflight then checks prerequisites and coverage. The analysis drivers check prediction payloads during the rebuild. `--from-results` selects only the controlled store. `--keep` requires a new folder outside `paper/` and retains the log. Neither raw mode retrains models.
 
-Use `--recompute` to recalculate bootstrap estimates from saved predictions. Omitting it permits reuse of estimates after validation of input accounting and code hashes. The [15 December default run](phase2/change_control_2026-12-14_reproduce_entry_point.md#result-15-december-2026) took 491.6 minutes. Of 499 table files, 216 matched byte for byte and 283 matched after allowing a changed code fingerprint and dependent names and digests. All 27 figures matched the versions then in use. Later formatting changes are covered by step 2. The December run does not establish complete bootstrap recomputation.
+Use `--recompute` to recalculate bootstrap estimates from saved predictions. Omitting it permits reuse of estimates after validation of input accounting and code hashes. The [15 December default run](phase2/change_control_2026-12-14_reproduce_entry_point.md#result-15-december-2026) took 491.6 minutes and allowed cache reuse. That run could not establish which intervals were recalculated. The [19 December run](VERIFICATION.md) used the portable procedure with recalculation enabled and checked the current figures.
 
 ## 8. Retrain the controlled campaign
 
