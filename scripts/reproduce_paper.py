@@ -6,7 +6,8 @@ training code identity (research/artifacts.py), so adding one there would change
 identity of all saved stages. See docs/phase2/change_control_2026-12-14_reproduce_entry_point.md.
 
 Levels, from the repository root in the reference environment:
-  --aggregate   verify 219 current JSON reports and five T2 exports, redraw
+  --aggregate   check configurations, public stage metrics and selected calculations,
+                verify 219 current JSON reports and five T2 exports, redraw
                 238 Markdown pages, 37 TSVs, five supplementary exports and 27 figures without private inputs
   --prepare-t1  reconstruct the signed audit inputs from public data and splits,
                 then check all four T1 files without running the other analyses
@@ -176,15 +177,22 @@ def compare_content(rebuilt, reference, allowed_missing=frozenset()):
     for o, n in sorted(pairs.items()):
         if n not in new:
             continue
-        if old[o] == new[n]:
-            identical += 1
-            continue
         text = (reference / o).read_text("utf-8")
         if pattern is not None:
-            text = pattern.sub(lambda m: swaps[m.group(0)], text)
+            text, substitutions = pattern.subn(lambda m: swaps[m.group(0)], text)
+        else:
+            substitutions = 0
+        # An unchanged downstream file can still point to a retired report.
+        if not substitutions and old[o] == new[n]:
+            identical += 1
+            continue
         rebuilt_text = (rebuilt / n).read_text("utf-8")
         if o.endswith(".json"):
-            same = _without_provenance(json.loads(text)) == _without_provenance(json.loads(rebuilt_text))
+            # Python dictionary equality conflates booleans and numbers.
+            expected_object = _without_provenance(json.loads(text))
+            actual_object = _without_provenance(json.loads(rebuilt_text))
+            same = (json.dumps(expected_object, sort_keys=True, allow_nan=False)
+                    == json.dumps(actual_object, sort_keys=True, allow_nan=False))
         else:
             same = text == rebuilt_text
         if same:
@@ -200,6 +208,14 @@ def seed_cache(out, recompute):
     if not recompute:
         for path in TABLES.glob("*.json"):
             shutil.copy2(path, out / path.name)
+
+
+def check_public_runs():
+    """Validate run IDs before comparing independently calculated metrics with reports."""
+    for module, options in (("experiment_configs", ["--check"]), ("run_results", []), ("run_checks", [])):
+        result = subprocess.run([sys.executable, "-B", "-m", "scripts." + module, *options], cwd=ROOT)
+        if result.returncode:
+            raise ValueError(f"Public run verification failed in scripts.{module}")
 
 
 def main(argv=None):
@@ -264,10 +280,16 @@ def _execute(args, parser):
         tables, figures = work / "tables", work / "figures"
         if args.aggregate:
             from scripts.replay_tables import replay
-            from scripts.supplement import verify
+            from scripts.supplement import generate, SUPPLEMENT
             try:
+                check_public_runs()
                 replay(TABLES, tables)
-                verify(tables)
+                supplement = work / "supplement"
+                generate(tables, supplement)
+                differences, files = compare(supplement, SUPPLEMENT)
+                if differences or files != 5:
+                    raise ValueError(f"Supplement mismatch: {differences}")
+                print("Supplement: five consolidated TSVs match byte for byte.", flush=True)
             except (KeyError, OSError, TypeError, ValueError, RuntimeError) as exc:
                 parser.exit(1, f"Aggregate replay failed: {exc}\n")
             problems, matched = compare(tables, TABLES, SUPERSEDED)

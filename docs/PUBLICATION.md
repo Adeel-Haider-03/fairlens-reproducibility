@@ -2,7 +2,13 @@
 
 [Results index](../paper/README.md) · [Reproduction guide](REPRODUCE.md) · [Claim register](../paper/claim_evidence.csv)
 
-## What is in v1.0.0
+## What changed in v1.1.0
+
+The [review checklist](REPRODUCIBILITY.md) maps the reproduction requirements to files and commands. This version adds [per-run measurements](../paper/runs/README.md), [experiment configurations](../configs/README.md), [independent arithmetic checks](RUN_CHECKS.md) and a [saved-prediction analysis](REPRODUCE.md#7-rebuild-every-table-from-raw-results). It preserves the original registration and public redactions. No changes to scientific values in the published tables or figures were needed. The software release number and the study's internal analysis version are separate.
+
+The public run tables are allowlisted exports of saved measurements. No per-person score, outcome, protected-group value or row key is included. Distinct executions of the repeatability protocol can have the same configuration ID as a campaign stage. The two sources remain separate. See the [run file guide](../paper/runs/README.md) before comparing them.
+
+## Original public edition v1.0.0
 
 The 18 December 2026 release contains the tabular study, aggregate reports, figures, source checks, comparison code and supplementary exports. The [original application](../backend/README.md) is maintained separately. The release includes neither the datasets nor the private preservation archive, campaign outputs or individual predictions. Some private output fields can be linked to source rows, group membership and outcomes. Any distribution of those records requires a separate review.
 
@@ -28,14 +34,14 @@ The [public plan](../PLAN.md) preserves the registered text through the end of t
 
 The original ledger, approval, registered verification code and numerical report bindings still identify the original study. With the public checkout, use `python -B -m scripts.verify_public_snapshot`. The [public verification code](../scripts/verify_public_snapshot.py) pins the original ledger and approval by digest. For the duration of public reporting, it supplies a separate in-memory file inventory to the [registered comparison function](../scripts/verify_analysis_snapshot.py). Only the plan digest and the archive path and digest differ. The comparison checks every ZIP member against its expected hash and its working file. The ledger and signed data review are still checked against the original references.
 
-The output distinguishes ten original file matches from verification of the redacted public plan. It cannot authenticate the withheld text. No approval or signed file is rewritten. Original execution and raw rebuilds require the full original checkout with all 11 registered files. Its strict verifier deliberately rejects the public edition. Use the [public commands](REPRODUCE.md#2-verify-the-released-results) for this version.
+The output distinguishes ten original file matches from verification of the redacted public plan. It cannot authenticate the withheld text. No approval or signed file is rewritten. Original execution and the original internal driver require all 11 registered files. The separate read-only portable analysis uses the public derivative and independently verifies the saved execution identities. It cannot authorize new training. See [historical verification](HISTORICAL_REPLAY.md).
 
 ## Interpreting the checks
 
 - The aggregate replay verifies 224 input files and regenerates 275 other table files, 27 figures and five consolidated TSVs. It leaves out one superseded German Credit JSON retained for provenance.
 - [The historical arithmetic check](reviews/2026-12-17/check_historical.py) uses the five published index values per row. The [calculation from saved test labels](reviews/2026-12-17/check_primary.py) requires the private prediction store. Neither check recreates training.
 - The public source and split procedure rebuilds T1 and verifies the signed audit digests. Reusing the original serialization metadata recovers the signed bytes. It does not create another signature or a new review.
-- A passing [workflow](../.github/workflows/verify.yml) checks the public protocol, claim references and aggregate replay on Windows. It does not run the private analysis or train the study models.
+- A passing [workflow](../.github/workflows/verify.yml) checks the public protocol, claim references, configuration plans, per-run exports, selected numerical calculations and aggregate replay on Windows. It does not run the private analysis or train the study models.
 
 ## Historical cross-references
 

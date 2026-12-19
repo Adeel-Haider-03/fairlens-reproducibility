@@ -5,7 +5,7 @@
 Start in a short, writable path on Windows. Keep the same PowerShell session for the public checks. If a command fails, resolve it before continuing.
 
 ```powershell
-git clone --branch v1.0.0 --depth 1 https://github.com/Adeel-Haider-03/fairlens-reproducibility.git
+git clone --branch v1.1.0 --depth 1 https://github.com/Adeel-Haider-03/fairlens-reproducibility.git
 if ($LASTEXITCODE -ne 0) { throw 'Could not clone the release' }
 Set-Location -LiteralPath fairlens-reproducibility
 ```
@@ -18,10 +18,10 @@ If you already have the release, start at its root.
 | Reconstruct datasets, splits and T1 | [3](#3-data)–[4](#4-splits) | Step 1 and the public source files |
 | Run the test suite | [5](#5-tests) | Steps 1, 3 and 4 |
 | Exercise model implementations on synthetic data | [6](#6-method-fixture) | Step 1 |
-| Rebuild from saved predictions | [7](#7-rebuild-every-table-from-raw-results) | Original Laptop A runtime, internal snapshot, public data and private evidence |
+| Rebuild from saved predictions | [7](#7-rebuild-every-table-from-raw-results) | Steps 1, 3 and 4 plus restricted evidence |
 | Train the controlled campaign again | [8](#8-retrain-the-controlled-campaign) | Original Laptop A runtime, internal snapshot and a separate checkout with public data and splits |
 
-**Steps 1–6 are public. Steps 7 and 8 document the internal procedures.** A [coauthor](../CITATION.cff) who [declared independence from creating the mappings](phase2/independent_data_review_protocol-v1.json) reviewed the four dataset definitions. The [15 December change record](phase2/change_control_2026-12-15_independent_reproduction.md) withdrew the second-student reproduction requirement. Independent retraining and full reproduction remain unverified.
+**Steps 1–6 use public materials. Step 7 needs saved predictions. Step 8 covers original training.** A [coauthor](../CITATION.cff) who [declared independence from creating the mappings](phase2/independent_data_review_protocol-v1.json) reviewed the four dataset definitions. The [15 December change record](phase2/change_control_2026-12-15_independent_reproduction.md) withdrew the second-student reproduction requirement. Independent retraining remains unverified.
 
 ## 1. Environment
 
@@ -49,14 +49,29 @@ Expect `passed`. The [lock](../research/environments/README.md) pins 74 packages
 
 ## 2. Verify the released results
 
+**One command after setup** checks the public protocol, configurations and run files, repeats [selected calculations](RUN_CHECKS.md), and renders the tables, figures and supplements. It fails on a mismatch. Choose an unused folder. Omit `--keep rebuilt/public` for a temporary verification run.
+
+```powershell
+& $python -B -m scripts.reproduce_paper --aggregate --keep rebuilt/public
+if ($LASTEXITCODE -ne 0) { throw 'Public reproduction failed' }
+```
+
+The output folders are `tables/`, `figures/` and `supplement/`. The reference copies in `paper/` remain unchanged. To inspect the individual checks and the separate claim audit, use the following commands.
+
 ```powershell
 & $python -B -m scripts.verify_public_snapshot
 if ($LASTEXITCODE -ne 0) { throw 'Public snapshot verification failed' }
+& $python -B -m scripts.experiment_configs --check
+if ($LASTEXITCODE -ne 0) { throw 'Configuration check failed' }
+& $python -B -m scripts.run_results
+if ($LASTEXITCODE -ne 0) { throw 'Run inventory failed' }
+& $python -B -m scripts.run_checks
+if ($LASTEXITCODE -ne 0) { throw 'Per-run calculation check failed' }
 & $python -B -m scripts.claim_evidence
 if ($LASTEXITCODE -ne 0) { throw 'Evidence check failed' }
-& $python -B -m scripts.reproduce_paper --aggregate
-if ($LASTEXITCODE -ne 0) { throw 'Aggregate replay failed' }
 ```
+
+See the [eight experiment configurations](../configs/README.md) for seed grids, model settings, dependencies and a one-cell example. The [per-run results guide](../paper/runs/README.md) explains the whole-partition measurements, recovery records, unavailable scores and separate repeatability records.
 
 - Expect `verification_scope` of `public-redacted` and `files_verified` of `10`. Ten files match the original registered digests. The public [study plan](../PLAN.md) and [v1.1 snapshot](phase2/analysis-snapshot-v1.1-public.zip) omit correspondence. The verifier checks the public plan separately. See the [publication note](PUBLICATION.md) and [original freeze ledger](phase2/campaign-gates-protocol-v1.json). The internal freeze record is dated 4 December. The public Git history starts with the redacted release on 18 December.
 - The [claim register](../paper/claim_evidence.csv) has 60 rows. Expect `59/59 evidence checks passed. 1 open item skipped.` The checks cover 33 excerpts, six JSON lookups, seven inventory checks and 13 calculations. Ten claims are classified as derived. Supervisor review is open. The checks cannot validate the interpretation of a claim.
@@ -119,9 +134,28 @@ Expect `passed`, `37`, `0` and `0` for an outcome like the [registered fixture](
 
 ## 7. Rebuild every table from raw results
 
-### Why the last two steps are machine-bound
+### Portable analysis of saved predictions
 
-The [cross-machine comparison](phase2/cross_machine_2026-12-04.json) found differences in six of 37 synthetic stages. Under [decision D20](../PLAN.md), the controlled launcher and historical T2 admission require the original Laptop A runtime and code identity. A successful fresh installation in step 1 does not confer that identity.
+Start from **this public release**, complete steps 1, 3 and 4, and arrange [access to the restricted inputs](REPRODUCIBILITY.md#access-to-saved-predictions). The directory named `artifacts` must contain `campaign`, `track-l-v1`, `track-l-recovery-v1` and `full-recipes-eg-contract`. Keep its contents read-only. Point the two variables below to the original stores and preservation archive. No private plan or reviewer correspondence is needed.
+
+```powershell
+$stores = 'D:\evidence\artifacts'
+$archive = 'D:\evidence\fairlens-pre-research-2026-11-16.zip'
+& $python -B -m scripts.portable_rebuild --artifacts $stores --archive $archive --output rebuilt/uncached
+if ($LASTEXITCODE -ne 0) { throw 'Saved-prediction analysis failed' }
+```
+
+Use `--preflight` in place of `--output rebuilt/uncached` for a prerequisite check alone. Preflight verifies the lock, installed versions, public snapshot, source and split bindings, campaign coverage and historical records. The analysis reads and verifies the prediction payloads as needed. [Historical verification](HISTORICAL_REPLAY.md) checks the original training identity separately from the installation reading the results. This route cannot admit a training run.
+
+The [driver](../scripts/portable_rebuild.py) uses an empty destination and requests recalculation on all stages that can reuse estimates. It launches 21 analysis steps, including seven A contrast families. It never loads published estimates to seed a cache. Some analyses reuse identical calculations within the same invocation. All comparisons start from saved fits. Allow many hours. The default runs one stage at a time. Some stages use worker processes. On a machine with available memory, `--jobs 2` permits two independent stages at once.
+
+Each step writes a local log. A successful run leaves `verified.json` plus `tables/`, `figures/` and `supplement/`. Check that the counts cover 499 table files, 27 figures and five supplements. Table comparisons allow changes in analysis code fingerprints and dependent names and checksums. Supplement comparisons allow the corresponding filenames. All other content must agree. Every figure must match byte for byte. On failure, inspect the step log and use a new destination after resolving the problem. Logs can contain local paths. Do not publish them without review.
+
+### Original machine-bound procedure
+
+The following is retained for the original investigators. Reviewers using the portable procedure can stop here.
+
+The [cross-machine comparison](phase2/cross_machine_2026-12-04.json) found differences in six of 37 synthetic stages. Under [decision D20](../PLAN.md), the controlled launcher and original historical T2 admission require the original Laptop A runtime and code identity. A fresh installation does not confer that identity.
 
 **Internal procedure.** Use the original registered interpreter and internal checkout on Laptop A with the original plan and unredacted v1.1 archive. The original verifier checks all 11 registered files against their original digests. It will reject a public checkout by design. Keep internal files separate from any public release. The release includes the [manifest](../data/prepared/campaign/manifest-0b2a403dd197c243.json). The raw stores and preservation ZIP remain private because some records contain linkable row identifiers, groups, outcomes and predictions.
 

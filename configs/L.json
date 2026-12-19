@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "experiment": "L",
+  "select": {},
+  "manifest": "data/prepared/campaign/manifest-0b2a403dd197c243.json",
+  "manifest_sha256": "c26db2024a4925ed2780a890931f6f5b1c61987a094d00657744d8ad956be293",
+  "environment_lock": "research/environments/windows-cp311.lock.txt",
+  "environment_lock_sha256": "7ae69575d0faef230ab15a532d0916e0f492eb3cc21a6a08a9a73b57606d403d",
+  "datasets": [
+    "adult",
+    "compas",
+    "german",
+    "taiwan"
+  ],
+  "analysis_bootstrap_seed": 4000,
+  "design": {
+    "bindings": "docs/phase2/legacy_bindings_2026-12-13.json",
+    "bindings_sha256": "80df99661d19b26265f9dddb9198157d1996fce9b206578ea96d0ec40bf89f39",
+    "legacy_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "families": [
+      "LightGBM",
+      "RF",
+      "TabNet",
+      "XGBoost"
+    ],
+    "rungs": [
+      "historical",
+      "favorable_labels",
+      "training_only_preprocessing",
+      "single_protected_and_truthful_labels",
+      "separated_rng",
+      "german_group",
+      "joint_60_20_20_split",
+      "onehot"
+    ],
+    "required_outputs": [
+      "baseline",
+      "reweighing",
+      "adb",
+      "ceo_raw",
+      "historical_guard"
+    ],
+    "d18": {
+      "dataset": "adult",
+      "branch": "D18_class_balanced_baseline",
+      "sampling": "retain_all_training_rows_then_oversample_minority_to_majority_count_then_shuffle",
+      "sampler_seed": 6000,
+      "validation_and_test_balanced": false
+    }
+  },
+  "targets_by_kind": {
+    "legacy_fit": 20,
+    "legacy_task": 580
+  },
+  "additional_dependencies": 0
+}

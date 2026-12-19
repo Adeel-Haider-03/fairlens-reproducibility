@@ -1,38 +1,38 @@
 # FairLens reproducibility study
 
-[Release v1.0.0](https://github.com/Adeel-Haider-03/fairlens-reproducibility/releases/tag/v1.0.0) · [Verification runs](https://github.com/Adeel-Haider-03/fairlens-reproducibility/actions/workflows/verify.yml)
+[Release v1.1.0](https://github.com/Adeel-Haider-03/fairlens-reproducibility/releases/tag/v1.1.0) · [Verification runs](https://github.com/Adeel-Haider-03/fairlens-reproducibility/actions/workflows/verify.yml)
 
-[Results index](paper/README.md) · [Reproduction guide](docs/REPRODUCE.md) · [Claim register](paper/claim_evidence.csv) · [Supplementary tables](paper/supplement.md) · [Publication notes](docs/PUBLICATION.md)
+[Results](paper/README.md) · [Reproduction guide](docs/REPRODUCE.md) · [Per-run results](paper/runs/README.md) · [Experiment configurations](configs/README.md) · [Claims](paper/claim_evidence.csv) · [Supplement](paper/supplement.md) · [Provenance](docs/PUBLICATION.md)
 
 FairLens studies how reweighing, adversarial debiasing (ADB) and calibrated equalized odds (CEO) interact on four tabular datasets. We reconstruct earlier results, trace which weights and scores pass between stages, and measure how conclusions change across training seeds and data splits.
 
 In a [controlled test of AIF360 0.6.1](paper/tables/experiment-t3.md), changing instance weights changed **0 of 128** ADB test scores and **128 of 128** logistic regression scores. ADB trained a new neural network with unweighted losses. [Resampling the training rows](paper/tables/experiment-a-c3.md) is a separate experiment.
 
-This repository contains the research code and aggregate evidence. The [original FairLens application](https://github.com/Adeel-Haider-03/Fairlens) has its own repository. See the [historical source notes](backend/README.md) for the version under study.
+This repository contains the research code, per-run measurements and aggregate evidence. The [original FairLens application](https://github.com/Adeel-Haider-03/Fairlens) has its own repository. See the [historical source notes](backend/README.md) for the version under study.
 
 ## Verify the public release
 
-Use **Windows AMD64 and CPython 3.11.0**. Follow the [v1.0.0 setup guide](docs/REPRODUCE.md) to clone the release, install the hash-locked packages and set `$python`. Run these commands from the repository root in PowerShell. No datasets or private results are needed.
+Use **Windows AMD64 and CPython 3.11.0**. Follow [setup](docs/REPRODUCE.md#1-environment) to install the 74 hash-locked packages and set `$python`. From the repository root in PowerShell, **one command regenerates the displayed results**. It needs no datasets or private files. Choose a new output folder or omit `--keep rebuilt/public` to verify in temporary storage.
 
 ```powershell
-& $python -B -m scripts.verify_public_snapshot
-& $python -B -m scripts.claim_evidence
-& $python -B -m scripts.reproduce_paper --aggregate
+& $python -B -m scripts.reproduce_paper --aggregate --keep rebuilt/public
 ```
 
 | Check | What to expect |
 | --- | --- |
 | Public protocol | The [public archive](docs/phase2/analysis-snapshot-v1.1-public.zip) includes ten files matching their original registered hashes and a separately checked plan with reviewer correspondence removed. |
-| Claims | 59 evidence checks pass. Supervisor review remains open. The checks verify citations to local evidence and repeat selected calculations. Interpretation still requires judgment. |
+| Configurations and runs | [Eight configurations](configs/README.md) cover the registered experiments. The [run files](paper/runs/README.md) preserve the disposition of every stage, including failures. The [calculation checks](docs/RUN_CHECKS.md) compare selected A and B estimates with the underlying per-run measurements. |
 | Tables and figures | The replay verifies 219 JSON reports and five historical TSVs, then regenerates 238 Markdown pages and 37 TSVs. All **499 current table files**, **27 figures** and **five supplementary exports** must match byte for byte. |
 
-The replay uses released estimates. It does not refit models or recompute estimates from individual predictions. Commands embedded in generated table pages describe the original environment and may require private stores.
+The command also rebuilds five supplementary exports. It uses released estimates for the tables and figures. A separate [saved-prediction analysis](docs/REPRODUCE.md#7-rebuild-every-table-from-raw-results) recalculates the estimates and bootstrap intervals with restricted data. Neither path trains a model. Commands embedded in table pages refer to the original environment.
 
 | To go further | Start here |
 | --- | --- |
+| Check the 59 automated claims and see the open supervisor review | [Evidence checks](docs/REPRODUCE.md#2-verify-the-released-results) |
+| Review each reproducibility requirement and its limits | [Review checklist](docs/REPRODUCIBILITY.md) |
 | Regenerate the datasets and 40 splits, check T1, run tests or exercise models on synthetic data | [Public steps 3–6](docs/REPRODUCE.md#3-data) |
 | Check 77,808 historical summary rows against the five exported values per row | [Historical arithmetic check](docs/reviews/2026-12-17/check_historical.py) |
-| Understand the private inputs and reference machine required for a full rebuild or retraining | [Internal steps 7–8](docs/REPRODUCE.md#7-rebuild-every-table-from-raw-results) |
+| Recompute estimates from saved predictions or retrain the controlled study | [Restricted inputs and training](docs/REPRODUCE.md#7-rebuild-every-table-from-raw-results) |
 
 ## Main results
 
@@ -84,7 +84,7 @@ Of **32,468 controlled stages**, 31,727 succeeded, 327 failed numerically and 41
 
 The [dataset specifications](research/configs/datasets/README.md) define the sources, groups and outcomes. The preparation scripts generate datasets and splits locally. Compare them against [Table T1](paper/tables/experiment-t1.md) and the [split checksums](paper/tables/experiment-t1-splits.tsv).
 
-The preservation archive and raw run stores remain private. Some predictions can be linked to source rows and include group membership and outcomes. Sharing those records would require separate review.
+The [run exports](paper/runs/README.md) include whole-partition metrics, identifiers, settings and status. The preservation archive and full run stores remain private. Some predictions can be linked to source rows, group membership and outcomes. See [access and verification](docs/REPRODUCIBILITY.md#access-to-saved-predictions).
 
 | Directory | Contents |
 | --- | --- |

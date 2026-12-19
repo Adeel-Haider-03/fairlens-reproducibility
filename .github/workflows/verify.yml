@@ -53,5 +53,13 @@ jobs:
       - name: Check claims against their sources
         run: ./.venvs/fairlens-reference/Scripts/python.exe -B -m scripts.claim_evidence
 
-      - name: Regenerate tables, figures and supplements from released evidence
-        run: ./.venvs/fairlens-reference/Scripts/python.exe -B -m scripts.reproduce_paper --aggregate
+      - name: Test run exports, configurations and saved-result verification
+        shell: pwsh
+        run: |
+          foreach ($module in 'experiment_configs','run_results','run_checks','historical_replay','portable_rebuild','reproduce_paper') {
+            ./.venvs/fairlens-reference/Scripts/python.exe -B -m unittest discover -s tests -p "test_$module.py"
+            if ($LASTEXITCODE -ne 0) { throw "Verification tests failed for $module" }
+          }
+
+      - name: Verify per-run calculations and regenerate the paper
+        run: ./.venvs/fairlens-reference/Scripts/python.exe -B -m scripts.reproduce_paper --aggregate --keep rebuilt/public

@@ -1,0 +1,618 @@
+{
+  "schema_version": 1,
+  "experiment": "B",
+  "select": {},
+  "manifest": "data/prepared/campaign/manifest-0b2a403dd197c243.json",
+  "manifest_sha256": "c26db2024a4925ed2780a890931f6f5b1c61987a094d00657744d8ad956be293",
+  "environment_lock": "research/environments/windows-cp311.lock.txt",
+  "environment_lock_sha256": "7ae69575d0faef230ab15a532d0916e0f492eb3cc21a6a08a9a73b57606d403d",
+  "datasets": [
+    "adult",
+    "compas",
+    "german",
+    "taiwan"
+  ],
+  "analysis_bootstrap_seed": 4000,
+  "design": {
+    "split_seeds": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009
+    ],
+    "training_seeds": [
+      1000
+    ],
+    "prediction_seeds": [
+      3000
+    ],
+    "sampler_seeds": [
+      5000
+    ],
+    "repeat_ids": [
+      0
+    ],
+    "representations": [
+      {
+        "encoding": "onehot",
+        "include_protected": true
+      }
+    ],
+    "threads": [
+      6
+    ],
+    "recipes": [
+      {
+        "system": "B-LR",
+        "arm": "B",
+        "family": "LR",
+        "parameters": {
+          "C": 1.0,
+          "class_weight": null,
+          "max_iter": 2000,
+          "regularization": "L2",
+          "solver": "lbfgs"
+        },
+        "remaining_defaults": "resolve from validated locked library before execution",
+        "scale_numeric": true
+      },
+      {
+        "system": "RW-LR",
+        "arm": "RW",
+        "family": "LR",
+        "parameters": {
+          "C": 1.0,
+          "class_weight": null,
+          "max_iter": 2000,
+          "regularization": "L2",
+          "solver": "lbfgs"
+        },
+        "remaining_defaults": "resolve from validated locked library before execution",
+        "scale_numeric": true
+      },
+      {
+        "system": "B-RF",
+        "arm": "B",
+        "family": "RF",
+        "parameters": {
+          "class_weight": null,
+          "max_depth": null,
+          "n_estimators": 100
+        },
+        "remaining_defaults": "resolve from validated locked library before execution",
+        "scale_numeric": false
+      },
+      {
+        "system": "RW-RF",
+        "arm": "RW",
+        "family": "RF",
+        "parameters": {
+          "class_weight": null,
+          "max_depth": null,
+          "n_estimators": 100
+        },
+        "remaining_defaults": "resolve from validated locked library before execution",
+        "scale_numeric": false
+      },
+      {
+        "system": "B-XGBoost",
+        "arm": "B",
+        "family": "XGBoost",
+        "parameters": {
+          "n_estimators": 100,
+          "objective": "binary:logistic"
+        },
+        "remaining_defaults": "resolve from validated locked library before execution",
+        "scale_numeric": false
+      },
+      {
+        "system": "RW-XGBoost",
+        "arm": "RW",
+        "family": "XGBoost",
+        "parameters": {
+          "n_estimators": 100,
+          "objective": "binary:logistic"
+        },
+        "remaining_defaults": "resolve from validated locked library before execution",
+        "scale_numeric": false
+      },
+      {
+        "system": "B-LightGBM",
+        "arm": "B",
+        "family": "LightGBM",
+        "parameters": {
+          "n_estimators": 100,
+          "objective": "binary"
+        },
+        "remaining_defaults": "resolve from validated locked library before execution",
+        "scale_numeric": false
+      },
+      {
+        "system": "RW-LightGBM",
+        "arm": "RW",
+        "family": "LightGBM",
+        "parameters": {
+          "n_estimators": 100,
+          "objective": "binary"
+        },
+        "remaining_defaults": "resolve from validated locked library before execution",
+        "scale_numeric": false
+      },
+      {
+        "system": "B-TabNet",
+        "arm": "B",
+        "family": "TabNet",
+        "parameters": {
+          "batch_size": 1024,
+          "early_stopping": false,
+          "learning_rate": 0.02,
+          "max_epochs": 50,
+          "n_a": 16,
+          "n_d": 16,
+          "n_steps": 3,
+          "optimizer": "Adam",
+          "virtual_batch_size": 128,
+          "weight_routing": "none"
+        },
+        "remaining_defaults": "resolve from validated locked library before execution",
+        "scale_numeric": false
+      },
+      {
+        "system": "RW-TabNet",
+        "arm": "RW",
+        "family": "TabNet",
+        "parameters": {
+          "batch_size": 1024,
+          "early_stopping": false,
+          "learning_rate": 0.02,
+          "max_epochs": 50,
+          "n_a": 16,
+          "n_d": 16,
+          "n_steps": 3,
+          "optimizer": "Adam",
+          "virtual_batch_size": 128,
+          "weight_routing": "sampler"
+        },
+        "remaining_defaults": "resolve from validated locked library before execution",
+        "scale_numeric": false
+      },
+      {
+        "system": "NN",
+        "adversary_loss_weight": 0.1,
+        "batch_size": 256,
+        "debias": false,
+        "family": "aif360_neural",
+        "hidden_units": 200,
+        "learning_rate": "aif360_0.6.1_exponential_decay",
+        "num_epochs": 50,
+        "sampling": "original_rows",
+        "scale_numeric": true
+      },
+      {
+        "system": "ADB",
+        "adversary_loss_weight": 0.1,
+        "batch_size": 256,
+        "debias": true,
+        "family": "aif360_neural",
+        "hidden_units": 200,
+        "learning_rate": "aif360_0.6.1_exponential_decay",
+        "num_epochs": 50,
+        "sampling": "original_rows",
+        "scale_numeric": true
+      },
+      {
+        "system": "URS-ADB",
+        "adversary_loss_weight": 0.1,
+        "batch_size": 256,
+        "debias": true,
+        "family": "aif360_neural",
+        "hidden_units": 200,
+        "learning_rate": "aif360_0.6.1_exponential_decay",
+        "num_epochs": 50,
+        "sampling": "uniform",
+        "scale_numeric": true
+      },
+      {
+        "system": "RRS-ADB",
+        "adversary_loss_weight": 0.1,
+        "batch_size": 256,
+        "debias": true,
+        "family": "aif360_neural",
+        "hidden_units": 200,
+        "learning_rate": "aif360_0.6.1_exponential_decay",
+        "num_epochs": 50,
+        "sampling": "reweighing",
+        "scale_numeric": true
+      },
+      {
+        "system": "EG-LR",
+        "arm": "EG",
+        "family": "LR",
+        "parameters": {
+          "C": 1.0,
+          "class_weight": null,
+          "max_iter": 2000,
+          "regularization": "L2",
+          "solver": "lbfgs"
+        },
+        "reduction": {
+          "constraint": "EqualizedOdds",
+          "difference_bound": 0.01,
+          "eps": 0.01,
+          "max_iter": 50
+        },
+        "remaining_defaults": "resolve from validated locked library before execution",
+        "scale_numeric": true
+      },
+      {
+        "system": "EG-RF",
+        "arm": "EG",
+        "family": "RF",
+        "parameters": {
+          "class_weight": null,
+          "max_depth": null,
+          "n_estimators": 100
+        },
+        "reduction": {
+          "constraint": "EqualizedOdds",
+          "difference_bound": 0.01,
+          "eps": 0.01,
+          "max_iter": 50
+        },
+        "remaining_defaults": "resolve from validated locked library before execution",
+        "scale_numeric": false
+      }
+    ],
+    "postprocessors": [
+      {
+        "parent": "B-LR",
+        "ceo_validity": "strict",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "CEO",
+        "parameters": {
+          "cost_constraint": "weighted",
+          "threshold": 0.5
+        },
+        "parent_score_transform": "none"
+      },
+      {
+        "parent": "B-LR",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "TO",
+        "parameters": {
+          "constraints": "equalized_odds",
+          "flip": false,
+          "grid_size": 1000,
+          "objective": "accuracy_score",
+          "predict_method": "predict_proba",
+          "prefit": true
+        },
+        "parent_score_transform": "none"
+      },
+      {
+        "parent": "RW-LR",
+        "ceo_validity": "strict",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "CEO",
+        "parameters": {
+          "cost_constraint": "weighted",
+          "threshold": 0.5
+        },
+        "parent_score_transform": "none"
+      },
+      {
+        "parent": "RW-LR",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "TO",
+        "parameters": {
+          "constraints": "equalized_odds",
+          "flip": false,
+          "grid_size": 1000,
+          "objective": "accuracy_score",
+          "predict_method": "predict_proba",
+          "prefit": true
+        },
+        "parent_score_transform": "none"
+      },
+      {
+        "parent": "B-RF",
+        "ceo_validity": "strict",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "CEO",
+        "parameters": {
+          "cost_constraint": "weighted",
+          "threshold": 0.5
+        },
+        "parent_score_transform": "none"
+      },
+      {
+        "parent": "B-RF",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "TO",
+        "parameters": {
+          "constraints": "equalized_odds",
+          "flip": false,
+          "grid_size": 1000,
+          "objective": "accuracy_score",
+          "predict_method": "predict_proba",
+          "prefit": true
+        },
+        "parent_score_transform": "none"
+      },
+      {
+        "parent": "RW-RF",
+        "ceo_validity": "strict",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "CEO",
+        "parameters": {
+          "cost_constraint": "weighted",
+          "threshold": 0.5
+        },
+        "parent_score_transform": "none"
+      },
+      {
+        "parent": "RW-RF",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "TO",
+        "parameters": {
+          "constraints": "equalized_odds",
+          "flip": false,
+          "grid_size": 1000,
+          "objective": "accuracy_score",
+          "predict_method": "predict_proba",
+          "prefit": true
+        },
+        "parent_score_transform": "none"
+      },
+      {
+        "parent": "NN",
+        "ceo_validity": "strict",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "CEO",
+        "parameters": {
+          "cost_constraint": "weighted",
+          "threshold": 0.5
+        },
+        "parent_score_transform": "none"
+      },
+      {
+        "parent": "NN",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "TO",
+        "parameters": {
+          "constraints": "equalized_odds",
+          "flip": false,
+          "grid_size": 1000,
+          "objective": "accuracy_score",
+          "predict_method": "predict_proba",
+          "prefit": true
+        },
+        "parent_score_transform": "none"
+      },
+      {
+        "parent": "ADB",
+        "ceo_validity": "strict",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "CEO",
+        "parameters": {
+          "cost_constraint": "weighted",
+          "threshold": 0.5
+        },
+        "parent_score_transform": "none"
+      },
+      {
+        "parent": "ADB",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "TO",
+        "parameters": {
+          "constraints": "equalized_odds",
+          "flip": false,
+          "grid_size": 1000,
+          "objective": "accuracy_score",
+          "predict_method": "predict_proba",
+          "prefit": true
+        },
+        "parent_score_transform": "none"
+      },
+      {
+        "parent": "ADB",
+        "ceo_validity": "legacy_library_comparison",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "CEO",
+        "parameters": {
+          "cost_constraint": "fnr",
+          "threshold": 0.5
+        },
+        "parent_score_transform": "legacy_clip_0.001_0.999"
+      },
+      {
+        "parent": "ADB",
+        "ceo_validity": "legacy_library_comparison",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "CEO",
+        "parameters": {
+          "cost_constraint": "fpr",
+          "threshold": 0.5
+        },
+        "parent_score_transform": "legacy_clip_0.001_0.999"
+      },
+      {
+        "parent": "ADB",
+        "ceo_validity": "legacy_library_comparison",
+        "fit_partition": "validation",
+        "fit_prediction_seed": 3000,
+        "method": "CEO",
+        "parameters": {
+          "cost_constraint": "weighted",
+          "threshold": 0.5
+        },
+        "parent_score_transform": "legacy_clip_0.001_0.999"
+      }
+    ],
+    "policies": [
+      {
+        "fallback": null,
+        "accuracy_min": "validation_majority",
+        "balanced_accuracy_min": 0.55,
+        "decision_partition": "validation",
+        "dependency_requirement": "inspect_success_or_failure",
+        "policy": "guard",
+        "positive_rate_interval": [
+          0.02,
+          0.98
+        ],
+        "threshold": "off"
+      },
+      {
+        "fallback": "RW-RF",
+        "accuracy_min": "validation_majority",
+        "balanced_accuracy_min": 0.55,
+        "decision_partition": "validation",
+        "dependency_requirement": "inspect_success_or_failure",
+        "policy": "guard",
+        "positive_rate_interval": [
+          0.02,
+          0.98
+        ],
+        "threshold": 0
+      },
+      {
+        "fallback": "RW-RF",
+        "accuracy_min": "validation_majority",
+        "balanced_accuracy_min": 0.55,
+        "decision_partition": "validation",
+        "dependency_requirement": "inspect_success_or_failure",
+        "policy": "guard",
+        "positive_rate_interval": [
+          0.02,
+          0.98
+        ],
+        "threshold": 25
+      },
+      {
+        "fallback": "RW-RF",
+        "accuracy_min": "validation_majority",
+        "balanced_accuracy_min": 0.55,
+        "decision_partition": "validation",
+        "dependency_requirement": "inspect_success_or_failure",
+        "policy": "guard",
+        "positive_rate_interval": [
+          0.02,
+          0.98
+        ],
+        "threshold": 50
+      },
+      {
+        "fallback": "RW-RF",
+        "accuracy_min": "validation_majority",
+        "balanced_accuracy_min": 0.55,
+        "decision_partition": "validation",
+        "dependency_requirement": "inspect_success_or_failure",
+        "policy": "guard",
+        "positive_rate_interval": [
+          0.02,
+          0.98
+        ],
+        "threshold": 100
+      },
+      {
+        "fallback": "RW-LR",
+        "accuracy_min": "validation_majority",
+        "balanced_accuracy_min": 0.55,
+        "decision_partition": "validation",
+        "dependency_requirement": "inspect_success_or_failure",
+        "policy": "guard",
+        "positive_rate_interval": [
+          0.02,
+          0.98
+        ],
+        "threshold": 0
+      },
+      {
+        "fallback": "RW-LR",
+        "accuracy_min": "validation_majority",
+        "balanced_accuracy_min": 0.55,
+        "decision_partition": "validation",
+        "dependency_requirement": "inspect_success_or_failure",
+        "policy": "guard",
+        "positive_rate_interval": [
+          0.02,
+          0.98
+        ],
+        "threshold": 25
+      },
+      {
+        "fallback": "RW-LR",
+        "accuracy_min": "validation_majority",
+        "balanced_accuracy_min": 0.55,
+        "decision_partition": "validation",
+        "dependency_requirement": "inspect_success_or_failure",
+        "policy": "guard",
+        "positive_rate_interval": [
+          0.02,
+          0.98
+        ],
+        "threshold": 50
+      },
+      {
+        "fallback": "RW-LR",
+        "accuracy_min": "validation_majority",
+        "balanced_accuracy_min": 0.55,
+        "decision_partition": "validation",
+        "dependency_requirement": "inspect_success_or_failure",
+        "policy": "guard",
+        "positive_rate_interval": [
+          0.02,
+          0.98
+        ],
+        "threshold": 100
+      },
+      {
+        "fallback": "RW-RF",
+        "accuracy_tolerance": 1e-09,
+        "balanced_accuracy_min": 0.55,
+        "decision_partition": "validation",
+        "dependency_requirement": "inspect_success_or_failure",
+        "policy": "legacy_adaptive_ceo_on_corrected_parent",
+        "positive_rate_interval": [
+          0.02,
+          0.98
+        ],
+        "spd_round_digits": 4,
+        "support_min": 50,
+        "tie_order": [
+          "fnr",
+          "fpr",
+          "weighted"
+        ]
+      }
+    ]
+  },
+  "targets_by_kind": {
+    "fit": 640,
+    "policy": 400,
+    "postprocess_fit": 600,
+    "prediction": 1240
+  },
+  "additional_dependencies": 0
+}

@@ -70,3 +70,7 @@ German Credit has 38 observations in the smaller validation group. At minimum si
 The [tables directory](tables) holds 238 Markdown pages, 42 TSVs and 220 JSON reports. Current results use 219 of those reports. [The earlier German Credit C1 random-forest report](tables/german-a-c1-rf-7013b505abb86eaa.json) is preserved for provenance and excluded from the 499-file replay. Follow the report linked by the relevant current table when several filenames share a prefix.
 
 The replay also checks [five supplementary exports](supplement) and [27 figures](figures) in addition to those 499 files. See the [supplement guide](supplement.md) for row counts, units and the scope of each analysis.
+
+## Run records and analysis settings
+
+The [per-run results](runs/README.md) provide whole-partition metrics and failure status. Use the [experiment configurations](../configs/README.md) to match a stage to its design and the [calculation checks](../docs/RUN_CHECKS.md) to verify covered comparisons. See the [reproduction checklist](../docs/REPRODUCIBILITY.md) for the scope of the public evidence and access to restricted inputs.

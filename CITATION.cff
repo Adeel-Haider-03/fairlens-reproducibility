@@ -11,8 +11,8 @@ authors:
     affiliation: "University of Engineering and Technology Peshawar"
 repository-code: "https://github.com/Adeel-Haider-03/fairlens-reproducibility"
 license: MIT
-version: "1.0.0"
-date-released: "2026-12-18"
+version: "1.1.0"
+date-released: "2026-12-19"
 keywords:
   - algorithmic fairness
   - reproducibility

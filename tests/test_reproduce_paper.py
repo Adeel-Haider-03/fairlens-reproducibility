@@ -57,6 +57,23 @@ class ReproducePaperTests(unittest.TestCase):
         self.assertEqual(len(problems), 1)
         self.assertTrue(problems[0].startswith(f"differs: {name} (rebuilt as adult-a-c1-lr-"))
 
+    def test_content_compare_rejects_identical_report_with_stale_link(self):
+        with TemporaryDirectory() as x, TemporaryDirectory() as y:
+            new, old = Path(x), Path(y)
+            self._tree(old, "old")
+            self._tree(new, "old")
+            self._report(new, "adult-a-c1-lr", {"ba": 1}, "updated")
+            problems, _, _ = rebuild.compare_content(new, old)
+        self.assertTrue(any(p.startswith("differs: adult-a-f1-") for p in problems))
+
+    def test_content_compare_rejects_boolean_substituted_for_number(self):
+        with TemporaryDirectory() as x, TemporaryDirectory() as y:
+            new, old = Path(x), Path(y)
+            self._tree(old, "old", value=1)
+            self._tree(new, "new", value=True)
+            problems, _, _ = rebuild.compare_content(new, old)
+        self.assertTrue(any(p.startswith("differs: adult-a-c1-lr-") for p in problems))
+
     def test_steps_cover_every_table_module_in_dependency_order(self):
         steps = rebuild.table_steps(Path("results"), Path("out"), recompute=False)
         names = [step[0] for step in steps]
